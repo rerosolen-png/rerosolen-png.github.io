@@ -7,37 +7,108 @@ export interface Props {
   category: CollectionEntry<'categorias'>;
   count?: number;
   eager?: boolean;
+  /** Mostra a descrição da categoria abaixo do título (página /categorias/). */
+  showDescription?: boolean;
+  headingLevel?: 'h2' | 'h3';
 }
-const { category, count, eager = false } = Astro.props;
+const {
+  category,
+  count,
+  eager = false,
+  showDescription = false,
+  headingLevel = 'h3',
+} = Astro.props;
+const Heading = headingLevel;
 const { title, shortName, description, image, imageAlt } = category.data;
 const href = `/categorias/${category.id}/`;
 ---
 
-<article class="card">
-  <div class="card__media">
-    {image ? (
-      <Image
-        src={image}
-        alt={imageAlt ?? title}
-        width={640}
-        height={480}
-        loading={eager ? 'eager' : 'lazy'}
-        decoding="async"
-        format="webp"
-      />
-    ) : (
-      <FabricPlaceholder name={shortName ?? title} />
-    )}
-  </div>
-  <div class="card__body">
-    <h3 class="card__title">
-      <a href={href}>{title}</a>
-    </h3>
-    {count !== undefined && (
-      <p class="card__meta">
-        {count} {count === 1 ? 'tecido' : 'tecidos'}
-      </p>
-    )}
-    <p class="card__text">{description}</p>
-  </div>
+<article class:list={['cat', { 'cat--text': showDescription }]}>
+  <a class="cat__link" href={href}>
+    <div class="cat__media">
+      {image ? (
+        <Image
+          src={image}
+          alt={imageAlt ?? title}
+          width={640}
+          height={480}
+          loading={eager ? 'eager' : 'lazy'}
+          decoding="async"
+          format="webp"
+        />
+      ) : (
+        <FabricPlaceholder name={shortName ?? title} />
+      )}
+    </div>
+    <div class="cat__body">
+      <Heading class="cat__title">{showDescription ? title : (shortName ?? title)}</Heading>
+      {count !== undefined && (
+        <p class="cat__count">
+          {count} {count === 1 ? 'tecido' : 'tecidos'}
+        </p>
+      )}
+    </div>
+  </a>
+  {showDescription && <p class="cat__text">{description}</p>}
 </article>
+
+<style>
+  .cat {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .cat__link {
+    position: relative;
+    display: block;
+    border-radius: var(--radius);
+    overflow: hidden;
+    text-decoration: none;
+    color: #fff;
+    box-shadow: var(--shadow-sm);
+    transition:
+      box-shadow var(--transition),
+      transform var(--transition);
+  }
+  .cat__link:hover {
+    color: #fff;
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-3px);
+  }
+  .cat__media {
+    aspect-ratio: 4 / 3;
+    background: var(--color-primary-dark);
+  }
+  .cat__media :global(img),
+  .cat__media :global(svg) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 500ms ease;
+  }
+  .cat__link:hover .cat__media :global(img) {
+    transform: scale(1.06);
+  }
+  .cat__body {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 3.5rem 1.1rem 1rem;
+    background: linear-gradient(to top, rgb(0 0 51 / 0.88) 0%, rgb(0 0 51 / 0.55) 55%, transparent);
+  }
+  .cat__title {
+    margin: 0;
+    font-size: 1.15rem;
+    line-height: 1.2;
+    color: #fff;
+  }
+  .cat__count {
+    margin: 0.15rem 0 0;
+    font-size: 0.85rem;
+    color: rgb(255 255 255 / 0.82);
+  }
+  .cat__text {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--color-muted);
+  }
+</style>

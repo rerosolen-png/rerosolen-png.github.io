@@ -525,3 +525,130 @@ hr {
 .skip-link:focus {
   top: 1rem;
 }
+
+/* ---------- Cards: zoom da foto e botão da lista de orçamento ---------- */
+.card__media img {
+  transition: transform 500ms ease;
+}
+.card:hover .card__media img {
+  transform: scale(1.05);
+}
+.card__meta {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+.card__text {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+}
+.card__add {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.6rem;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 0.94);
+  color: var(--color-primary-dark);
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  transition:
+    background var(--transition),
+    color var(--transition),
+    transform var(--transition);
+}
+.card__add:hover {
+  transform: scale(1.08);
+  background: var(--color-primary);
+  color: #fff;
+}
+.card__add svg {
+  width: 20px;
+  height: 20px;
+}
+.card__add .card__add-check,
+.card__add[aria-pressed='true'] .card__add-plus {
+  display: none;
+}
+.card__add[aria-pressed='true'] {
+  background: var(--color-success);
+  color: #fff;
+}
+.card__add[aria-pressed='true'] .card__add-check {
+  display: inline;
+}
+
+/* ---------- Aviso da lista de orçamento ---------- */
+.quote-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 1.25rem;
+  z-index: 120;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: max-content;
+  max-width: calc(100vw - 2rem);
+  padding: 0.8rem 1.1rem;
+  border-radius: var(--radius);
+  background: var(--color-primary-dark);
+  color: #fff;
+  font-size: 0.95rem;
+  box-shadow: var(--shadow-lg);
+}
+.quote-toast[hidden] {
+  display: none;
+}
+.quote-toast a {
+  flex: none;
+  color: #fff;
+  font-weight: 700;
+}
+
+/* ---------- Formulários ---------- */
+.field {
+  display: grid;
+  gap: 0.35rem;
+}
+.field > span,
+.field > label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-primary-dark);
+}
+.input,
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid #cfc8bb;
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+}
+.input:focus-visible,
+.field input:focus-visible,
+.field select:focus-visible,
+.field textarea:focus-visible {
+  outline: 3px solid var(--color-primary-soft);
+  border-color: var(--color-primary);
+}
+.field small {
+  color: var(--color-muted);
+  font-size: 0.85rem;
+}

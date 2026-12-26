@@ -35,7 +35,13 @@ const crumbs = [
     </header>
     <div class="grid grid--3">
       {categories.map((c, i) => (
-        <CategoryCard category={c} count={fabricsInCategory(fabrics, c.id).length} eager={i < 3} />
+        <CategoryCard
+          category={c}
+          count={fabricsInCategory(fabrics, c.id).length}
+          eager={i < 3}
+          showDescription
+          headingLevel="h2"
+        />
       ))}
     </div>
     <Cta />

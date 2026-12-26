@@ -13,6 +13,7 @@ const { fabric, eager = false, headingLevel = 'h3' } = Astro.props;
 const Heading = headingLevel;
 const { title, shortName, image, imageAlt, composition, width, uses } = fabric.data;
 const href = `/tecidos/${fabric.id}/`;
+const name = shortName ?? title;
 ---
 
 <article class="card">
@@ -28,12 +29,38 @@ const href = `/tecidos/${fabric.id}/`;
         format="webp"
       />
     ) : (
-      <FabricPlaceholder name={shortName ?? title} />
+      <FabricPlaceholder name={name} />
     )}
   </div>
+  <button
+    class="card__add"
+    type="button"
+    data-quote-toggle
+    data-id={fabric.id}
+    data-name={name}
+    aria-pressed="false"
+    aria-label={`Adicionar ${name} à lista de orçamento`}
+    title="Adicionar à lista de orçamento"
+  >
+    <svg
+      viewBox="0 0 24 24"
+      aria-hidden="true"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2.5"
+    >
+      <path class="card__add-plus" stroke-linecap="round" d="M12 5v14M5 12h14"></path>
+      <path
+        class="card__add-check"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        d="m5 12.5 4.5 4.5L19 7.5"
+      ></path>
+    </svg>
+  </button>
   <div class="card__body">
     <Heading class="card__title">
-      <a href={href}>{shortName ?? title}</a>
+      <a href={href}>{name}</a>
     </Heading>
     <p class="card__meta">
       {composition} · Largura {width}

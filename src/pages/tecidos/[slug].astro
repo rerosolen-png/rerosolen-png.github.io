@@ -176,6 +176,39 @@ const jsonLd = [
             Ligar {site.phoneDisplay}
           </a>
         </div>
+
+        <form
+          class="fabric__quote"
+          data-quote-form
+          data-id={fabric.id}
+          data-name={data.shortName ?? data.title}
+        >
+          <p class="fabric__quote-title">Vai comprar mais de um tecido?</p>
+          <p>Junte tudo na lista de orçamento e envie de uma vez.</p>
+          <div class="fabric__quote-row">
+            <label class="field">
+              <span>Metros (opcional)</span>
+              <input
+                type="number"
+                name="meters"
+                min="0"
+                max="5000"
+                step="0.1"
+                inputmode="decimal"
+                placeholder="Ex.: 2,5"
+              />
+            </label>
+            <button class="btn btn--secondary" type="submit">
+              Adicionar à lista
+            </button>
+          </div>
+          <p class="fabric__quote-added" data-quote-added={fabric.id} hidden>
+            Este tecido está na sua lista. <a href="/orcamento/">Ver lista de orçamento</a>
+          </p>
+          <p class="fabric__quote-calc">
+            Não sabe a metragem? Use a <a href="/calculadora-de-tecido/">calculadora de tecido</a>.
+          </p>
+        </form>
       </aside>
     </div>
 
@@ -307,6 +340,45 @@ const jsonLd = [
   .fabric__buy p {
     margin: 0;
     font-size: 0.95rem;
+  }
+  .fabric__quote {
+    margin-top: 1rem;
+    padding: 1.1rem 1.25rem;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    font-size: 0.95rem;
+  }
+  .fabric__quote p {
+    margin: 0 0 0.75rem;
+    color: var(--color-muted);
+  }
+  .fabric__quote .fabric__quote-title {
+    margin-bottom: 0.15rem;
+    font-weight: 700;
+    color: var(--color-primary-dark);
+  }
+  .fabric__quote-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+  }
+  .fabric__quote-row .field {
+    flex: 1 1 130px;
+  }
+  .fabric__quote-row .btn {
+    flex: 1 1 auto;
+    border-radius: var(--radius-sm);
+  }
+  .fabric__quote .fabric__quote-added {
+    color: var(--color-success);
+    font-weight: 600;
+  }
+  .fabric__quote .fabric__quote-calc {
+    margin-bottom: 0;
+    font-size: 0.9rem;
   }
   .fabric__body {
     display: grid;

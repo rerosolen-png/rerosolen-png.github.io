@@ -122,5 +122,14 @@ const schemas = [localBusinessSchema(), websiteSchema(), ...jsonLd];
     </main>
     <Footer />
     <WhatsAppButton />
+
+    <!-- Aviso da lista de orçamento (src/scripts/quote-ui.ts) -->
+    <div class="quote-toast" id="quote-toast" role="status" aria-live="polite" hidden>
+      <span data-toast-text></span>
+      <a href="/orcamento/">Ver lista</a>
+    </div>
+    <script>
+      import '../scripts/quote-ui';
+    </script>
   </body>
 </html>

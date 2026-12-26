@@ -1,0 +1,344 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import IconWhatsApp from '../components/icons/IconWhatsApp.astro';
+import { site } from '../data/site';
+
+const crumbs = [
+  { name: 'Início', href: '/' },
+  { name: 'Lista de orçamento', href: '/orcamento/' },
+];
+---
+
+<BaseLayout
+  title="Lista de Orçamento"
+  description="Monte sua lista de tecidos com a metragem de cada um e envie tudo de uma vez pelo WhatsApp para a Rosolen Têxtil, em Ribeirão Preto, responder com cores e valores."
+  canonical="/orcamento/"
+  noindex
+>
+  <div class="container section quote" style="padding-top: 2rem" data-whatsapp={site.whatsapp}>
+    <Breadcrumbs items={crumbs} />
+    <header class="section-header">
+      <span class="eyebrow">Orçamento</span>
+      <h1>Sua lista de orçamento</h1>
+      <p class="lead">
+        Junte os tecidos que você quer, informe a metragem e a cor de cada um e envie tudo de uma
+        vez pelo WhatsApp. A equipe responde com disponibilidade, cores e valores.
+      </p>
+    </header>
+
+    <div class="quote__empty" id="quote-empty" hidden>
+      <h2>Sua lista está vazia</h2>
+      <p>
+        No catálogo, toque no botão <strong>+</strong> de um tecido para adicioná-lo aqui. Você pode
+        juntar quantos quiser antes de enviar.
+      </p>
+      <a class="btn btn--secondary" href="/tecidos/">
+        Ver o catálogo de tecidos
+      </a>
+    </div>
+
+    <form class="quote__form" id="quote-form" hidden>
+      <ol class="quote__list" id="quote-list"></ol>
+
+      <fieldset class="quote__options">
+        <legend>Tipo de compra</legend>
+        <label>
+          <input type="radio" name="tipo" value="varejo" checked />
+          Varejo (alguns metros)
+        </label>
+        <label>
+          <input type="radio" name="tipo" value="atacado" />
+          Atacado para confecção
+        </label>
+      </fieldset>
+
+      <label class="field">
+        <span>Observações (opcional)</span>
+        <textarea
+          name="obs"
+          rows="3"
+          maxlength="500"
+          placeholder="Ex.: preciso para sábado, é para vestido de madrinha, envio para outra cidade"
+        ></textarea>
+      </label>
+
+      <div class="quote__actions">
+        <button class="btn btn--whatsapp btn--lg" type="submit">
+          <IconWhatsApp />
+          <span>Enviar lista pelo WhatsApp</span>
+        </button>
+        <button class="btn btn--outline" type="button" id="quote-copy">
+          Copiar lista
+        </button>
+        <button class="quote__clear" type="button" id="quote-clear">
+          Esvaziar lista
+        </button>
+      </div>
+      <p class="quote__hint" id="quote-status" role="status" aria-live="polite"></p>
+      <p class="quote__hint">
+        A lista fica salva apenas neste aparelho. Ao enviar, o WhatsApp abre com a mensagem pronta
+        para você conferir antes de mandar.
+      </p>
+    </form>
+
+    <noscript>
+      <p>
+        A lista de orçamento precisa de JavaScript. Você também pode pedir o orçamento direto pelo
+        WhatsApp {site.whatsappDisplay} ou pelo telefone {site.phoneDisplay}.
+      </p>
+    </noscript>
+  </div>
+
+  <template id="quote-item">
+    <li class="quote__item">
+      <div class="quote__item-head">
+        <a class="quote__name" href="#"></a>
+        <button class="quote__remove" type="button">
+          Remover
+        </button>
+      </div>
+      <div class="quote__fields">
+        <label class="field">
+          <span>Metros</span>
+          <input
+            type="number"
+            name="meters"
+            min="0"
+            max="5000"
+            step="0.1"
+            inputmode="decimal"
+            placeholder="a definir"
+          />
+        </label>
+        <label class="field">
+          <span>Cor, estampa ou observação</span>
+          <input type="text" name="note" maxlength="120" placeholder="Ex.: azul-marinho" />
+        </label>
+      </div>
+    </li>
+  </template>
+</BaseLayout>
+
+<style>
+  .quote__empty {
+    max-width: 640px;
+    padding: 2rem;
+    background: var(--color-surface);
+    border: 1px dashed #cfc8bb;
+    border-radius: var(--radius);
+  }
+  .quote__empty[hidden],
+  .quote__form[hidden] {
+    display: none;
+  }
+  .quote__form {
+    display: grid;
+    gap: 1.5rem;
+    max-width: 820px;
+  }
+  .quote__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 1rem;
+    counter-reset: item;
+  }
+  .quote__list :global(.quote__item) {
+    margin: 0;
+    padding: 1.1rem 1.25rem 1.25rem;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+  }
+  .quote__list :global(.quote__item-head) {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 0.75rem;
+  }
+  .quote__list :global(.quote__name) {
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--color-primary-dark);
+    text-decoration: none;
+  }
+  .quote__list :global(.quote__name)::before {
+    counter-increment: item;
+    content: counter(item) '. ';
+    color: var(--color-accent);
+  }
+  .quote__list :global(.quote__name:hover) {
+    text-decoration: underline;
+  }
+  .quote__list :global(.quote__remove),
+  .quote__clear {
+    flex: none;
+    padding: 0.25rem 0;
+    border: 0;
+    background: none;
+    color: var(--color-muted);
+    font: inherit;
+    font-size: 0.9rem;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  .quote__list :global(.quote__remove:hover),
+  .quote__clear:hover {
+    color: var(--color-accent-dark);
+  }
+  .quote__list :global(.quote__fields) {
+    display: grid;
+    gap: 0.9rem;
+    grid-template-columns: minmax(110px, 150px) 1fr;
+  }
+  @media (max-width: 520px) {
+    .quote__list :global(.quote__fields) {
+      grid-template-columns: 1fr;
+    }
+  }
+  .quote__options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  .quote__options legend {
+    padding: 0;
+    margin-bottom: 0.4rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--color-primary-dark);
+  }
+  .quote__options label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    cursor: pointer;
+  }
+  .quote__options input {
+    width: 1.1rem;
+    height: 1.1rem;
+    accent-color: var(--color-primary);
+  }
+  .quote__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1rem;
+  }
+  .quote__hint {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--color-muted);
+  }
+  .quote__hint:empty {
+    display: none;
+  }
+</style>
+
+<script>
+  import {
+    getItems,
+    updateItem,
+    removeItem,
+    clearItems,
+    buildMessage,
+    CHANGE_EVENT,
+  } from '../scripts/quote';
+
+  const root = document.querySelector<HTMLElement>('.quote');
+  const form = document.getElementById('quote-form') as HTMLFormElement | null;
+  const list = document.getElementById('quote-list');
+  const empty = document.getElementById('quote-empty');
+  const template = document.getElementById('quote-item') as HTMLTemplateElement | null;
+  const status = document.getElementById('quote-status');
+
+  function render() {
+    if (!form || !list || !empty || !template) return;
+    const items = getItems();
+    empty.hidden = items.length > 0;
+    form.hidden = items.length === 0;
+    // Só refaz a lista quando os itens mudam, para não tirar o foco de quem está digitando.
+    const current = Array.from(list.children).map((li) => (li as HTMLElement).dataset.id);
+    if (current.join('|') === items.map((i) => i.id).join('|')) return;
+    list.replaceChildren(
+      ...items.map((item) => {
+        const li = template.content.firstElementChild!.cloneNode(true) as HTMLElement;
+        li.dataset.id = item.id;
+        const name = li.querySelector<HTMLAnchorElement>('.quote__name')!;
+        name.textContent = item.name;
+        name.href = `/tecidos/${encodeURIComponent(item.id)}/`;
+        const meters = li.querySelector<HTMLInputElement>('input[name="meters"]')!;
+        meters.value = item.meters ? String(item.meters) : '';
+        meters.setAttribute('aria-label', `Metros de ${item.name}`);
+        const note = li.querySelector<HTMLInputElement>('input[name="note"]')!;
+        note.value = item.note;
+        note.setAttribute('aria-label', `Cor, estampa ou observação de ${item.name}`);
+        li.querySelector('.quote__remove')!.setAttribute('aria-label', `Remover ${item.name}`);
+        return li;
+      })
+    );
+  }
+
+  function message() {
+    const data = new FormData(form!);
+    return buildMessage(getItems(), {
+      wholesale: data.get('tipo') === 'atacado',
+      notes: String(data.get('obs') ?? ''),
+    });
+  }
+
+  list?.addEventListener('input', (e) => {
+    const input = e.target as HTMLInputElement;
+    const id = input.closest<HTMLElement>('.quote__item')?.dataset.id;
+    if (!id) return;
+    if (input.name === 'meters') {
+      const n = Number(input.value.replace(',', '.'));
+      updateItem(id, { meters: Number.isFinite(n) && n > 0 ? n : null });
+    } else if (input.name === 'note') {
+      updateItem(id, { note: input.value });
+    }
+  });
+
+  list?.addEventListener('click', (e) => {
+    const btn = (e.target as HTMLElement).closest('.quote__remove');
+    const id = btn?.closest<HTMLElement>('.quote__item')?.dataset.id;
+    if (id) removeItem(id);
+  });
+
+  form?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const number = root?.dataset.whatsapp;
+    if (!number || getItems().length === 0) return;
+    window.open(
+      `https://wa.me/${number}?text=${encodeURIComponent(message())}`,
+      '_blank',
+      'noopener'
+    );
+  });
+
+  document.getElementById('quote-copy')?.addEventListener('click', async () => {
+    if (!status) return;
+    try {
+      await navigator.clipboard.writeText(message());
+      status.textContent = 'Lista copiada. Cole no WhatsApp ou onde preferir.';
+    } catch {
+      status.textContent = 'Não foi possível copiar. Use o botão de enviar pelo WhatsApp.';
+    }
+  });
+
+  document.getElementById('quote-clear')?.addEventListener('click', () => {
+    if (window.confirm('Esvaziar a lista de orçamento?')) clearItems();
+  });
+
+  document.addEventListener(CHANGE_EVENT, render);
+  window.addEventListener('storage', render);
+  render();
+</script>

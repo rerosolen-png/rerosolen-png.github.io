@@ -54,6 +54,25 @@ const description = `Catálogo com ${fabrics.length} tecidos e malhas vendidos p
           autocomplete="off"
         />
       </label>
+      <div class="toolbar__quick" role="group" aria-label="Buscas rápidas">
+        <span>Buscas rápidas:</span>
+        {[
+          'algodão',
+          'elastano',
+          'linho',
+          'viscose',
+          'uniforme',
+          'vestido de festa',
+          'cortina',
+          'forro',
+          'patchwork',
+        ].map((term) => (
+          <button class="toolbar__term" type="button" data-term={term}>
+            {term}
+          </button>
+        ))}
+      </div>
+      <p class="toolbar__count" id="busca-contagem" role="status" aria-live="polite" hidden></p>
       <nav class="toolbar__chips" aria-label="Ir para a categoria">
         {groups.map((g) => (
           <a class="chip" href={`#${g.category.id}`}>
@@ -114,6 +133,39 @@ const description = `Catálogo com ${fabrics.length} tecidos e malhas vendidos p
     font: inherit;
     background: var(--color-surface);
   }
+  .toolbar__quick {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.9rem;
+    color: var(--color-muted);
+  }
+  .toolbar__term {
+    padding: 0.3em 0.85em;
+    border: 1px solid var(--color-border);
+    border-radius: 999px;
+    background: var(--color-surface);
+    color: var(--color-text);
+    font: inherit;
+    cursor: pointer;
+    transition:
+      background var(--transition),
+      border-color var(--transition);
+  }
+  .toolbar__term:hover {
+    border-color: var(--color-primary);
+  }
+  .toolbar__term[aria-pressed='true'] {
+    background: var(--color-primary);
+    border-color: var(--color-primary);
+    color: #fff;
+  }
+  .toolbar__count {
+    margin: 0;
+    font-weight: 600;
+    color: var(--color-primary-dark);
+  }
   .toolbar__chips {
     display: flex;
     flex-wrap: wrap;
@@ -162,8 +214,13 @@ const description = `Catálogo com ${fabrics.length} tecidos e malhas vendidos p
 
   const normalize = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
-  input?.addEventListener('input', () => {
-    const q = normalize(input.value.trim());
+  const count = document.getElementById('busca-contagem');
+  const terms = Array.from(document.querySelectorAll<HTMLButtonElement>('.toolbar__term'));
+
+  function filter(updateUrl = true) {
+    if (!input) return;
+    const raw = input.value.trim();
+    const q = normalize(raw);
     let visible = 0;
     for (const item of items) {
       const match = q === '' || normalize(item.dataset.search ?? '').includes(q);
@@ -175,5 +232,36 @@ const description = `Catálogo com ${fabrics.length} tecidos e malhas vendidos p
       group.hidden = !any;
     }
     if (empty) empty.hidden = visible > 0;
-  });
+    if (count) {
+      count.hidden = q === '' || visible === 0;
+      count.textContent = `${visible} ${visible === 1 ? 'tecido encontrado' : 'tecidos encontrados'} para "${raw}".`;
+    }
+    for (const term of terms) {
+      term.setAttribute('aria-pressed', String(normalize(term.dataset.term ?? '') === q));
+    }
+    // Mantém a busca no endereço, para poder compartilhar o link ou voltar a ela.
+    if (updateUrl) {
+      const url = new URL(location.href);
+      if (raw) url.searchParams.set('q', raw);
+      else url.searchParams.delete('q');
+      history.replaceState(null, '', url);
+    }
+  }
+
+  input?.addEventListener('input', () => filter());
+  for (const term of terms) {
+    term.addEventListener('click', () => {
+      if (!input) return;
+      const active = term.getAttribute('aria-pressed') === 'true';
+      input.value = active ? '' : (term.dataset.term ?? '');
+      filter();
+    });
+  }
+
+  // Busca vinda da página inicial ou de um link: /tecidos/?q=linho
+  const initial = new URLSearchParams(location.search).get('q');
+  if (input && initial) {
+    input.value = initial;
+    filter(false);
+  }
 </script>

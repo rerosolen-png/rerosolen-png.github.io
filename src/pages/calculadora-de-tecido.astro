@@ -1,0 +1,617 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Faq from '../components/Faq.astro';
+import Cta from '../components/Cta.astro';
+import IconWhatsApp from '../components/icons/IconWhatsApp.astro';
+import { site } from '../data/site';
+import { breadcrumbSchema, faqSchema } from '../lib/seo';
+
+const crumbs = [
+  { name: 'Início', href: '/' },
+  { name: 'Calculadora de tecido', href: '/calculadora-de-tecido/' },
+];
+
+/** Consumo em metros para adulto P/M, em tecido de 1,40 m a 1,50 m de largura. */
+const garments = [
+  { id: 'camisa-curta', label: 'Camisa manga curta', min: 1.5, max: 1.7 },
+  { id: 'camisa-longa', label: 'Camisa manga longa', min: 1.8, max: 2.0 },
+  { id: 'blusa-sem-manga', label: 'Blusa sem manga', min: 1.0, max: 1.2 },
+  { id: 'blusa-manga', label: 'Blusa com manga', min: 1.3, max: 1.6 },
+  { id: 'vestido-curto', label: 'Vestido curto', min: 1.5, max: 2.0 },
+  { id: 'vestido-midi', label: 'Vestido midi', min: 2.5, max: 3.0 },
+  { id: 'vestido-longo', label: 'Vestido longo', min: 3.0, max: 4.0 },
+  { id: 'saia-reta', label: 'Saia reta ou lápis', min: 0.8, max: 1.0 },
+  { id: 'saia-gode', label: 'Saia godê ou evasê', min: 1.5, max: 2.5 },
+  { id: 'calca', label: 'Calça', min: 1.5, max: 1.8 },
+  { id: 'bermuda', label: 'Bermuda ou short', min: 1.0, max: 1.2 },
+  { id: 'blazer', label: 'Blazer', min: 2.0, max: 2.5 },
+  { id: 'pijama', label: 'Pijama (calça e blusa de manga longa)', min: 3.0, max: 3.5 },
+];
+
+const faq = [
+  {
+    question: 'Como calcular a quantidade de tecido para cortina?',
+    answer:
+      'Multiplique a largura do trilho ou varão pelo franzido desejado (2 vezes é o padrão; 2,5 a 3 vezes para voil). Em tecidos de 2,80 m a 3,00 m de largura, a largura do tecido vira a altura da cortina e basta comprar essa medida mais 20 cm para as bainhas laterais. Em tecidos de 1,40 m a 1,50 m, divida o resultado pela largura do tecido para saber quantos panos emendar e multiplique pela altura da cortina mais 30 cm de bainha e cabeçote.',
+  },
+  {
+    question: 'Quanto de tecido preciso para uma toalha de mesa?',
+    answer:
+      'Some à medida da mesa duas vezes a queda desejada (25 a 30 cm de cada lado é o mais comum) e mais 4 cm de bainha. Se a largura final couber na largura do tecido, compre o comprimento final. Se não couber, serão necessários dois panos emendados, ou um tecido mais largo, de 2,80 m a 3,00 m.',
+  },
+  {
+    question: 'A calculadora substitui o molde da roupa?',
+    answer:
+      'Não. Para roupas, a calculadora mostra uma estimativa média por tipo de peça e tamanho. O consumo real depende da modelagem, do comprimento, de recortes e do sentido da estampa. Com o molde em mãos, a equipe da loja confere a metragem exata no balcão ou pelo WhatsApp.',
+  },
+  {
+    question: 'Devo comprar tecido a mais?',
+    answer:
+      'Sim, uma pequena folga evita falta de tecido. Tecidos de fibra natural, como algodão, linho e viscose, podem encolher de 2% a 5% na primeira lavagem. Estampas com direção, xadrez e listras pedem de 20 a 30 cm a mais para casar o desenho.',
+  },
+];
+---
+
+<BaseLayout
+  title="Calculadora de Tecido: Cortina, Toalha de Mesa e Roupas"
+  description="Calcule quantos metros de tecido comprar para cortinas, toalhas de mesa e roupas. Ferramenta gratuita da Rosolen Têxtil, loja de tecidos em Ribeirão Preto."
+  canonical="/calculadora-de-tecido/"
+  jsonLd={[breadcrumbSchema(crumbs), faqSchema(faq)]}
+>
+  <div class="container section calc-page" style="padding-top: 2rem">
+    <Breadcrumbs items={crumbs} />
+    <header class="section-header">
+      <span class="eyebrow">Ferramenta gratuita</span>
+      <h1>Calculadora de tecido</h1>
+      <p class="lead">
+        Descubra quantos metros comprar para a cortina, a toalha de mesa ou a roupa que você vai
+        fazer. Informe as medidas e a largura do tecido: a conta já inclui bainhas e arredonda para
+        cima.
+      </p>
+    </header>
+
+    <div class="calc" data-whatsapp={site.whatsapp}>
+      <div class="calc__tabs" role="tablist" aria-label="O que você vai fazer">
+        <button
+          role="tab"
+          type="button"
+          id="tab-cortina"
+          aria-controls="painel-cortina"
+          aria-selected="true"
+        >
+          Cortina
+        </button>
+        <button
+          role="tab"
+          type="button"
+          id="tab-toalha"
+          aria-controls="painel-toalha"
+          aria-selected="false"
+          tabindex="-1"
+        >
+          Toalha de mesa
+        </button>
+        <button
+          role="tab"
+          type="button"
+          id="tab-roupa"
+          aria-controls="painel-roupa"
+          aria-selected="false"
+          tabindex="-1"
+        >
+          Roupa
+        </button>
+      </div>
+
+      <div class="calc__grid">
+        <div class="calc__forms">
+          <!-- Cortina -->
+          <form
+            id="painel-cortina"
+            role="tabpanel"
+            aria-labelledby="tab-cortina"
+            data-calc="cortina"
+          >
+            <div class="calc__fields">
+              <label class="field">
+                <span>Largura do trilho ou varão (m)</span>
+                <input
+                  type="number"
+                  name="largura"
+                  value="2"
+                  min="0.3"
+                  max="20"
+                  step="0.05"
+                  inputmode="decimal"
+                  required
+                />
+              </label>
+              <label class="field">
+                <span>Altura da cortina pronta (m)</span>
+                <input
+                  type="number"
+                  name="altura"
+                  value="2.6"
+                  min="0.3"
+                  max="6"
+                  step="0.05"
+                  inputmode="decimal"
+                  required
+                />
+              </label>
+              <label class="field">
+                <span>Franzido</span>
+                <select name="franzido">
+                  <option value="1.5">Leve (1,5 vez)</option>
+                  <option value="2" selected>
+                    Padrão (2 vezes)
+                  </option>
+                  <option value="2.5">Cheio (2,5 vezes), ideal para voil</option>
+                  <option value="3">Bem cheio (3 vezes)</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Largura do tecido</span>
+                <select name="tecido">
+                  <option value="1.4">1,40 m</option>
+                  <option value="1.5">1,50 m</option>
+                  <option value="2.8">2,80 m</option>
+                  <option value="3" selected>
+                    3,00 m (voil, oxford para decoração)
+                  </option>
+                </select>
+              </label>
+            </div>
+          </form>
+
+          <!-- Toalha de mesa -->
+          <form
+            id="painel-toalha"
+            role="tabpanel"
+            aria-labelledby="tab-toalha"
+            data-calc="toalha"
+            hidden
+          >
+            <div class="calc__fields">
+              <label class="field">
+                <span>Formato da mesa</span>
+                <select name="formato">
+                  <option value="ret" selected>
+                    Retangular ou quadrada
+                  </option>
+                  <option value="red">Redonda</option>
+                </select>
+              </label>
+              <label class="field" data-show="ret">
+                <span>Comprimento da mesa (m)</span>
+                <input
+                  type="number"
+                  name="comprimento"
+                  value="1.6"
+                  min="0.3"
+                  max="10"
+                  step="0.05"
+                  inputmode="decimal"
+                />
+              </label>
+              <label class="field" data-show="ret">
+                <span>Largura da mesa (m)</span>
+                <input
+                  type="number"
+                  name="largura"
+                  value="0.9"
+                  min="0.3"
+                  max="4"
+                  step="0.05"
+                  inputmode="decimal"
+                />
+              </label>
+              <label class="field" data-show="red" hidden>
+                <span>Diâmetro da mesa (m)</span>
+                <input
+                  type="number"
+                  name="diametro"
+                  value="1.2"
+                  min="0.3"
+                  max="4"
+                  step="0.05"
+                  inputmode="decimal"
+                />
+              </label>
+              <label class="field">
+                <span>Queda de cada lado</span>
+                <select name="queda">
+                  <option value="0.2">20 cm (dia a dia)</option>
+                  <option value="0.25" selected>
+                    25 cm (padrão)
+                  </option>
+                  <option value="0.3">30 cm</option>
+                  <option value="0.4">40 cm (jantar)</option>
+                  <option value="0.75">75 cm (até o chão)</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Largura do tecido</span>
+                <select name="tecido">
+                  <option value="1.4">1,40 m</option>
+                  <option value="1.5" selected>
+                    1,50 m
+                  </option>
+                  <option value="2.8">2,80 m</option>
+                  <option value="3">3,00 m</option>
+                </select>
+              </label>
+            </div>
+          </form>
+
+          <!-- Roupa -->
+          <form
+            id="painel-roupa"
+            role="tabpanel"
+            aria-labelledby="tab-roupa"
+            data-calc="roupa"
+            hidden
+          >
+            <div class="calc__fields">
+              <label class="field">
+                <span>Peça</span>
+                <select name="peca">
+                  {garments.map((g) => (
+                    <option value={g.id} data-min={g.min} data-max={g.max}>
+                      {g.label}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <label class="field">
+                <span>Tamanho</span>
+                <select name="tamanho">
+                  <option value="0.55">Infantil (até 10 anos)</option>
+                  <option value="1" selected>
+                    Adulto P ou M (36 a 42)
+                  </option>
+                  <option value="1.1">Adulto G ou GG (44 a 48)</option>
+                  <option value="1.25">Plus size (50 ou mais)</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Largura do tecido</span>
+                <select name="tecido">
+                  <option value="1" selected>
+                    1,40 m a 1,50 m (tecidos planos)
+                  </option>
+                  <option value="0.8">1,60 m a 1,80 m (malhas, brim)</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Estampa</span>
+                <select name="estampa">
+                  <option value="0" selected>
+                    Liso ou estampa miúda
+                  </option>
+                  <option value="0.25">Xadrez, listrado ou estampa com direção</option>
+                </select>
+              </label>
+            </div>
+          </form>
+        </div>
+
+        <aside class="calc__result" aria-live="polite">
+          <p class="calc__result-label">Você precisa de cerca de</p>
+          <p class="calc__result-value" id="calc-valor">
+            &nbsp;
+          </p>
+          <p class="calc__result-detail" id="calc-detalhe"></p>
+          <a
+            class="btn btn--whatsapp"
+            id="calc-whatsapp"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <IconWhatsApp />
+            <span>Pedir orçamento desta metragem</span>
+          </a>
+          <a class="btn btn--light" href="/tecidos/">
+            Escolher o tecido
+          </a>
+        </aside>
+      </div>
+    </div>
+
+    <div class="prose calc-page__text">
+      <h2>Como a conta é feita</h2>
+      <h3>Cortinas</h3>
+      <p>
+        A largura do trilho ou varão é multiplicada pelo franzido. Em tecidos largos, de 2,80 m a
+        3,00 m, como o <a href="/tecidos/voil/">voil</a> e o{' '}
+        <a href="/tecidos/oxford-para-decoracao/">oxford para decoração</a>, a largura do tecido
+        vira a altura da cortina. Assim a cortina sai sem emendas e você compra só a largura
+        franzida, mais 20 cm para as bainhas laterais. Em tecidos de 1,40 m ou 1,50 m, vários panos
+        são emendados lado a lado, e cada pano leva a altura da cortina mais 30 cm de barra e
+        cabeçote. Veja também o guia{' '}
+        <a href="/guia/como-escolher-tecido-para-cortina/">como escolher tecido para cortina</a>.
+      </p>
+      <h3>Toalhas de mesa</h3>
+      <p>
+        À medida da mesa somamos a queda dos dois lados e 4 cm de bainha. Quando a largura final
+        cabe na largura do tecido, basta comprar o comprimento final. Quando não cabe, a calculadora
+        indica quantos panos emendar. Para mesas grandes e redondas, um tecido de 2,80 m a 3,00 m
+        evita a emenda.
+      </p>
+      <h3>Roupas</h3>
+      <p>
+        Para roupas, o resultado é uma média por tipo de peça, tirada da nossa tabela de consumo.
+        Modelagens amplas, babados, mangas bufantes e forro pedem mais tecido. Para a tabela
+        completa, com cama, mesa e banho, leia{' '}
+        <a href="/guia/quantos-metros-de-tecido-comprar/">quantos metros de tecido comprar</a>.
+      </p>
+      <p>
+        Os resultados são estimativas para ajudar no planejamento. Na dúvida, mande as medidas pelo
+        WhatsApp ou traga o molde: a equipe da loja confere a metragem antes do corte.
+      </p>
+    </div>
+
+    <Faq items={faq} title="Perguntas frequentes sobre metragem" />
+    <Cta />
+  </div>
+</BaseLayout>
+
+<style>
+  .calc {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .calc__tabs {
+    display: flex;
+    gap: 0.25rem;
+    padding: 0.6rem 0.6rem 0;
+    background: var(--color-surface-alt);
+    overflow-x: auto;
+  }
+  .calc__tabs button {
+    flex: none;
+    padding: 0.8rem 1.3rem;
+    border: 1px solid transparent;
+    border-bottom: 0;
+    border-radius: var(--radius) var(--radius) 0 0;
+    background: transparent;
+    color: var(--color-muted);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .calc__tabs button:hover {
+    color: var(--color-primary);
+  }
+  .calc__tabs button[aria-selected='true'] {
+    background: var(--color-surface);
+    border-color: var(--color-border);
+    color: var(--color-primary-dark);
+  }
+  .calc__grid {
+    display: grid;
+  }
+  @media (min-width: 860px) {
+    .calc__grid {
+      grid-template-columns: 1.3fr 1fr;
+    }
+  }
+  .calc__forms {
+    padding: clamp(1.25rem, 3vw, 2rem);
+  }
+  .calc__forms form[hidden],
+  .calc__fields [hidden] {
+    display: none;
+  }
+  .calc__fields {
+    display: grid;
+    gap: 1.1rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  }
+  .calc__result {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    padding: clamp(1.25rem, 3vw, 2rem);
+    background: var(--color-primary-dark);
+    color: #fff;
+  }
+  .calc__result p {
+    margin: 0;
+  }
+  .calc__result-label {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #f3c7b3;
+  }
+  .calc__result-value {
+    font-family: var(--font-heading);
+    font-size: clamp(2.2rem, 5vw, 3rem);
+    font-weight: 800;
+    line-height: 1.1;
+  }
+  .calc__result-detail {
+    color: #d8e0ec;
+    font-size: 0.95rem;
+    margin-bottom: 0.6rem !important;
+  }
+  .calc__result .btn {
+    border-radius: var(--radius-sm);
+  }
+  .calc-page__text {
+    margin-top: 3rem;
+  }
+  .calc-page :global(.faq-section) {
+    margin-top: 3rem;
+  }
+</style>
+
+<script>
+  const calc = document.querySelector<HTMLElement>('.calc');
+  const tabs = Array.from(document.querySelectorAll<HTMLButtonElement>('.calc__tabs [role="tab"]'));
+  const forms = Array.from(document.querySelectorAll<HTMLFormElement>('[data-calc]'));
+  const valueEl = document.getElementById('calc-valor');
+  const detailEl = document.getElementById('calc-detalhe');
+  const whatsappEl = document.getElementById('calc-whatsapp') as HTMLAnchorElement | null;
+
+  const num = (form: HTMLFormElement, name: string) =>
+    Number(String(new FormData(form).get(name) ?? '').replace(',', '.'));
+  /** Arredonda para cima, de 10 em 10 cm. */
+  const up = (m: number) => Math.ceil(m * 10 - 1e-9) / 10;
+  const fmt = (m: number) =>
+    m.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+  interface Result {
+    value: string;
+    detail: string;
+    summary: string;
+  }
+
+  function cortina(f: HTMLFormElement): Result | null {
+    const largura = num(f, 'largura');
+    const altura = num(f, 'altura');
+    const franzido = num(f, 'franzido');
+    const tecido = num(f, 'tecido');
+    if (!(largura > 0 && altura > 0)) return null;
+    const franzida = largura * franzido;
+    const corte = altura + 0.3;
+    if (tecido >= corte) {
+      const total = up(franzida + 0.2);
+      return {
+        value: `${fmt(total)} m`,
+        detail: `Sem emendas: a largura do tecido (${fmt(tecido)} m) vira a altura da cortina. A conta é ${fmt(largura)} m de trilho x ${franzido.toLocaleString('pt-BR')} de franzido, mais 20 cm de bainhas laterais.`,
+        summary: `cortina de ${fmt(largura)} m de largura por ${fmt(altura)} m de altura`,
+      };
+    }
+    const panos = Math.ceil(franzida / tecido - 1e-9);
+    const total = up(panos * corte);
+    return {
+      value: `${fmt(total)} m`,
+      detail: `São ${panos} ${panos === 1 ? 'pano' : 'panos emendados'} de ${fmt(corte)} m cada (altura mais 30 cm de barra e cabeçote), em tecido de ${fmt(tecido)} m de largura.`,
+      summary: `cortina de ${fmt(largura)} m de largura por ${fmt(altura)} m de altura`,
+    };
+  }
+
+  function toalha(f: HTMLFormElement): Result | null {
+    const queda = num(f, 'queda');
+    const tecido = num(f, 'tecido');
+    const redonda = new FormData(f).get('formato') === 'red';
+    const extra = 2 * queda + 0.04;
+    let precisaLargura: number, precisaComprimento: number, summary: string;
+    if (redonda) {
+      const d = num(f, 'diametro');
+      if (!(d > 0)) return null;
+      precisaLargura = precisaComprimento = d + extra;
+      summary = `toalha para mesa redonda de ${fmt(d)} m de diâmetro`;
+    } else {
+      const c = num(f, 'comprimento');
+      const l = num(f, 'largura');
+      if (!(c > 0 && l > 0)) return null;
+      precisaComprimento = Math.max(c, l) + extra;
+      precisaLargura = Math.min(c, l) + extra;
+      summary = `toalha para mesa de ${fmt(c)} m por ${fmt(l)} m`;
+    }
+    const medida = redonda
+      ? `${fmt(precisaLargura)} m de diâmetro`
+      : `${fmt(precisaComprimento)} m por ${fmt(precisaLargura)} m`;
+    if (precisaLargura <= tecido + 1e-9) {
+      return {
+        value: `${fmt(up(precisaComprimento))} m`,
+        detail: `A toalha pronta mede ${medida}, com a queda e a bainha, e cabe na largura do tecido sem emenda.`,
+        summary,
+      };
+    }
+    const panos = Math.ceil(precisaLargura / tecido - 1e-9);
+    return {
+      value: `${fmt(up(panos * precisaComprimento))} m`,
+      detail: `A toalha pronta mede ${medida} e não cabe na largura de ${fmt(tecido)} m: são ${panos} panos emendados. Com tecido de 2,80 m ou 3,00 m a emenda pode não ser necessária.`,
+      summary,
+    };
+  }
+
+  function roupa(f: HTMLFormElement): Result | null {
+    const option = f.querySelector<HTMLSelectElement>('select[name="peca"]')?.selectedOptions[0];
+    if (!option) return null;
+    const fator = num(f, 'tamanho') * num(f, 'tecido');
+    const estampa = num(f, 'estampa');
+    const min = up(Number(option.dataset.min) * fator + estampa);
+    const max = up(Number(option.dataset.max) * fator + estampa);
+    const peca = option.textContent?.trim().toLowerCase() ?? 'peça';
+    return {
+      value: `${fmt(min)} a ${fmt(max)} m`,
+      detail: `Estimativa média para ${peca}. Modelos retos ficam perto do mínimo; modelos amplos, com babados ou forro, pedem o máximo ou mais.${estampa ? ' Já inclui a folga para casar a estampa.' : ''}`,
+      summary: peca,
+    };
+  }
+
+  const calculators: Record<string, (f: HTMLFormElement) => Result | null> = {
+    cortina,
+    toalha,
+    roupa,
+  };
+
+  function update() {
+    const form = forms.find((f) => !f.hidden);
+    if (!form || !valueEl || !detailEl || !whatsappEl) return;
+    const result = calculators[form.dataset.calc ?? '']?.(form) ?? null;
+    if (!result) {
+      valueEl.textContent = '...';
+      detailEl.textContent = 'Preencha as medidas para ver o resultado.';
+      whatsappEl.hidden = true;
+      return;
+    }
+    valueEl.textContent = result.value;
+    detailEl.textContent = result.detail;
+    whatsappEl.hidden = false;
+    const text = `Olá! Usei a calculadora do site da Rosolen Têxtil: preciso de cerca de ${result.value} de tecido para ${result.summary}. Podem me ajudar com opções e valores?`;
+    whatsappEl.href = `https://wa.me/${calc?.dataset.whatsapp}?text=${encodeURIComponent(text)}`;
+  }
+
+  function select(tab: HTMLButtonElement, focus = false) {
+    for (const t of tabs) {
+      const active = t === tab;
+      t.setAttribute('aria-selected', String(active));
+      t.tabIndex = active ? 0 : -1;
+      const panel = document.getElementById(t.getAttribute('aria-controls') ?? '');
+      if (panel) panel.hidden = !active;
+    }
+    if (focus) tab.focus();
+    update();
+  }
+
+  tabs.forEach((tab, i) => {
+    tab.addEventListener('click', () => select(tab));
+    tab.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') select(tabs[(i + 1) % tabs.length], true);
+      if (e.key === 'ArrowLeft') select(tabs[(i - 1 + tabs.length) % tabs.length], true);
+    });
+  });
+
+  for (const form of forms) {
+    form.addEventListener('input', update);
+    form.addEventListener('submit', (e) => e.preventDefault());
+  }
+
+  // Toalha: alterna os campos de mesa retangular e redonda.
+  const formato = document.querySelector<HTMLSelectElement>(
+    '[data-calc="toalha"] select[name="formato"]'
+  );
+  formato?.addEventListener('change', () => {
+    for (const el of document.querySelectorAll<HTMLElement>('[data-calc="toalha"] [data-show]')) {
+      el.hidden = el.dataset.show !== formato.value;
+    }
+    update();
+  });
+
+  // Abre direto na aba pedida: /calculadora-de-tecido/#toalha
+  const initial = tabs.find((t) => t.id === `tab-${location.hash.slice(1)}`);
+  if (initial) select(initial);
+  else update();
+</script>
