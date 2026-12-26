@@ -7,10 +7,10 @@ category: tecidos-para-inverno
 secondaryCategories: [malhas]
 composition: '96% viscose, 4% elastano'
 width: '1,65 m'
-weight: '350 a 450 g/m²'
+weight: 'Cerca de 275 g/m²'
 elasticity: 'Boa elasticidade nos dois sentidos, com recuperação adequada'
 transparency: 'Opaco'
-touch: 'Macio, encorpado, com avesso levemente felpado'
+touch: 'Macio, encorpado, com avesso levemente flanelado'
 uses:
   - 'Calças de moletinho e joggers'
   - 'Vestidos e saias de inverno'
@@ -20,7 +20,7 @@ uses:
   - 'Roupas infantis'
 characteristics:
   - 'Moletom de viscose com elastano, mais leve e flexível que o moletom tradicional'
-  - 'Direito liso e avesso levemente felpado, que aquece sem volume'
+  - 'Direito liso e avesso levemente flanelado, que aquece sem volume'
   - 'Elastano que dá mobilidade e mantém a forma'
   - 'Caimento mais fluido, com cara de alfaiataria em malha'
   - 'Toque macio e cores intensas, próprias da viscose'
@@ -45,12 +45,12 @@ related:
   - ribana
 featured: false
 order: 20
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre moletinho e moletom?'
-    answer: 'O moletom tradicional é feito de algodão e poliéster, tubular, com avesso felpado ou flanelado grosso e sem elastano. O moletinho é mais leve, geralmente de viscose com elastano, com avesso pouco felpado e caimento mais fluido, que lembra alfaiataria em malha. O moletinho veste melhor em calças e vestidos; o moletom aquece mais em casacos.'
+    answer: 'O moletom tradicional é feito de algodão e poliéster, tubular, com avesso felpado ou flanelado grosso e sem elastano. O moletinho é mais leve, geralmente de viscose com elastano, com avesso levemente flanelado e caimento mais fluido, que lembra alfaiataria em malha. O moletinho veste melhor em calças e vestidos; o moletom aquece mais em casacos.'
   - question: 'Moletinho serve para o inverno?'
-    answer: 'Sim, para o inverno de cidades com frio moderado, como Ribeirão Preto. O avesso levemente felpado aquece, e a viscose dá conforto térmico sem abafar. Em dias muito frios, combine a calça de moletinho com um casaco de moletom ou de sherpa. Na meia-estação, o moletinho sozinho é a escolha certa.'
+    answer: 'Sim, para o inverno de cidades com frio moderado, como Ribeirão Preto. O avesso levemente flanelado aquece, e a viscose dá conforto térmico sem abafar. Em dias muito frios, combine a calça de moletinho com um casaco de moletom ou de sherpa. Na meia-estação, o moletinho sozinho é a escolha certa.'
   - question: 'Quantos metros de moletinho preciso para uma calça?'
     answer: 'Na largura de 1,65 m, uma calça jogger ou pantalona de moletinho consome de 1,20 m a 1,40 m. Um vestido midi de manga longa usa de 1,80 m a 2,00 m, e uma jaqueta, cerca de 1,60 m. Um conjunto de blusa e calça fica em torno de 2,50 m. Pré-lave antes de cortar para descontar o encolhimento.'
 image: ../../assets/tecidos/moletinho.jpg
@@ -66,14 +66,14 @@ imageCredit:
 
 ## O que é a malha moletinho
 
-O moletinho é um moletom leve, feito de viscose com elastano, com direito liso e avesso levemente felpado. Ele foi criado para quem quer o conforto do moletom com um visual mais arrumado: o caimento é fluido, a malha estica nos dois sentidos e as peças ficam com cara de alfaiataria em malha, prontas para sair de casa.
+O moletinho é um moletom leve, feito de viscose com elastano, com direito liso e avesso levemente flanelado. Ele foi criado para quem quer o conforto do moletom com um visual mais arrumado: o caimento é fluido, a malha estica nos dois sentidos e as peças ficam com cara de alfaiataria em malha, prontas para sair de casa.
 
-Com 1,65 m de largura e gramatura alta, o moletinho tem corpo para calças, vestidos e jaquetas sem forro. Na Rosolen Têxtil ele é procurado por marcas de moda feminina e por costureiras de Ribeirão Preto que montam conjuntos de inverno e meia-estação confortáveis e elegantes.
+Com 1,65 m de largura e gramatura em torno de 275 g/m², o moletinho tem corpo para calças, vestidos e jaquetas sem forro. Na Rosolen Têxtil ele é procurado por marcas de moda feminina e por costureiras de Ribeirão Preto que montam conjuntos de inverno e meia-estação confortáveis e elegantes.
 
 ## Características do moletinho
 
 - **Toque macio** e cores intensas, próprias da viscose.
-- **Avesso levemente felpado**, que aquece sem volume.
+- **Avesso levemente flanelado**, que aquece sem volume.
 - **Elastano** que dá mobilidade e ajuda a peça a manter a forma.
 - **Caimento fluido**, mais elegante do que o do moletom tradicional.
 - **Amassa pouco** e dispensa ribana nos acabamentos.

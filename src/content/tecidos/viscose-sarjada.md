@@ -7,7 +7,7 @@ category: tecidos-para-roupas
 secondaryCategories: []
 composition: '90% viscose, 10% poliéster'
 width: '1,50 m'
-weight: '285 g/m²'
+weight: '190 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco'
 touch: 'Macio, sedoso e encorpado'
@@ -44,12 +44,12 @@ related:
   - linho-misto
 featured: false
 order: 30
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Viscose sarjada é a mesma coisa que liocel ou tencel?'
     answer: 'Não exatamente. Liocel é uma fibra de celulose produzida por um processo específico, e tencel é a marca mais conhecida dessa fibra. A viscose sarjada usa fibra de viscose comum tecida em armação sarja, o que resulta em toque e caimento muito parecidos. Por isso o mercado costuma chamar a viscose sarjada de tecido tipo liocel.'
   - question: 'A viscose sarjada é pesada demais para o verão?'
-    answer: 'Não. Apesar da gramatura próxima de 285 g/m², a fibra de viscose respira e absorve a umidade, então o tecido continua fresco. O peso se traduz em caimento, não em calor. Vestidos longos e saias midi ficam com movimento elegante e sem transparência, o que é uma vantagem em relação às viscoses leves.'
+    answer: 'Não. Apesar da gramatura próxima de 190 g/m², a fibra de viscose respira e absorve a umidade, então o tecido continua fresco. O peso se traduz em caimento, não em calor. Vestidos longos e saias midi ficam com movimento elegante e sem transparência, o que é uma vantagem em relação às viscoses leves.'
   - question: 'A viscose sarjada encolhe?'
     answer: 'Pode encolher de 3% a 6% na primeira lavagem, menos que a viscose fina, mas ainda o suficiente para alterar uma peça pronta. Molhe o tecido em água fria, seque à sombra e passe antes de cortar. Depois disso, lave as peças no ciclo delicado, sem secadora, e elas vão manter a medida.'
 image: ../../assets/tecidos/viscose-sarjada.jpg
@@ -67,7 +67,7 @@ imageCredit:
 
 A viscose sarjada é um tecido plano de viscose com pequena participação de poliéster, tecido em armação sarja. A sarja cria diagonais finas na superfície e dá ao tecido mais corpo e um caimento pesado, parecido com o dos tecidos de liocel. O toque é sedoso e o brilho, discreto, o que resulta em peças com aparência de alta costura.
 
-Com largura de 1,50 m e gramatura em torno de 285 g/m², é uma das viscoses mais encorpadas do mercado. Comparada com a [viscose lisa](/tecidos/viscose-lisa/), ela cobre melhor, amassa menos e sustenta modelagens com mais estrutura.
+Com largura de 1,50 m e gramatura em torno de 190 g/m², é uma das viscoses mais encorpadas do mercado. Comparada com a [viscose lisa](/tecidos/viscose-lisa/), ela cobre melhor, amassa menos e sustenta modelagens com mais estrutura.
 
 ## Características do tecido viscose sarjada
 

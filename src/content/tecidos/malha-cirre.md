@@ -7,7 +7,7 @@ category: esportivos-e-fitness
 secondaryCategories: [malhas, tecidos-para-festa-e-noivas]
 composition: '95% poliéster, 5% elastano'
 width: '1,50 m'
-weight: '350 a 370 g/m²'
+weight: '230 a 250 g/m²'
 elasticity: 'Alta, nos dois sentidos, com boa recuperação'
 transparency: 'Opaca, com boa cobertura sem forro'
 touch: 'Liso, acetinado e encorpado'
@@ -20,7 +20,7 @@ uses:
   - 'Fantasias e carnaval'
 characteristics:
   - 'Superfície acetinada com brilho perolado, que valoriza as cores'
-  - 'Alta gramatura: cobre bem mesmo esticada, sem forro'
+  - 'Boa gramatura: cobre bem sem forro na maioria das cores'
   - 'Elastano de 5%, com elasticidade alta e boa recuperação'
   - 'Caimento firme, que modela o corpo'
   - 'Seca rápido e resiste ao cloro e ao sol'
@@ -46,12 +46,12 @@ related:
   - malha-lurex
 featured: false
 order: 20
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Malha cirrê é a mesma coisa que cetim com elastano?'
     answer: 'Não. O cetim com elastano é um tecido plano, leve e brilhante, que estica só no sentido da largura. A malha cirrê é tricotada, mais pesada e encorpada, com elasticidade alta nos dois sentidos e brilho perolado mais discreto. Para leggings, bodies e maiôs, use a cirrê; para vestidos de festa fluidos, o cetim com elastano.'
   - question: 'A malha cirrê precisa de forro?'
-    answer: 'Na maioria das peças, não. Com cerca de 360 g/m², ela cobre bem mesmo em leggings justas e nas cores claras. Em biquínis e maiôs, o forro continua recomendado por conforto, higiene e durabilidade, de preferência numa malha de forro leve. Em vestidos de festa, o forro é opcional e depende do decote.'
+    answer: 'Na maioria das peças, não. Com cerca de 240 g/m², ela cobre bem mesmo em leggings justas; nas cores claras, teste a cobertura com a malha esticada. Em biquínis e maiôs, o forro continua recomendado por conforto, higiene e durabilidade, de preferência numa malha de forro leve. Em vestidos de festa, o forro é opcional e depende do decote.'
   - question: 'Quantos metros de malha cirrê preciso para uma legging?'
     answer: 'Na largura de 1,50 m, uma legging adulta consome de 1,00 m a 1,10 m, e um top, cerca de 0,50 m. Um body de manga longa usa 1,00 m e um maiô, 0,80 m. Como a malha estica muito, os moldes são de 10% a 15% menores do que a medida do corpo.'
 image: ../../assets/tecidos/malha-cirre.jpg
@@ -65,18 +65,18 @@ imageCredit:
 
 ## O que é a malha cirrê
 
-A malha cirrê é uma malha acetinada de poliéster com elastano, pesada e encorpada, com superfície lisa de brilho perolado. Ela junta a estrutura de uma malha fitness com o visual de um cetim: estica nos dois sentidos, cobre bem sem forro e reflete a luz com suavidade. O nome vem do acabamento cirê, que dá o efeito brilhante e liso à superfície.
+A malha cirrê é uma malha acetinada de poliéster com elastano, encorpada, com superfície lisa de brilho perolado. Ela junta a estrutura de uma malha fitness com o visual de um cetim: estica nos dois sentidos, cobre bem sem forro e reflete a luz com suavidade. O nome vem do acabamento cirê, que dá o efeito brilhante e liso à superfície.
 
-Com 1,50 m de largura e cerca de 360 g/m², é uma das malhas mais densas da linha fitness. Na Rosolen Têxtil ela é procurada por confecções de moda fitness, moda praia, ateliês de festa e escolas de dança de Ribeirão Preto, que buscam peças com brilho e boa cobertura.
+Com 1,50 m de largura e cerca de 240 g/m², tem peso médio entre as malhas da linha fitness. Na Rosolen Têxtil ela é procurada por confecções de moda fitness, moda praia, ateliês de festa e escolas de dança de Ribeirão Preto, que buscam peças com brilho e boa cobertura.
 
 ## Características da malha cirrê
 
 - **Brilho perolado** que intensifica as cores e valoriza as curvas.
-- **Alta gramatura**, com cobertura total mesmo esticada.
+- **Boa gramatura**, com cobertura firme na maioria das cores.
 - **Elasticidade alta** nos dois sentidos e boa recuperação.
 - **Caimento firme**, com leve compressão que modela.
 - **Resistência** ao cloro, ao sol e a lavagens frequentes.
-- **Opaca** em todas as cores, inclusive branco e tons claros.
+- **Opaca** nas cores médias e escuras; nos tons claros, teste a cobertura com a malha esticada.
 
 Consulte as cores disponíveis antes de fechar a produção. Para uma malha fitness fosca, o [suplex](/tecidos/suplex/) é a opção padrão; para brilho metálico, veja a [malha lurex](/tecidos/malha-lurex/).
 

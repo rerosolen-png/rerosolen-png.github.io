@@ -45,7 +45,7 @@ related:
   - tule-bordado
 featured: false
 order: 24
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O tule com glitter solta glitter?'
     answer: 'Solta um pouco, principalmente no corte e nas primeiras lavagens, como todo tecido com glitter aplicado. Para reduzir, corte sobre uma superfície fácil de limpar, sacuda o tecido antes de costurar e lave sempre à mão, sem esfregar. Em uso normal, a perda é pequena e o brilho se mantém por muitas festas.'
@@ -64,7 +64,7 @@ imageCredit:
 
 ## O que é o tecido tule com glitter
 
-O tule com glitter é um tule fino de 100% poliéster que recebe uma aplicação de glitter fixado em uma das faces. O resultado é uma rede leve, transparente e cheia de brilho, que reflete a luz em movimento. A largura é de 1,47 m e o peso fica próximo dos 25 a 35 g/m², pouco acima do tule comum.
+O tule com glitter é um tule fino de 100% poliéster que recebe uma aplicação de glitter fixado em uma das faces. O resultado é uma rede leve, transparente e cheia de brilho, que reflete a luz em movimento. A largura é de 1,47 m e o peso fica próximo dos 25 a 35 g/m², acima do tule comum.
 
 É o tecido que as clientes da Rosolen Têxtil em Ribeirão Preto buscam para dar brilho a saias de festa, fantasias de carnaval e figurinos de dança sem o peso de um paetê.
 

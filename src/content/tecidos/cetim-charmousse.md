@@ -7,7 +7,7 @@ category: tecidos-para-festa-e-noivas
 secondaryCategories: []
 composition: '100% poliéster'
 width: '1,47 m'
-weight: '113 g/m²'
+weight: 'Cerca de 77 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco nos tons médios e escuros; cores claras podem transparecer'
 touch: 'Liso, sedoso e escorregadio'
@@ -45,7 +45,7 @@ related:
   - organza-cristal
 featured: true
 order: 10
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre cetim charmousse e cetim bucol?'
     answer: 'O charmousse é leve, fino e fluido, com brilho forte e caimento solto, ideal para vestidos de festa com movimento, lingerie e forros. O cetim bucol é pesado e encorpado, feito para modelagens estruturadas como saias de noiva e corpetes. Para uma peça que escorre pelo corpo, escolha o charmousse; para volume e sustentação, o bucol.'
@@ -64,7 +64,7 @@ imageCredit:
 
 ## O que é o tecido cetim charmousse
 
-O cetim charmousse é um tecido plano leve, feito em 100% poliéster, com uma face de brilho intenso e o avesso fosco. O nome vem do francês charmeuse e descreve justamente o efeito acetinado e escorregadio que a trama de cetim produz. Com gramatura em torno de 113 g/m² e largura de 1,47 m, ele é a versão mais fina e fluida entre os cetins, pensada para peças que precisam de movimento.
+O cetim charmousse é um tecido plano leve, feito em 100% poliéster, com uma face de brilho intenso e o avesso fosco. O nome vem do francês charmeuse e descreve justamente o efeito acetinado e escorregadio que a trama de cetim produz. Com gramatura em torno de 77 g/m² e largura de 1,47 m, ele é a versão mais fina e fluida entre os cetins, pensada para peças que precisam de movimento.
 
 Na Rosolen Têxtil, é um dos tecidos de festa mais pedidos por ateliês e costureiras de Ribeirão Preto, porque entrega aparência de luxo com um custo acessível e uma largura que rende bem no corte.
 

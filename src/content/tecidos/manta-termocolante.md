@@ -2,18 +2,18 @@
 title: 'Entretela Termocolante (Manta R1 e R2)'
 shortName: 'Entretela Termocolante'
 seoTitle: 'Entretela Termocolante por Metro em Ribeirão Preto'
-description: 'Entretela termocolante por metro na Rosolen Têxtil, em Ribeirão Preto. Manta R1 leve e R2 firme para estruturar bolsas, golas, patchwork e artesanato.'
+description: 'Entretela termocolante por metro na Rosolen Têxtil, em Ribeirão Preto. Manta R1 leve e R2 firme para estruturar bolsas, carteiras, patchwork e artesanato.'
 category: forros-e-entretelas
 secondaryCategories: [artesanato-e-patchwork]
-composition: '100% poliéster com resina termoadesiva em uma face'
+composition: '100% poliéster (não tecido) com resina termocolante: uma face na R1, duas faces na R2'
 width: '1,50 m'
-weight: 'R1: cerca de 150 g/m²; R2: mais firme e espessa'
+weight: 'R1: cerca de 150 g/m²; R2: cerca de 195 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco'
-touch: 'Macio e fofo, com um lado levemente áspero (cola)'
+touch: 'Macio e fofo, com a face da cola levemente áspera'
 uses:
   - 'Estrutura de bolsas, nécessaires e carteiras'
-  - 'Golas, punhos, lapelas e cintos de roupas'
+  - 'Cintos, faixas, chapéus e viseiras de tecido'
   - 'Patchwork, porta-copos e jogos americanos'
   - 'Capas de caderno, estojos e caixas de tecido'
   - 'Laços, tiaras e acessórios'
@@ -26,8 +26,8 @@ care:
 colors: 'Branco'
 characteristics:
   - 'Manta de poliéster com cola ativada pelo calor do ferro'
-  - 'R1: estrutura leve e flexível, para peças que dobram'
-  - 'R2: estrutura firme, para peças que ficam em pé'
+  - 'R1: cola em uma face, estrutura leve e flexível, para peças que dobram'
+  - 'R2: cola nas duas faces, estrutura firme, para peças que ficam em pé'
   - 'Cola uniforme, sem atravessar o tecido quando aplicada corretamente'
   - 'Dá volume e acabamento acolchoado leve'
 keywords:
@@ -46,12 +46,12 @@ related:
   - tafeta-bember
 featured: false
 order: 16
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre manta R1 e manta R2?'
-    answer: 'As duas são mantas de poliéster com cola térmica em um lado. A R1 é mais fina e flexível, para peças que precisam de corpo mas ainda dobram, como nécessaires, golas e capas de caderno. A R2 é mais grossa e firme, para peças que ficam em pé sozinhas, como bolsas estruturadas, caixas de tecido e carteiras.'
+    answer: 'As duas são mantas de poliéster com resina termocolante. A R1 tem cola em uma face e é mais fina e flexível, para peças que precisam de corpo mas ainda dobram, como nécessaires, estojos e capas de caderno. A R2 tem cola nas duas faces, é mais grossa e firme e fixa tecido e forro de uma vez, para peças que ficam em pé, como bolsas estruturadas, caixas de tecido e carteiras.'
   - question: 'Como colar a entretela termocolante sem estragar o tecido?'
-    answer: 'Coloque o tecido com o avesso para cima, posicione a manta com o lado da cola, que é mais áspero, voltado para o tecido, e cubra com um pano de algodão. Pressione o ferro na temperatura do tecido, sem deslizar, por 10 a 15 segundos em cada área. Deixe esfriar sobre a mesa antes de mexer: a cola fixa ao esfriar.'
+    answer: 'Coloque o tecido com o avesso para cima, posicione a manta com o lado da cola, que é mais áspero, voltado para o tecido, e cubra com um pano de algodão. Pressione o ferro na temperatura do tecido, sem deslizar, por 10 a 15 segundos em cada área. Na R2, que tem cola nos dois lados, proteja a outra face com papel manteiga ou já posicione o forro. Deixe esfriar antes de mexer: a cola fixa ao esfriar.'
   - question: 'Quantos metros de manta preciso para uma bolsa?'
     answer: 'Use a mesma metragem do tecido externo da bolsa. Uma bolsa tote de 40 x 35 cm pede cerca de 0,50 m de manta na largura de 1,50 m. Nécessaires médias usam 0,20 m e rendem várias por metro. Para carteiras e porta-moedas, 0,30 m de R2 é suficiente para um lote pequeno.'
 image: ../../assets/tecidos/manta-termocolante.jpg
@@ -67,16 +67,16 @@ imageCredit:
 
 ## O que é a entretela termocolante
 
-A entretela termocolante, chamada no mercado de manta R1 e manta R2, é uma manta de poliéster com resina adesiva em uma das faces. Basta posicionar sobre o avesso do tecido e passar o ferro: a cola derrete e fixa a manta, dando corpo, volume e estrutura à peça. É o segredo de bolsas que ficam em pé, nécessaires com forma e golas que não murcham. Na Rosolen Têxtil a entretela termocolante é vendida por metro, com 1,50 m de largura, na cor branca.
+A entretela termocolante, chamada no mercado de manta R1 e manta R2, é uma manta de poliéster com resina termocolante, em uma face na R1 e nas duas faces na R2. Basta posicionar sobre o avesso do tecido e passar o ferro: a cola derrete e fixa a manta, dando corpo, volume e estrutura à peça. É o segredo de bolsas que ficam em pé, nécessaires com forma e carteiras firmes. Na Rosolen Têxtil a entretela termocolante é vendida por metro, com 1,50 m de largura, na cor branca.
 
-A **R1** é a versão leve e flexível; a **R2** é mais espessa e firme. Muitos ateliês usam as duas na mesma bolsa: R2 na base e no corpo, R1 nas abas e nos bolsos.
+A **R1** é a versão leve e flexível, com cola em uma face; a **R2** é mais espessa e firme, com cola nas duas faces. Muitos ateliês usam as duas na mesma bolsa: R2 na base e no corpo, R1 nas abas e nos bolsos.
 
 ## Características da entretela termocolante
 
 - **Cola ativada pelo calor**, sem necessidade de costura para fixar.
 - **Duas firmezas**: R1 para peças que dobram, R2 para peças que se mantêm em pé.
 - **Volume leve**, que dá acabamento acolchoado sem o peso de uma manta grossa.
-- **Superfície macia** no lado sem cola, que fica voltado para o forro.
+- **Superfície macia** no lado sem cola da R1, que fica voltado para o forro; a R2 cola também no forro.
 - **Cor branca**, que não altera o tom de tecidos claros.
 - **Sem elasticidade**, o que estabiliza tecidos leves no corte.
 
@@ -84,7 +84,7 @@ A **R1** é a versão leve e flexível; a **R2** é mais espessa e firme. Muitos
 
 O uso principal é em **bolsas, mochilas, carteiras, nécessaires e estojos**, nos quais a manta substitui ou complementa uma entretela rígida. No **patchwork**, é a camada do meio de porta-copos, jogos americanos, capas de caderno e caixas de tecido, dispensando o alinhavo das três camadas.
 
-Na **costura de roupas**, estrutura golas, punhos, lapelas, cintos e carcelas de peças pesadas. No artesanato, dá corpo a laços, tiaras, apliques e orelhas de bonecos. Para peças que precisam de enchimento macio e solto, como almofadas e bichinhos, a [manta acrílica](/tecidos/manta-acrilica/) é a escolha. Para bolsas térmicas, combine com a [manta térmica](/tecidos/manta-termica/). Em bolsas de algodão cru pesado, a [lonita](/tecidos/lonita/) com R2 forma uma dupla muito resistente.
+Na **costura de roupas e acessórios**, entra em cintos, faixas, abas de chapéu e viseiras; para golas e punhos de camisa, prefira uma entretela fina, sem volume. No artesanato, dá corpo a laços, tiaras, apliques e orelhas de bonecos. Para peças que precisam de enchimento macio e solto, como almofadas e bichinhos, a [manta acrílica](/tecidos/manta-acrilica/) é a escolha. Para bolsas térmicas, combine com a [manta térmica](/tecidos/manta-termica/). Em bolsas de algodão cru pesado, a [lonita](/tecidos/lonita/) com R2 forma uma dupla muito resistente.
 
 ### Consumo médio de entretela por projeto
 
@@ -94,12 +94,12 @@ Na **costura de roupas**, estrutura golas, punhos, lapelas, cintos e carcelas de
 | Nécessaire 20 x 15 cm           | 0,20 m (várias por metro)            | R1            |
 | Carteira ou porta-moedas        | 0,30 m para lote pequeno             | R2            |
 | Capa de caderno A5              | 0,25 m                               | R1            |
-| Jogo americano 30 x 45 cm       | 0,35 m (quatro por metro)            | R1            |
+| Jogo americano 30 x 45 cm       | 0,35 m (três peças na largura)       | R1            |
 | Caixa de tecido 20 x 20 x 15 cm | 0,45 m                               | R2            |
 
 ## Dicas de costura e confecção
 
-Identifique o lado da cola passando a mão: ele é levemente áspero e brilha contra a luz. Corte a manta pelo molde, de preferência sem a margem de costura, para reduzir o volume nas emendas. Cole com o ferro na temperatura do tecido, com pano protetor, sem vapor e sem deslizar; pressione por 10 a 15 segundos por área e deixe esfriar antes de levantar.
+Identifique o lado da cola passando a mão: ele é levemente áspero e brilha contra a luz. Na R2, as duas faces têm cola: forre a mesa de passar com papel manteiga ou cole o forro na mesma etapa. Corte a manta pelo molde, de preferência sem a margem de costura, para reduzir o volume nas emendas. Cole com o ferro na temperatura do tecido, com pano protetor, sem vapor e sem deslizar; pressione por 10 a 15 segundos por área e deixe esfriar antes de levantar.
 
 Costure com **agulha 90 ou 100**, linha de poliéster e ponto de 3 a 3,5 mm. O pé calcador de dupla alimentação ajuda nas camadas grossas. Nas viradas de bolsa, apare as margens em diagonal nos cantos para o canto ficar limpo. Pesponte as bordas depois de virar para fixar as camadas.
 

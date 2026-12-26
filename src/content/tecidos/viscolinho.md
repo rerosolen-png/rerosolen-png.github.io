@@ -7,7 +7,7 @@ category: tecidos-para-roupas
 secondaryCategories: []
 composition: '100% viscose'
 width: '1,47 m'
-weight: '198 g/m²'
+weight: '135 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco na maioria das cores'
 touch: 'Macio, seco e levemente texturizado'
@@ -44,14 +44,14 @@ related:
   - viscose-lisa
 featured: false
 order: 24
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Viscolinho é linho?'
     answer: 'Não. O viscolinho é 100% viscose, tecido com fios de espessura irregular que reproduzem a textura do linho. Ele oferece o visual rústico e o frescor que as pessoas buscam no linho, mas com toque mais macio, caimento mais solto e menos marcas de amassado. Quem quer a fibra natural de verdade deve procurar o linho puro ou o linho misto.'
   - question: 'O viscolinho encolhe na lavagem?'
     answer: 'Sim, como toda viscose, pode encolher de 3% a 8% na primeira lavagem. Por isso é indispensável molhar o tecido em água fria, deixar secar à sombra e passar antes de cortar os moldes. Depois disso, as peças prontas se mantêm estáveis, desde que sejam lavadas em água fria e não passem pela secadora.'
   - question: 'Qual a diferença entre viscolinho liso e viscolinho com elastano?'
-    answer: 'O viscolinho liso é 100% viscose, mais leve e com caimento solto, ideal para camisas, batas e vestidos amplos. O viscolinho com elastano tem 3% de fio elástico e gramatura maior, em torno de 230 g/m², o que dá mais corpo e permite calças e saias ajustadas com conforto. Para peças fluidas, escolha o liso.'
+    answer: 'O viscolinho liso é 100% viscose, mais leve e com caimento solto, ideal para camisas, batas e vestidos amplos. O viscolinho com elastano tem 3% de fio elástico e gramatura maior, em torno de 155 g/m², o que dá mais corpo e permite calças e saias ajustadas com conforto. Para peças fluidas, escolha o liso.'
 image: ../../assets/tecidos/viscolinho.jpg
 imageAlt: 'Tecido Viscolinho Liso: foto ilustrativa da textura e do caimento'
 imageCredit:
@@ -67,7 +67,7 @@ imageCredit:
 
 O viscolinho é um tecido plano de viscose tecido com fios de espessura irregular, que formam pequenas nervuras e dão ao tecido a aparência rústica do linho. O nome vem justamente dessa união: viscose com cara de linho. A diferença está no toque, mais macio, e no caimento, mais solto e leve.
 
-Com largura de 1,47 m e gramatura em torno de 198 g/m², o viscolinho liso tem mais corpo que a [viscose lisa](/tecidos/viscose-lisa/), sem perder o frescor. Por isso virou o tecido queridinho das coleções de verão, tanto em confecções quanto em ateliês de moda sob medida.
+Com largura de 1,47 m e gramatura em torno de 135 g/m², o viscolinho liso tem mais corpo que a [viscose lisa](/tecidos/viscose-lisa/), sem perder o frescor. Por isso virou o tecido queridinho das coleções de verão, tanto em confecções quanto em ateliês de moda sob medida.
 
 ## Características do tecido viscolinho
 

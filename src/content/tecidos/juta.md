@@ -45,7 +45,7 @@ related:
   - tnt
 featured: false
 order: 18
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'A juta desfia muito ao cortar?'
     answer: 'Sim, a trama aberta solta fios nas bordas. Para controlar, corte sempre seguindo um fio puxado, passe uma costura reta a 1 cm da borda logo após o corte ou aplique uma linha fina de cola branca diluída. Em decoração, o desfiado proposital de 1 a 2 cm é um acabamento bonito e muito usado em caminhos de mesa.'
@@ -90,8 +90,8 @@ No artesanato vira **sacolas, ecobags, embalagens de presente, murais e fundos d
 | Projeto                       | Metragem aproximada (largura 1,00 m) |
 | ----------------------------- | ------------------------------------ |
 | Caminho de mesa 0,40 x 2,20 m | 2,20 m (sobra para sousplats)        |
-| 10 sousplats de 35 cm         | 1,40 m                               |
-| Laço de cadeira 15 x 150 cm   | 0,15 m cada (6 laços por metro)      |
+| 10 sousplats de 35 cm         | 1,75 m                               |
+| Laço de cadeira 15 x 150 cm   | 1,50 m (rende 6 laços)               |
 | Sacola 30 x 35 cm com alça    | 0,45 m                               |
 | Revestimento de vaso de 20 cm | 0,30 m                               |
 

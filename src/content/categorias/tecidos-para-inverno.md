@@ -36,7 +36,7 @@ No inverno o que importa é reter calor sem pesar e sem pinicar. Estes critério
 
 - **Composição**: soft, fleece, sherpa e velboa são 100% poliéster, leves e de secagem rápida; moletom e moletinho misturam algodão com poliéster e têm toque mais natural; a flanela xadrez é de algodão ou de mistura.
 - **Largura**: soft e fleece costumam ter 1,60 m; moletom e moletinho, 1,80 m em tubular aberto; flanela e velboa, 1,50 m.
-- **Gramatura**: para pijama e roupão, soft de 220 a 260 g/m²; para casacos, moletom acima de 300 g/m²; para cobertor, soft ou fleece mais pesado.
+- **Gramatura**: para pijama e roupão, soft de 240 a 250 g/m²; para casacos, moletom a partir de 280 g/m²; para cobertor, soft ou fleece mais pesado.
 - **Caimento**: o soft é fluido e acompanha o corpo; o moletom é firme; a sherpa e a velboa têm volume e são melhores como forro ou detalhe.
 - **Transparência**: todos são opacos. O que varia é o volume.
 - **Elasticidade**: moletom, moletinho e ribana esticam na largura; soft e fleece esticam pouco; flanela não estica.

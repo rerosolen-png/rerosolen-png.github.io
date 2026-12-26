@@ -38,11 +38,11 @@ Neste guia explicamos o que cada tecido faz, quais combinações funcionam, qual
 
 Cetim é o nome de uma construção de tecido com fios flutuantes na superfície, o que cria o brilho característico. Na festa, os mais usados são:
 
-- **[Cetim charmousse](/tecidos/cetim-charmousse/)** (100% poliéster, 1,47 m, cerca de 110 g/m²): leve, com brilho intenso e caimento escorrido. Ideal para vestidos de madrinha fluidos, slip dresses, forros e camisolas de noiva.
-- **Cetim com elastano** (97% poliéster e 3% elastano, 1,47 m, cerca de 130 g/m²): brilho mais discreto e leve elasticidade, para vestidos justos, sereia e sobreposições que precisam acompanhar o corpo.
-- **[Cetim bucol](/tecidos/cetim-bucol/)** (100% poliéster, 1,47 m, cerca de 235 g/m²): pesado, encorpado e com brilho suave, o cetim das noivas. Sustenta saias estruturadas, corpetes, laços grandes e vestidos minimalistas de corte limpo.
+- **[Cetim charmousse](/tecidos/cetim-charmousse/)** (100% poliéster, 1,47 m, cerca de 77 g/m²): leve, com brilho intenso e caimento escorrido. Ideal para vestidos de madrinha fluidos, slip dresses, forros e camisolas de noiva.
+- **Cetim com elastano** (97% poliéster e 3% elastano, 1,47 m, cerca de 88 g/m²): brilho mais discreto e leve elasticidade, para vestidos justos, sereia e sobreposições que precisam acompanhar o corpo.
+- **[Cetim bucol](/tecidos/cetim-bucol/)** (100% poliéster, 1,47 m, cerca de 160 g/m²): encorpado e com brilho suave, o cetim das noivas. Sustenta saias estruturadas, corpetes, laços grandes e vestidos minimalistas de corte limpo.
 
-A zibeline, com cerca de 250 g/m² e brilho discreto, é uma alternativa ao bucol para noivas e vestidos de festa estruturados, com um toque mais seco e moderno.
+A zibeline, com cerca de 165 g/m² e brilho discreto, é uma alternativa ao bucol para noivas e vestidos de festa estruturados, com um toque mais seco e moderno.
 
 ## Renda: o desenho do vestido
 
@@ -67,7 +67,7 @@ O [paetê](/tecidos/paete/) é formado por lantejoulas costuradas sobre uma base
 
 ## Organza: estrutura sem peso
 
-A [organza cristal](/tecidos/organza-cristal/) é um tecido transparente, firme e muito leve (cerca de 40 g/m²), com 1,47 m de largura. Ela dá estrutura a saias, mangas bufantes, laços, golas e sobreposições, segurando a forma sem ficar pesada. Também é usada entre o cetim e o forro de uma saia rodada para dar corpo e no acabamento de véus e capas.
+A [organza cristal](/tecidos/organza-cristal/) é um tecido transparente, firme e muito leve (cerca de 28 g/m²), com 1,47 m de largura. Ela dá estrutura a saias, mangas bufantes, laços, golas e sobreposições, segurando a forma sem ficar pesada. Também é usada entre o cetim e o forro de uma saia rodada para dar corpo e no acabamento de véus e capas.
 
 ## Combinações que funcionam
 

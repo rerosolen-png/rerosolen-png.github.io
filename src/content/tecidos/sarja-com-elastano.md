@@ -7,7 +7,7 @@ category: alfaiataria-e-uniformes
 secondaryCategories: []
 composition: '82% algodão, 16% poliéster, 2% elastano'
 width: '1,50 m'
-weight: '318 g/m²'
+weight: '210 g/m²'
 elasticity: 'Elasticidade na largura'
 transparency: 'Opaco'
 touch: 'Macio, encorpado e levemente peletizado'
@@ -46,10 +46,10 @@ related:
   - sarja-cru
 featured: false
 order: 34
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre sarja com elastano e jeans?'
-    answer: 'Os dois são tecidos de algodão com trama sarjada e peso parecido. O jeans é tingido com índigo e tem o visual azul clássico, com avesso mais claro e desbotamento natural. A sarja é tingida por completo em cores lisas, tem superfície mais uniforme e acabamento peletizado macio. A costura e os cuidados são semelhantes.'
+    answer: 'Os dois são tecidos de algodão com trama sarjada, mas esta sarja é mais leve que o jeans tradicional. O jeans é tingido com índigo e tem o visual azul clássico, com avesso mais claro e desbotamento natural. A sarja é tingida por completo em cores lisas, tem superfície mais uniforme e acabamento peletizado macio. A costura e os cuidados são semelhantes.'
   - question: 'A sarja com elastano serve para uniforme de trabalho?'
     answer: 'Sim, e é cada vez mais pedida por empresas que querem conforto para equipes que se movimentam muito. O algodão respira, o elastano acompanha o corpo e a trama sarjada resiste ao atrito. Para serviços muito pesados ou ao ar livre, o brim misto e o rip stop são mais robustos.'
   - question: 'Quantos metros de sarja preciso para uma calça cargo?'
@@ -67,7 +67,7 @@ imageCredit:
 
 A sarja com elastano é um tecido plano de trama sarjada feito com 82% de algodão, 16% de poliéster e 2% de elastano. É a base das calças de sarja coloridas, dos uniformes de trabalho confortáveis e das jaquetas casuais. O acabamento peletizado deixa a superfície macia, com toque de pêssego.
 
-Com largura de 1,50 m e gramatura em torno de 318 g/m², é um tecido encorpado, parecido em peso com o jeans, mas tingido em cores lisas e uniformes. O elastano dá a elasticidade na largura que permite calças mais ajustadas sem perder a liberdade de movimento. Na Rosolen Têxtil é vendida por metro.
+Com largura de 1,50 m e gramatura em torno de 210 g/m², é um tecido de peso médio, mais leve que o jeans tradicional e tingido em cores lisas e uniformes. O elastano dá a elasticidade na largura que permite calças mais ajustadas sem perder a liberdade de movimento. Na Rosolen Têxtil é vendida por metro.
 
 ## Características da sarja com elastano
 

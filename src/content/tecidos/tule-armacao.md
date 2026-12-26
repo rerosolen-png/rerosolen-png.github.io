@@ -7,7 +7,7 @@ category: tecidos-para-festa-e-noivas
 secondaryCategories: []
 composition: '100% poliéster'
 width: '2,80 m'
-weight: '64 g/m²'
+weight: '23 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Transparente'
 touch: 'Rígido, seco e levemente áspero'
@@ -21,7 +21,7 @@ uses:
 characteristics:
   - 'Rede rígida que mantém a forma e sustenta o volume'
   - 'Largura de 2,80 m, que rende em saias longas sem emendas'
-  - 'Gramatura de 64 g/m², mais firme que o tule comum'
+  - 'Gramatura em torno de 23 g/m², mais encorpado e firme que o tule comum'
   - 'Não desfia e dispensa bainha'
   - 'Recupera o formato depois de amassado'
 care:
@@ -45,7 +45,7 @@ related:
   - tule-glitter
 featured: false
 order: 20
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre tule de armação e filó armado?'
     answer: 'Os dois são redes rígidas para dar volume, mas o tule de armação é de poliéster, com 2,80 m de largura e malha mais fina, enquanto o filó armado é de poliamida, com 3,16 m e malha um pouco mais aberta e mais firme. Na prática, o tule de armação é um pouco mais macio e o filó segura ainda mais volume. Muitos ateliês usam os dois em camadas.'
@@ -64,7 +64,7 @@ imageCredit:
 
 ## O que é o tecido tule de armação
 
-O tule de armação é uma rede de 100% poliéster com acabamento rígido, feita para estruturar e dar volume. Com 2,80 m de largura e cerca de 64 g/m², é bem mais firme que o tule comum e mantém o formato das camadas em vez de cair. É a base invisível das saias de noiva tipo princesa, das anáguas de debutante e dos tutus de balé clássico.
+O tule de armação é uma rede de 100% poliéster com acabamento rígido, feita para estruturar e dar volume. Com 2,80 m de largura e cerca de 23 g/m², é bem mais firme que o tule comum e mantém o formato das camadas em vez de cair. É a base invisível das saias de noiva tipo princesa, das anáguas de debutante e dos tutus de balé clássico.
 
 Ateliês de noivas e escolas de dança de Ribeirão Preto compram o tule de armação na Rosolen Têxtil justamente pela largura generosa, que rende saias longas sem emendas.
 

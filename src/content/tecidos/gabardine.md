@@ -7,7 +7,7 @@ category: alfaiataria-e-uniformes
 secondaryCategories: []
 composition: '100% poliéster'
 width: '1,50 m'
-weight: '225 g/m²'
+weight: 'Cerca de 150 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco'
 touch: 'Liso, sedoso e firme'
@@ -46,10 +46,10 @@ related:
   - brim-misto
 featured: false
 order: 26
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Gabardine é um tecido quente?'
-    answer: 'O gabardine de poliéster tem corpo médio e não é especialmente quente, mas também não respira como o algodão. Em ambientes climatizados e em peças com folga, é confortável o ano todo. Para uniformes usados sob sol forte ou em cozinhas, tecidos com algodão, como o brim, costumam ser mais frescos.'
+    answer: 'O gabardine de poliéster tem corpo leve a médio e não é especialmente quente, mas também não respira como o algodão. Em ambientes climatizados e em peças com folga, é confortável o ano todo. Para uniformes usados sob sol forte ou em cozinhas, tecidos com algodão, como o brim, costumam ser mais frescos.'
   - question: 'Gabardine ou oxford: qual escolher para uniforme?'
     answer: 'O oxford tem trama tipo cesta, custo menor e é mais usado em camisas, coletes e fardamentos escolares simples. O gabardine tem trama sarjada, aspecto sedoso, mais resistência ao atrito e caimento de alfaiataria, sendo preferido em calças, jalecos e blazers. Para peças de uso diário intenso, o gabardine dura mais.'
   - question: 'Quantos metros de gabardine preciso para um jaleco?'
@@ -65,7 +65,7 @@ imageCredit:
 
 ## O que é o tecido gabardine
 
-O gabardine é um tecido plano de poliéster com trama sarjada, aquelas linhas diagonais finas que se vê na superfície. A construção em sarja dá a ele um aspecto sedoso, resistência alta e um caimento firme que não amassa com facilidade. A gramatura fica em torno de 225 g/m², com largura de 1,50 m.
+O gabardine é um tecido plano de poliéster com trama sarjada, aquelas linhas diagonais finas que se vê na superfície. A construção em sarja dá a ele um aspecto sedoso, resistência alta e um caimento firme que não amassa com facilidade. A gramatura fica em torno de 150 g/m², com largura de 1,50 m.
 
 É um clássico dos uniformes profissionais e escolares no Brasil. Calças de colégio, jalecos de laboratório e blazers de recepção costumam ser feitos de gabardine justamente pela durabilidade e pela facilidade de manutenção. Na Rosolen Têxtil ele é vendido por metro, em cores lisas.
 

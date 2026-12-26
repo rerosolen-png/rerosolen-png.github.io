@@ -7,7 +7,7 @@ category: alfaiataria-e-uniformes
 secondaryCategories: [tecidos-para-roupas]
 composition: '65% poliéster, 35% algodão'
 width: '1,50 m'
-weight: '150 g/m²'
+weight: '100 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco; o branco é levemente translúcido'
 touch: 'Macio, liso e seco'
@@ -46,7 +46,7 @@ related:
   - tricoline-estampado
 featured: false
 order: 16
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'A tricoline mista encolhe?'
     answer: 'Muito pouco. Com 65% de poliéster, o encolhimento costuma ficar abaixo de 1%, bem menor que o da tricoline 100% algodão. Na maioria das confecções o tecido é cortado sem pré-lavagem. Se a peça for muito ajustada ou tiver xadrez e listras para casar, lavar antes ainda é uma boa prática.'
@@ -69,7 +69,7 @@ imageCredit:
 
 A tricoline mista é um tecido plano de trama tela que combina 65% de poliéster com 35% de algodão. A mistura foi pensada para unir o melhor dos dois mundos: o toque e a respirabilidade do algodão com a durabilidade, a secagem rápida e a resistência a amassados do poliéster.
 
-Com largura de 1,50 m e gramatura em torno de 150 g/m², é um tecido leve, indicado para camisaria. É a tricoline preferida das confecções de uniforme, porque mantém a aparência de camisa bem passada ao longo do dia e suporta a rotina de lavagens industriais sem perder cor.
+Com largura de 1,50 m e gramatura em torno de 100 g/m², é um tecido leve, indicado para camisaria. É a tricoline preferida das confecções de uniforme, porque mantém a aparência de camisa bem passada ao longo do dia e suporta a rotina de lavagens industriais sem perder cor.
 
 ## Características da tricoline mista
 

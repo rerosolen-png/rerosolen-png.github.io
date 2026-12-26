@@ -7,7 +7,7 @@ category: cama-mesa-e-banho
 secondaryCategories: []
 composition: '86% PVC, 14% polipropileno'
 width: '1,40 m'
-weight: '300 g/m²'
+weight: '215 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco'
 touch: 'Liso e emborrachado na face; aveludado no verso'
@@ -20,9 +20,9 @@ uses:
   - 'Revestimento de paredes e portas de cozinha'
 characteristics:
   - 'Face de PVC estampada, impermeável e resistente a manchas'
-  - 'Verso de polipropileno aveludado, que protege o tampo do calor e não escorrega'
+  - 'Verso de polipropileno aveludado, que ameniza o calor de pratos quentes e não escorrega'
   - 'Dezenas de estampas: xadrez, florais, frutas, geométricos e infantis'
-  - 'Largura de 1,40 m, que cobre mesas de até quatro lugares em peça única'
+  - 'Largura de 1,40 m, que cobre em peça única mesas de até 1,10 m de largura'
   - 'Limpeza com pano úmido; não vai para a máquina'
 care:
   - 'Limpar com pano úmido, água e detergente neutro'
@@ -45,14 +45,14 @@ related:
   - nylon-600
 featured: false
 order: 30
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'A toalha térmica pode ser lavada na máquina?'
     answer: 'Não. O PVC não deve ir à máquina nem ser torcido. A limpeza é feita com pano úmido, água e detergente neutro, direto na mesa. Para sujeira mais pesada, lave à mão com esponja macia e deixe secar aberta, longe do sol. Nunca use alvejante, álcool ou esponja de aço, que riscam e ressecam o material.'
   - question: 'Quantos metros de toalha térmica para a mesa?'
     answer: 'Com 1,40 m de largura, use a largura como lado menor. Mesa de quatro lugares, com 1,20 m por 0,80 m, pede 1,80 m de material. Mesa de seis lugares, 2,30 m. Para mesas com mais de 1,10 m de largura, a queda lateral fica curta; nesse caso, considere uma toalha de tecido por cima ou a emenda de dois panos.'
   - question: 'Por que se chama toalha térmica?'
-    answer: 'Porque o verso tem uma camada aveludada, de polipropileno, que protege o tampo da mesa contra o calor de panelas, travessas e pratos quentes, além de evitar que a toalha escorregue. A face de PVC estampada protege contra líquidos e manchas. O conjunto substitui a dupla protetor de mesa mais toalha em uma peça só.'
+    answer: 'Porque o verso tem uma camada aveludada, de polipropileno, que protege o tampo da mesa contra o calor de travessas e pratos quentes, além de evitar que a toalha escorregue. Panelas saídas do fogo ainda pedem descanso de panela, porque o PVC marca com calor alto. A face de PVC estampada protege contra líquidos e manchas. O conjunto substitui a dupla protetor de mesa mais toalha em uma peça só.'
 image: ../../assets/tecidos/toalha-termica.jpg
 imageAlt: 'Tecido Toalha Térmica (PVC) por Metro: foto ilustrativa da textura e do caimento'
 imageCredit:
@@ -64,17 +64,17 @@ imageCredit:
 
 ## O que é o tecido toalha térmica
 
-A toalha térmica é uma toalha de mesa de PVC vendida por metro. A face é uma lâmina plástica estampada, impermeável e fácil de limpar; o verso é uma camada aveludada de polipropileno, que isola o calor de panelas e travessas e impede que a toalha escorregue do tampo. Com 86% de PVC e 14% de polipropileno, 1,40 m de largura e cerca de 300 g/m², ela reúne protetor de mesa e toalha em uma única peça.
+A toalha térmica é uma toalha de mesa de PVC vendida por metro. A face é uma lâmina plástica estampada, impermeável e fácil de limpar; o verso é uma camada aveludada de polipropileno, que ameniza o calor de pratos e travessas e impede que a toalha escorregue do tampo. Com 86% de PVC e 14% de polipropileno, 1,40 m de largura e cerca de 215 g/m², ela reúne protetor de mesa e toalha em uma única peça.
 
 É a solução das cozinhas de uso intenso: casas com crianças, refeitórios, cozinhas de sítio e áreas gourmet. Derramou, passou o pano, acabou. E as estampas, que vão do xadrez clássico aos florais e desenhos infantis, deixam a mesa alegre sem esforço.
 
 ## Características da toalha térmica
 
 - **Impermeável**: líquidos e gordura ficam na superfície.
-- **Proteção contra calor**, graças ao verso aveludado.
+- **Proteção contra o calor de pratos e travessas**, graças ao verso aveludado; panelas saídas do fogo pedem descanso de panela.
 - **Antideslizante**, não escorrega do tampo.
 - **Dezenas de estampas**, renovadas com frequência. Consulte as estampas disponíveis.
-- **Largura de 1,40 m**, em peça única para mesas de até quatro lugares.
+- **Largura de 1,40 m**, em peça única para mesas de até 1,10 m de largura.
 - **Durável**, com anos de uso em condições normais.
 
 ## Para que serve: ideias de uso

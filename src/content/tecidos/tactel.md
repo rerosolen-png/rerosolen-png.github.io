@@ -7,7 +7,7 @@ category: esportivos-e-fitness
 secondaryCategories: []
 composition: '100% poliéster'
 width: '1,60 m'
-weight: '150 a 160 g/m²'
+weight: '95 a 100 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco nas cores médias e escuras'
 touch: 'Macio, seco e levemente acetinado'
@@ -29,7 +29,7 @@ care:
   - 'Lavar à máquina em água fria, ciclo normal'
   - 'Não usar alvejante com cloro'
   - 'Secar à sombra; seca em minutos'
-  - 'Não passar; se necessário, ferro frio'
+  - 'Não passar; se necessário, ferro em temperatura baixa'
 colors: 'Preto, branco, marinho, royal, cinza, vermelho e verde, entre outros; consulte a cartela disponível'
 keywords:
   - 'tactel'
@@ -45,7 +45,7 @@ related:
   - helanca-escolar
 featured: false
 order: 14
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Tactel é a mesma coisa que nylon?'
     answer: 'Não, embora pareçam. O tactel é um tecido plano de poliéster texturizado, macio e silencioso. O nylon é feito de poliamida, costuma ser mais brilhante, mais liso e faz barulho ao esfregar. Os dois secam rápido, mas o tactel tem toque mais agradável na pele e é o padrão dos shorts e agasalhos esportivos.'
@@ -68,7 +68,7 @@ imageCredit:
 
 O tactel é um tecido plano de poliéster texturizado, leve, macio e de secagem rápida. O nome nasceu como marca de um fio e virou o termo comum para esse tipo de tecido esportivo. Diferente do nylon, ele é silencioso e tem toque suave, o que o tornou o padrão dos shorts, bermudas e agasalhos de treino.
 
-Com 1,60 m de largura e cerca de 150 g/m², o tactel rende bem e tem custo baixo por peça. Na Rosolen Têxtil ele é procurado por confecções de uniformes esportivos e escolares, times de várzea, academias e costureiras de Ribeirão Preto que fazem shorts para o verão.
+Com 1,60 m de largura e cerca de 100 g/m², o tactel rende bem e tem custo baixo por peça. Na Rosolen Têxtil ele é procurado por confecções de uniformes esportivos e escolares, times de várzea, academias e costureiras de Ribeirão Preto que fazem shorts para o verão.
 
 ## Características do tactel
 
@@ -107,7 +107,7 @@ O tactel é escorregadio: prenda os moldes com pesos ou alfinetes finos dentro d
 
 ## Cuidados e lavagem
 
-Lave à máquina em água fria, ciclo normal, com cores semelhantes e sem cloro. Seque à sombra; em minutos a peça está pronta. Não é preciso passar. Se quiser, use ferro frio, sem encostar em estampas de transfer. Evite secadora quente, que pode deixar o poliéster com brilho e marcas permanentes.
+Lave à máquina em água fria, ciclo normal, com cores semelhantes e sem cloro. Seque à sombra; em minutos a peça está pronta. Não é preciso passar. Se quiser, use ferro em temperatura baixa, sem encostar em estampas de transfer. Evite secadora quente, que pode deixar o poliéster com brilho e marcas permanentes.
 
 ## Tactel em Ribeirão Preto: por que comprar na Rosolen Têxtil
 

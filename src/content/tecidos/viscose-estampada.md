@@ -7,7 +7,7 @@ category: tecidos-para-roupas
 secondaryCategories: []
 composition: '100% viscose'
 width: '1,40 m'
-weight: '169 g/m²'
+weight: '120 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opacidade média'
 touch: 'Liso, macio e frio'
@@ -45,7 +45,7 @@ related:
   - viscolycra-estampada
 featured: true
 order: 20
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'A viscose estampada encolhe?'
     answer: 'Sim. A viscose pode encolher de 5% a 10% na primeira lavagem, principalmente no sentido do comprimento. Por isso o tecido deve ser molhado em água fria, seco à sombra e passado antes do corte. Depois dessa preparação, as peças prontas ficam estáveis e mantêm a medida nas lavagens seguintes, desde que não passem pela secadora.'
@@ -64,7 +64,7 @@ imageCredit:
 
 ## O que é o tecido viscose estampada
 
-A viscose estampada é um tecido plano feito com fibra de viscose, uma celulose regenerada obtida da polpa de madeira. Ela tem toque sedoso, caimento fluido e absorve a umidade quase como o algodão, por isso é o tecido de verão mais vendido nas lojas de tecidos de todo o país. Com largura de 1,40 m e gramatura em torno de 169 g/m², é leve sem ser transparente demais.
+A viscose estampada é um tecido plano feito com fibra de viscose, uma celulose regenerada obtida da polpa de madeira. Ela tem toque sedoso, caimento fluido e absorve a umidade quase como o algodão, por isso é o tecido de verão mais vendido nas lojas de tecidos de todo o país. Com largura de 1,40 m e gramatura em torno de 120 g/m², é leve sem ser transparente demais.
 
 As estampas são o grande atrativo: florais grandes e miúdos, folhagens tropicais, poás, listras, étnicos e desenhos de inspiração praiana. Como o tecido aceita muito bem a estamparia, as cores ficam vivas e com bom contraste. Consulte as estampas disponíveis, pois a coleção muda a cada temporada.
 

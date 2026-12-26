@@ -41,11 +41,11 @@ Para escolher, observe três propriedades: a elasticidade (quanto o tecido estic
 
 - **Elasticidade** é medida pelo quanto a malha estica. Malhas de dois sentidos esticam no comprimento e na largura; malhas de um sentido, principalmente na largura. Quanto mais elastano, maior a elasticidade.
 - **Recuperação** é a capacidade de voltar ao tamanho original. Uma malha com boa recuperação não embolsa no joelho e no cotovelo; o elastano é o responsável por isso.
-- **Gramatura** indica o peso: até 180 g/m² é leve (camisetas, blusas); de 180 a 300 g/m², média (vestidos, leggings); acima de 300 g/m², pesada (neoprene, montaria, moletom).
+- **Gramatura** indica o peso: até 160 g/m² é leve (blusas e camisetas finas); de 160 a 250 g/m², média (camisetas, vestidos); acima de 250 g/m², pesada (suplex, neoprene, montaria, moletom).
 
 ## Viscolycra
 
-A [viscolycra](/tecidos/viscolycra/) combina viscose (cerca de 95%) com elastano (4% a 5%). Tem de 1,65 m a 1,70 m de largura e gramatura entre 320 g/m² e 350 g/m², o que a deixa macia, fluida e com boa cobertura. A elasticidade é alta nos dois sentidos, com boa recuperação. É a malha das blusas básicas, t-shirts femininas, vestidos tubinho, saias e pijamas; a versão estampada é muito usada em vestidos longos de verão. Pede pré-lavagem, pois a viscose pode encolher um pouco.
+A [viscolycra](/tecidos/viscolycra/) combina viscose (cerca de 95%) com elastano (4% a 5%). Tem de 1,65 m a 1,70 m de largura e gramatura entre 190 g/m² e 210 g/m², o que a deixa macia, fluida e com boa cobertura. A elasticidade é alta nos dois sentidos, com boa recuperação. É a malha das blusas básicas, t-shirts femininas, vestidos tubinho, saias e pijamas; a versão estampada é muito usada em vestidos longos de verão. Pede pré-lavagem, pois a viscose pode encolher um pouco.
 
 ## Suplex
 
@@ -53,15 +53,15 @@ O [suplex](/tecidos/suplex/) é a malha fitness por excelência. A versão de po
 
 ## Helanca e helanquinha
 
-A [helanquinha](/tecidos/helanquinha/) (helanca leve) é 100% poliéster, com 1,80 m de largura e cerca de 195 g/m². Tem elasticidade média na largura, recuperação razoável e secagem rápida. É usada em camisetas de evento, regatas, abadás, coletes, forros de peças esportivas e decoração de festas. A helanca escolar é a versão pesada (250 g/m² a 300 g/m²), para calças e agasalhos de uniforme, com mais corpo e durabilidade.
+A [helanquinha](/tecidos/helanquinha/) (helanca leve) é 100% poliéster, com 1,80 m de largura e cerca de 110 g/m². Tem elasticidade média na largura, recuperação razoável e secagem rápida. É usada em camisetas de evento, regatas, abadás, coletes, forros de peças esportivas e decoração de festas. A helanca escolar é a versão pesada (250 g/m² a 300 g/m²), para calças e agasalhos de uniforme, com mais corpo e durabilidade.
 
 ## Malha PV
 
-A [malha PV](/tecidos/malha-pv/) mistura poliéster (67%) e viscose (33%), geralmente em formato tubular de 1,80 m, com cerca de 165 g/m². A elasticidade é baixa a média, sem elastano, e a recuperação é boa o suficiente para camisetas. É a malha padrão das camisetas de uniforme, promocionais e de lojas, porque amassa pouco, aceita serigrafia e bordado e tem custo acessível. A malha penteada 100% algodão (cerca de 190 g/m²) é a opção mais fresca e macia para camisetas de qualidade.
+A [malha PV](/tecidos/malha-pv/) mistura poliéster (67%) e viscose (33%), geralmente em formato tubular de 1,80 m, com cerca de 165 g/m². A elasticidade é baixa a média, sem elastano, e a recuperação é boa o suficiente para camisetas. É a malha padrão das camisetas de uniforme, promocionais e de lojas, porque amassa pouco, aceita serigrafia e bordado e tem custo acessível. A malha penteada 100% algodão (cerca de 160 g/m²) é a opção mais fresca e macia para camisetas de qualidade.
 
 ## Neoprene (scuba)
 
-O [neoprene](/tecidos/neoprene/) de costura é uma malha dupla de poliéster com elastano (94% e 6%), com 1,50 m de largura e cerca de 440 g/m². É encorpado, liso, com elasticidade média e ótima recuperação, e não precisa de forro nem de acabamento nas bordas. Faz saias evasê, vestidos estruturados, calças, blazers sem forro e peças de festa com corte limpo. A montaria, com textura twill e cerca de 500 g/m², é a prima mais pesada, usada em alfaiataria de malha.
+O [neoprene](/tecidos/neoprene/) de costura é uma malha dupla de poliéster com elastano (94% e 6%), com 1,50 m de largura e cerca de 290 g/m². É encorpado, liso, com elasticidade média e ótima recuperação, e não precisa de forro nem de acabamento nas bordas. Faz saias evasê, vestidos estruturados, calças, blazers sem forro e peças de festa com corte limpo. A montaria, com textura twill e de 300 a 330 g/m², é a prima mais pesada, usada em alfaiataria de malha.
 
 ## Ribana
 
@@ -69,27 +69,27 @@ A [ribana](/tecidos/ribana/) é uma malha canelada fina de algodão com elastano
 
 ## Canelada, liganete, dry-fit e outras
 
-- **Malha canelada (cotelê)**: poliéster com elastano, 1,60 m, cerca de 255 g/m²; sulcos verticais, muito elástica; croppeds, vestidos justos, conjuntos e roupas íntimas.
-- **Liganete (malha fria)**: poliéster com elastano, 1,60 m, cerca de 355 g/m²; toque gelado e fluido; lingerie, pijamas, camisolas e biquínis.
-- **Dry-fit**: 100% poliéster, 1,80 m, cerca de 240 g/m²; afasta o suor e seca rápido; camisetas esportivas e sublimação.
-- **Veludo cristal**: malha de poliéster com elastano e pelo brilhante, cerca de 360 g/m²; blusas, vestidos e peças de festa.
-- **Moletom e moletinho**: malha com avesso felpado, de 1,65 m a 1,80 m; casacos, calças e conjuntos de inverno.
+- **Malha canelada (cotelê)**: poliéster com elastano, 1,60 m, cerca de 160 g/m²; sulcos verticais, muito elástica; croppeds, vestidos justos, conjuntos e roupas íntimas.
+- **Liganete (malha fria)**: poliéster com elastano, 1,60 m, de 190 a 225 g/m²; toque gelado e fluido; lingerie, pijamas, camisolas e biquínis.
+- **Dry-fit**: 100% poliéster, 1,80 m, cerca de 130 g/m²; afasta o suor e seca rápido; camisetas esportivas e sublimação.
+- **Veludo cristal**: malha de poliéster com elastano e pelo brilhante, cerca de 240 g/m²; blusas, vestidos e peças de festa.
+- **Moletom e moletinho**: malha com avesso felpado (moletom) ou flanelado (moletinho), de 1,65 m a 1,80 m; casacos, calças e conjuntos de inverno.
 - **Tule de malha**: rede elástica leve; sobreposições, mangas e praia.
 
 ## Tabela comparativa
 
 | Malha           | Composição                 | Largura                 | Gramatura           | Elasticidade        | Recuperação | Principais usos              | Agulha              |
 | --------------- | -------------------------- | ----------------------- | ------------------- | ------------------- | ----------- | ---------------------------- | ------------------- |
-| Viscolycra      | 95% viscose, 5% elastano   | 1,65 m a 1,70 m         | 320 g/m² a 350 g/m² | Alta, dois sentidos | Boa         | Blusas, vestidos, pijamas    | Ponta bola 75 ou 80 |
+| Viscolycra      | 95% viscose, 5% elastano   | 1,65 m a 1,70 m         | 190 g/m² a 210 g/m² | Alta, dois sentidos | Boa         | Blusas, vestidos, pijamas    | Ponta bola 75 ou 80 |
 | Suplex          | 94% poliéster, 6% elastano | 1,65 m                  | 300 g/m²            | Alta, dois sentidos | Excelente   | Fitness, praia               | Stretch 75 ou 90    |
-| Helanquinha     | 100% poliéster             | 1,80 m                  | 195 g/m²            | Média, largura      | Razoável    | Camisetas, eventos           | Ponta bola 70 ou 80 |
+| Helanquinha     | 100% poliéster             | 1,80 m                  | 110 g/m²            | Média, largura      | Razoável    | Camisetas, eventos           | Ponta bola 70 ou 80 |
 | Helanca escolar | 100% poliéster             | 1,60 m a 1,80 m         | 250 g/m² a 300 g/m² | Média               | Boa         | Calças e agasalhos escolares | Ponta bola 80 ou 90 |
 | Malha PV        | 67% poliéster, 33% viscose | 1,80 m tubular          | 165 g/m²            | Baixa a média       | Boa         | Camisetas                    | Ponta bola 70 ou 80 |
-| Malha penteada  | 100% algodão               | Tubular                 | 190 g/m²            | Baixa a média       | Média       | Camisetas de algodão         | Ponta bola 70 ou 80 |
-| Neoprene        | 94% poliéster, 6% elastano | 1,50 m                  | 440 g/m²            | Média               | Excelente   | Saias, vestidos estruturados | Stretch 90          |
+| Malha penteada  | 100% algodão               | Tubular                 | 160 g/m²            | Baixa a média       | Média       | Camisetas de algodão         | Ponta bola 70 ou 80 |
+| Neoprene        | 94% poliéster, 6% elastano | 1,50 m                  | 290 g/m²            | Média               | Excelente   | Saias, vestidos estruturados | Stretch 90          |
 | Ribana          | Algodão com elastano       | 1,10 m a 1,20 m tubular | 200 g/m² a 250 g/m² | Muito alta, largura | Excelente   | Golas, punhos, bodies        | Ponta bola 75       |
-| Canelada        | 95% poliéster, 5% elastano | 1,60 m                  | 255 g/m²            | Alta                | Boa         | Croppeds, vestidos justos    | Stretch 75          |
-| Liganete        | 92% poliéster, 8% elastano | 1,60 m                  | 355 g/m²            | Alta, dois sentidos | Boa         | Lingerie, pijama, praia      | Stretch 75          |
+| Canelada        | 95% poliéster, 5% elastano | 1,60 m                  | 160 g/m²            | Alta                | Boa         | Croppeds, vestidos justos    | Stretch 75          |
+| Liganete        | 92% poliéster, 8% elastano | 1,60 m                  | 190 a 225 g/m²      | Alta, dois sentidos | Boa         | Lingerie, pijama, praia      | Stretch 75          |
 
 ## Agulha, ponto e acabamento para malhas
 

@@ -7,7 +7,7 @@ category: artesanato-e-patchwork
 secondaryCategories: [tecidos-para-roupas]
 composition: '100% algodão cru'
 width: '1,40 a 1,60 m'
-weight: '150 a 200 g/m²'
+weight: '140 a 180 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco nas gramaturas maiores; leve transparência no mais fino'
 touch: 'Seco, natural e levemente rústico'
@@ -20,12 +20,12 @@ uses:
   - 'Forros, bastidores de bordado e pintura'
 characteristics:
   - 'Tela simples em algodão sem alvejar, com pintinhas naturais da fibra'
-  - 'Gramatura média, entre 150 e 200 g/m²'
+  - 'Gramatura leve a média, entre 140 e 180 g/m²'
   - 'Absorve muito bem tintas e corantes'
   - 'Respirável, confortável e fácil de costurar'
   - 'Encolhe na primeira lavagem; pré-lavar antes de cortar'
 care:
-  - 'Pré-lavar em água morna antes de cortar: encolhe de 3% a 5%'
+  - 'Pré-lavar em água morna antes de cortar: pode encolher de 5% a 10%'
   - 'Lavar à máquina com sabão neutro, sem alvejante'
   - 'Secar à sombra'
   - 'Passar com ferro quente, ainda úmido'
@@ -45,10 +45,10 @@ related:
   - tricoline-100-algodao
 featured: false
 order: 22
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre algodão cru, lonita e sarja cru?'
-    answer: 'Os três são 100% algodão sem alvejar, mas mudam em peso e trama. O algodão cru é uma tela leve, de 150 a 200 g/m², para sacolas, tingimento e decoração. A lonita é uma tela pesada, em torno de 550 g/m², para bolsas estruturadas. A sarja cru tem trama diagonal, cerca de 240 g/m², e serve para roupas e tie-dye com mais corpo.'
+    answer: 'Os três são 100% algodão sem alvejar, mas mudam em peso e trama. O algodão cru é uma tela leve, de 140 a 180 g/m², para sacolas, tingimento e decoração. A lonita é uma tela pesada, em torno de 345 g/m², para bolsas estruturadas. A sarja cru tem trama diagonal, cerca de 240 g/m², e serve para roupas e tie-dye com mais corpo.'
   - question: 'O algodão cru serve para tingir em casa?'
     answer: 'Sim, é um dos melhores tecidos para tingimento caseiro, tie-dye e estamparia com tinta para tecido. Por não ter alvejamento, a fibra absorve bem o corante. Lave o tecido antes para tirar a goma, tinja ainda úmido e fixe a cor conforme a instrução do corante. O tom cru de fundo deixa as cores levemente terrosas.'
   - question: 'Quantas sacolas ecológicas saem de um metro de algodão cru?'
@@ -66,7 +66,7 @@ imageCredit:
 
 ## O que é o algodão cru
 
-O algodão cru é a tela de algodão em seu estado mais simples: fiada, tecida e sem alvejamento, sem tingimento e sem acabamento químico. Por isso tem o tom bege natural, com pequenos pontos escuros que são restos da própria planta. É um tecido honesto, barato e muito versátil, vendido por metro na Rosolen Têxtil com largura entre 1,40 e 1,60 m e gramatura de 150 a 200 g/m², conforme o lote.
+O algodão cru é a tela de algodão em seu estado mais simples: fiada, tecida e sem alvejamento, sem tingimento e sem acabamento químico. Por isso tem o tom bege natural, com pequenos pontos escuros que são restos da própria planta. É um tecido honesto, barato e muito versátil, vendido por metro na Rosolen Têxtil com largura entre 1,40 e 1,60 m e gramatura de 140 a 180 g/m², conforme o lote.
 
 Ele é diferente da [lonita](/tecidos/lonita/), que é uma tela bem mais pesada, e da [sarja cru](/tecidos/sarja-cru/), que tem trama diagonal e mais corpo. O algodão cru fica no meio: leve o bastante para uma roupa de verão e firme o bastante para uma sacola.
 
@@ -75,8 +75,8 @@ Ele é diferente da [lonita](/tecidos/lonita/), que é uma tela bem mais pesada,
 - **Fibra natural pura**, respirável e agradável na pele.
 - **Superfície sem tratamento**, que absorve tintas, corantes e colas com facilidade.
 - **Trama tela regular**, fácil de cortar no fio e de costurar.
-- **Gramatura média**, entre 150 e 200 g/m², com bom equilíbrio entre leveza e resistência.
-- **Encolhe na primeira lavagem**, entre 3% e 5%, e depois estabiliza.
+- **Gramatura leve a média**, entre 140 e 180 g/m², com bom equilíbrio entre leveza e resistência.
+- **Encolhe na primeira lavagem**, entre 5% e 10%, e depois estabiliza.
 - **Tom cru variável**: lotes diferentes podem ter beges um pouco distintos.
 
 ## Para que serve: ideias de uso

@@ -36,7 +36,7 @@ Na alfaiataria o tecido precisa segurar a modelagem; no uniforme, precisa aguent
 
 - **Composição**: misturas de poliéster com viscose ou algodão são o padrão, porque amassam pouco, secam rápido e mantêm a cor. O algodão puro é mais fresco, mas exige passar.
 - **Largura**: oxford, gabardine e two way costumam ter 1,50 m; brim e jeans podem chegar a 1,60 m. A largura maior reduz o consumo por peça.
-- **Gramatura**: camisas pedem tecidos leves (110 a 160 g/m²); calças, blazers e jalecos pedem médios e pesados (200 a 300 g/m²).
+- **Gramatura**: camisas pedem tecidos leves (100 a 140 g/m²); calças, blazers e jalecos pedem médios e encorpados (150 a 240 g/m²).
 - **Caimento**: two way, crepe de alfaiataria e poliviscose têm caimento fluido com estrutura; gabardine e brim são firmes e encorpados.
 - **Transparência**: tecidos de uniforme devem ser opacos. Tons claros de oxford fino podem pedir forro.
 - **Elasticidade**: sarja com elastano e two way dão mobilidade para quem passa o dia em pé ou agachado.

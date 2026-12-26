@@ -7,7 +7,7 @@ category: rendas-e-bordados
 secondaryCategories: [tecidos-para-festa-e-noivas]
 composition: '100% poliéster'
 width: '1,30 m'
-weight: '169 g/m²'
+weight: '130 g/m²'
 elasticity: 'Leve flexibilidade na diagonal; sem elastano'
 transparency: 'Semitransparente, com pouco tule à vista'
 touch: 'Macio, com relevo do bordado em toda a superfície'
@@ -45,7 +45,7 @@ related:
   - cetim-com-elastano
 featured: false
 order: 12
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'A renda acetinada precisa de forro?'
     answer: 'Sim, na maioria das peças. Embora o bordado cubra quase toda a largura, o fundo é um tule fino e a luz atravessa nos espaços entre os fios. Um forro de cetim charmousse na mesma cor realça o bordado; um forro em tom de pele cria o efeito de renda sobre a pele. Em saias de festa em camadas, o tule por baixo pode bastar.'
@@ -66,7 +66,7 @@ imageCredit:
 
 ## O que é o tecido renda acetinada bordada
 
-A renda acetinada bordada é uma renda de 100% poliéster com bordado de fio acetinado que cobre toda a largura do tule, deixando pouca base à vista. O resultado é um tecido denso e rico, com brilho suave e uniforme e relevo em toda a superfície. A largura é de 1,30 m e a gramatura fica em torno de 169 g/m², o que mantém a peça leve apesar da cobertura.
+A renda acetinada bordada é uma renda de 100% poliéster com bordado de fio acetinado que cobre toda a largura do tule, deixando pouca base à vista. O resultado é um tecido denso e rico, com brilho suave e uniforme e relevo em toda a superfície. A largura é de 1,30 m e a gramatura fica em torno de 130 g/m², o que mantém a peça leve apesar da cobertura.
 
 É a renda que ateliês de festa de Ribeirão Preto escolhem na Rosolen Têxtil para vestidos inteiros de madrinha, de formatura e de mãe da noiva.
 

@@ -45,7 +45,7 @@ related:
   - cetim-bucol
 featured: false
 order: 20
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O que é renda guipir?'
     answer: 'É uma renda sem fundo de tule: os motivos bordados ficam ligados uns aos outros por pequenas pontes de fio, e o espaço entre eles é vazado. Por isso é encorpada, firme e resistente, com desenho em relevo. Também é chamada de guipure. Serve para vestidos de noiva, blusas, barrados e decoração, com um visual mais estruturado que o das rendas de tule.'
@@ -93,7 +93,7 @@ Na decoração, serve para caminhos de mesa, barrados de toalha e detalhes de ce
 | Blusa ou top                           | 1,00 m a 1,30 m     |
 | Vestido midi inteiro em guipir         | 2,50 m a 3,00 m     |
 | Barrado de saia longa (faixa de 20 cm) | 0,50 m              |
-| Caminho de mesa de 2,00 m              | 0,60 m              |
+| Caminho de mesa de 2,00 m (peça única) | 2,00 m              |
 
 Os valores consideram largura de 1,30 m a 1,50 m e não incluem o forro.
 

@@ -7,7 +7,7 @@ category: forros-e-entretelas
 secondaryCategories: [malhas]
 composition: '100% poliéster'
 width: '1,65 m'
-weight: '120 a 130 g/m²'
+weight: '75 a 80 g/m²'
 elasticity: 'Muito alta, nos dois sentidos, com boa recuperação'
 transparency: 'Levemente transparente; opaco em camada dupla'
 touch: 'Leve, liso e macio, com textura fina de crepe'
@@ -29,7 +29,7 @@ care:
   - 'Lavar à mão ou à máquina em água fria, ciclo delicado'
   - 'Não usar alvejante'
   - 'Secar à sombra; seca em minutos'
-  - 'Não passar; se necessário, ferro frio'
+  - 'Não passar; se necessário, ferro em temperatura baixa'
 colors: 'Nude em vários tons, branco, preto e cores de festa; consulte a cartela disponível'
 keywords:
   - 'crepe segunda pele'
@@ -46,10 +46,10 @@ related:
   - renda-chantilly
 featured: false
 order: 14
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Por que usar um forro de malha e não um forro plano?'
-    answer: 'Quando o tecido de cima estica, o forro também precisa esticar, senão a peça perde a elasticidade e as costuras estouram. Rendas com elastano, tules de malha, malhas lurex e tecidos glitter pedem um forro de malha, como o crepe segunda pele. Para tecidos planos, como cetim e crepe de alfaiataria, o forro de tafetá ou de micro forro é o indicado.'
+    answer: 'Quando o tecido de cima estica, o forro também precisa esticar, senão a peça perde a elasticidade e as costuras estouram. Rendas com elastano, tules de malha, malhas lurex e tecidos glitter pedem um forro de malha, como o crepe segunda pele. Para tecidos planos, como cetim e crepe de alfaiataria, o forro de tafetá é o indicado.'
   - question: 'O crepe segunda pele é transparente?'
     answer: 'Em uma camada, ele é levemente transparente, o que funciona para blusas e sobreposições. Como forro de vestidos, costuma ser usado em camada dupla ou em tons de nude próximos à pele, que dão o efeito de pele à mostra sob a renda sem expor de verdade. Em cores escuras, uma camada já cobre bem.'
   - question: 'Quantos metros de crepe segunda pele preciso para forrar um vestido?'
@@ -69,7 +69,7 @@ imageCredit:
 
 O crepe segunda pele é um forro de malha: uma malha leve de poliéster com textura fina de crepe, elasticidade muito alta nos dois sentidos e toque que não gruda na pele. Ele foi feito para acompanhar tecidos elásticos e transparentes, como rendas com elastano, tules de malha e malhas com brilho, sem travar o movimento da peça.
 
-Com 1,65 m de largura e cerca de 125 g/m², é fino e não acrescenta volume. Na Rosolen Têxtil o crepe segunda pele vive ao lado das rendas e dos tules de festa, e é procurado por ateliês de noiva, confecções de moda festa e escolas de dança de Ribeirão Preto.
+Com 1,65 m de largura e cerca de 75 g/m², é fino e não acrescenta volume. Na Rosolen Têxtil o crepe segunda pele vive ao lado das rendas e dos tules de festa, e é procurado por ateliês de noiva, confecções de moda festa e escolas de dança de Ribeirão Preto.
 
 ## Características do crepe segunda pele
 
@@ -80,7 +80,7 @@ Com 1,65 m de largura e cerca de 125 g/m², é fino e não acrescenta volume. Na
 - **Seca rápido**, não amassa e não desfia.
 - **Levemente transparente** em camada única; opaco em camada dupla.
 
-Consulte os tons disponíveis: o nude certo depende da pele da cliente e da cor da renda. Para forrar tecidos planos sem elasticidade, use o [micro forro](/tecidos/micro-forro/), que não estica.
+Consulte os tons disponíveis: o nude certo depende da pele da cliente e da cor da renda. Para forrar tecidos planos sem elasticidade, use o [tafetá bember](/tecidos/tafeta-bember/), que não estica; o [micro forro](/tecidos/micro-forro/) é uma malha leve, com pouca elasticidade.
 
 ## Para que serve: ideias de uso
 
@@ -108,7 +108,7 @@ Corte o forro com os mesmos moldes do tecido principal, com a mesma redução de
 
 ## Cuidados e lavagem
 
-Lave à mão ou à máquina em água fria, ciclo delicado, de preferência em saquinho de lavagem. Não use cloro. Seque à sombra; em minutos a peça está seca. Não é preciso passar. Se precisar, use ferro frio pelo avesso. Evite secadora e ferro quente, que podem deixar o poliéster com brilho e marcas.
+Lave à mão ou à máquina em água fria, ciclo delicado, de preferência em saquinho de lavagem. Não use cloro. Seque à sombra; em minutos a peça está seca. Não é preciso passar. Se precisar, use ferro em temperatura baixa pelo avesso. Evite secadora e ferro quente, que podem deixar o poliéster com brilho e marcas.
 
 ## Crepe segunda pele em Ribeirão Preto: por que comprar na Rosolen Têxtil
 

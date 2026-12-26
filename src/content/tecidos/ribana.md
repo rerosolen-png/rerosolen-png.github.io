@@ -13,7 +13,7 @@ transparency: 'Opaca'
 touch: 'Macio, firme e canelado'
 uses:
   - 'Punhos, golas e barras de moletom'
-  - 'Golas de camiseta e polo'
+  - 'Golas de camiseta, redondas ou em V'
   - 'Bodies, macacões e roupas de bebê'
   - 'Blusas segunda pele e gola alta'
   - 'Cós de calças de malha'
@@ -46,7 +46,7 @@ related:
   - moletinho
 featured: false
 order: 34
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual o tamanho certo da ribana para uma gola de camiseta?'
     answer: 'A regra prática é cortar a tira de ribana com 70% a 80% da medida do decote, no sentido da largura da malha, e com o dobro da altura desejada mais as margens. Uma gola de 2 cm de altura acabada, por exemplo, usa uma tira de 5 cm. Estique a ribana por igual ao costurar para que a gola fique plana e sem ondas.'
@@ -82,7 +82,7 @@ Além da ribana de algodão com elastano, existem versões em poliéster e visco
 
 ## Para que serve: ideias de uso
 
-O uso número um são os **punhos, barras e golas de moletom e de jaquetas de malha**. Em camisetas e polos, a ribana faz a gola redonda ou em V. Em calças de moletom, compõe o cós e os punhos das pernas.
+O uso número um são os **punhos, barras e golas de moletom e de jaquetas de malha**. Em camisetas, a ribana faz a gola redonda ou em V. Em calças de moletom, compõe o cós e os punhos das pernas.
 
 Na moda infantil, a ribana é a malha inteira de **bodies, macacões, calças de bebê e toucas**, porque estica para vestir e volta ao lugar. Na moda adulta, aparece em blusas segunda pele, golas altas, faixas de cabelo e croppeds justos. Para peças inteiras com visual canelado mais leve, veja a [malha canelada](/tecidos/malha-canelada/).
 

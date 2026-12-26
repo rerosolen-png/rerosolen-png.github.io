@@ -7,7 +7,7 @@ category: tecidos-para-roupas
 secondaryCategories: []
 composition: '100% poliéster'
 width: '1,50 m'
-weight: '260 g/m²'
+weight: 'Cerca de 175 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco'
 touch: 'Seco, texturizado e com corpo'
@@ -45,7 +45,7 @@ related:
   - oxford
 featured: false
 order: 38
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Linho rústico de poliéster tem linho na composição?'
     answer: 'Não. Ele é 100% poliéster, tecido com fios de espessura irregular que reproduzem a textura e o visual do linho. A vantagem é prática: não amassa, não encolhe, seca rápido e custa menos para manter. A desvantagem é o frescor, menor que o das fibras naturais, já que o poliéster absorve pouca umidade.'
@@ -66,7 +66,7 @@ imageCredit:
 
 O linho rústico de poliéster é um tecido plano 100% poliéster tecido com fios de espessura irregular, que formam a textura característica do linho. Alguns fios tintos correm no sentido do comprimento e reforçam o aspecto artesanal. É a opção para quem quer o visual do linho com a praticidade do sintético: não amassa, não encolhe e seca em poucas horas.
 
-Com largura de 1,50 m e gramatura em torno de 260 g/m², ele tem corpo médio e caimento estruturado. Serve para roupas de uso diário, uniformes e até peças de decoração leve.
+Com largura de 1,50 m e gramatura em torno de 175 g/m², ele tem corpo médio e caimento estruturado. Serve para roupas de uso diário, uniformes e até peças de decoração leve.
 
 ## Características do tecido linho rústico de poliéster
 

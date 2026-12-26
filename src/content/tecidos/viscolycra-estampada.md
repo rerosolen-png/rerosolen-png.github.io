@@ -7,7 +7,7 @@ category: malhas
 secondaryCategories: []
 composition: '95% viscose, 5% elastano'
 width: '1,70 m'
-weight: '250 a 330 g/m²'
+weight: 'Cerca de 190 g/m²'
 elasticity: 'Alta, nos dois sentidos, com boa recuperação'
 transparency: 'Opaca'
 touch: 'Macio, fresco e fluido'
@@ -45,7 +45,7 @@ related:
   - liganete
 featured: false
 order: 22
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'A estampa da viscolycra desbota com o tempo?'
     answer: 'Com os cuidados certos, a estampa dura muitas lavagens. Lave em água fria, com a peça pelo avesso, sem cloro, e seque à sombra. O sol direto e a secadora quente são os maiores inimigos da cor. Como a viscose tinge com ótimo rendimento, as estampas costumam manter a intensidade por bastante tempo.'

@@ -7,7 +7,7 @@ category: forros-e-entretelas
 secondaryCategories: []
 composition: '100% poliéster'
 width: '1,50 m'
-weight: '57 g/m²'
+weight: '40 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Semitransparente nas cores claras'
 touch: 'Liso, fino e escorregadio'
@@ -19,7 +19,7 @@ uses:
   - 'Fantasias, faixas e decoração de festa'
   - 'Bases para bordado e artesanato'
 characteristics:
-  - 'Forro muito leve, em torno de 57 g/m²'
+  - 'Forro muito leve, em torno de 40 g/m²'
   - 'Superfície lisa, que desliza sobre a pele e sobre outros tecidos'
   - 'Amassa pouco e seca rápido'
   - 'Grande variedade de cores para combinar com o tecido principal'
@@ -45,7 +45,7 @@ related:
   - manta-termocolante
 featured: true
 order: 10
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Quantos metros de forro tafetá preciso para um vestido?'
     answer: 'Como regra, o forro usa a mesma metragem do tecido principal, descontando mangas, golas e detalhes que não são forrados. Um vestido midi simples pede de 2,00 m a 2,50 m de forro na largura de 1,50 m. Saias ficam entre 1,00 m e 1,50 m. Jaquetas curtas usam cerca de 1,20 m, incluindo as mangas.'
@@ -64,7 +64,7 @@ imageCredit:
 
 ## O que é o forro tafetá bember
 
-O forro tafetá, conhecido no mercado como bember, é o forro clássico da confecção brasileira. É um tecido plano de poliéster, muito leve e liso, feito para ficar escondido dentro da roupa. Ele impede que o tecido principal cole no corpo, esconde as costuras e dá acabamento profissional a vestidos, saias e jaquetas. Na Rosolen Têxtil o forro tafetá é vendido por metro, com 1,50 m de largura e cerca de 57 g/m².
+O forro tafetá, conhecido no mercado como bember, é o forro clássico da confecção brasileira. É um tecido plano de poliéster, muito leve e liso, feito para ficar escondido dentro da roupa. Ele impede que o tecido principal cole no corpo, esconde as costuras e dá acabamento profissional a vestidos, saias e jaquetas. Na Rosolen Têxtil o forro tafetá é vendido por metro, com 1,50 m de largura e cerca de 40 g/m².
 
 É o forro de melhor custo por metro e com a cartela de cores mais ampla, por isso quase toda confecção o tem na prateleira.
 

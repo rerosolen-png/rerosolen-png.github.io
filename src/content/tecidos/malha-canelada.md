@@ -7,7 +7,7 @@ category: malhas
 secondaryCategories: []
 composition: '95% poliéster, 5% elastano'
 width: '1,60 m'
-weight: '250 a 260 g/m²'
+weight: 'Cerca de 160 g/m²'
 elasticity: 'Alta, nos dois sentidos, com boa recuperação'
 transparency: 'Opaca na maioria das cores'
 touch: 'Macio, com relevo de canelado'
@@ -46,12 +46,12 @@ related:
   - suplex
 featured: false
 order: 16
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Malha canelada e ribana são a mesma coisa?'
     answer: 'Não. As duas têm colunas em relevo, mas a ribana é uma malha mais fechada, geralmente de algodão com elastano, estreita e pensada para punhos, golas e barras. A malha canelada, ou cotelê, é mais larga, mais leve e tem o canelado como estética da peça inteira: croppeds, vestidos e tops. Dá para usar a canelada em golas, mas o inverso raramente funciona.'
   - question: 'A malha canelada marca o corpo?'
-    answer: 'Ela acompanha a silhueta, porque tem elastano e caimento ajustado, mas as colunas em relevo disfarçam pequenas marcas e dão estrutura visual. Em cores claras, uma gramatura de 250 g/m² cobre bem sem forro. Se quiser um efeito mais solto, aumente a folga da modelagem ou corte a peça no viés da malha.'
+    answer: 'Ela acompanha a silhueta, porque tem elastano e caimento ajustado, mas as colunas em relevo disfarçam pequenas marcas e dão estrutura visual. Nas cores médias e escuras, ela cobre bem sem forro; nos tons claros, confira a transparência com a malha esticada. Se quiser um efeito mais solto, aumente a folga da modelagem ou corte a peça no viés da malha.'
   - question: 'Quantos metros de malha canelada preciso para um vestido?'
     answer: 'Na largura de 1,60 m, um vestido midi justo de alças consome cerca de 1,30 m a 1,50 m. Um cropped de manga curta usa 0,50 m e um conjunto de top e saia curta fica em torno de 1,00 m. Como a malha estica, os moldes costumam ser mais estreitos do que a medida do corpo.'
 image: ../../assets/tecidos/malha-canelada.jpg
@@ -67,7 +67,7 @@ imageCredit:
 
 A malha canelada, conhecida também como cotelê ou canelado, é uma malha com colunas em relevo que correm no sentido do comprimento. A estrutura alterna pontos de frente e de costas, criando o efeito de frisos. Com 95% de poliéster e 5% de elastano, ela estica nos dois sentidos e volta à forma, o que a torna perfeita para peças ajustadas.
 
-Vendida na largura de 1,60 m e com cerca de 250 g/m², a malha canelada tem corpo suficiente para vestidos e saias sem forro, mas continua leve e confortável. Na Rosolen Têxtil ela é uma das malhas mais procuradas pelas marcas de moda feminina de Ribeirão Preto, sobretudo para coleções de verão e meia-estação.
+Vendida na largura de 1,60 m e com cerca de 160 g/m², a malha canelada é leve e confortável, com corpo suficiente para vestidos e saias nas cores médias e escuras. Na Rosolen Têxtil ela é uma das malhas mais procuradas pelas marcas de moda feminina de Ribeirão Preto, sobretudo para coleções de verão e meia-estação.
 
 ## Características da malha canelada
 

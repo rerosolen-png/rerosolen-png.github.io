@@ -20,7 +20,7 @@ uses:
   - 'Toalhas de piquenique e de Natal'
 characteristics:
   - 'Xadrez tecido com fios tintos, visível dos dois lados'
-  - 'Detalhe dobby em relevo no sentido do comprimento'
+  - 'Detalhe dobby em relevo em toda a extensão do tecido'
   - 'Poliéster que não desbota, não encolhe e amassa pouco'
   - 'Largura de 1,50 m, que rende toalhas de até seis lugares'
   - 'Opaco, com corpo médio e caimento reto'
@@ -45,10 +45,10 @@ related:
   - chita
 featured: false
 order: 28
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O xadrez do oxford é estampado ou tecido?'
-    answer: 'É tecido: os quadros são formados por fios tintos no urdume e na trama, com um detalhe dobby em relevo que corre no sentido do comprimento. Por isso o padrão aparece dos dois lados, não desbota e não descasca, e o tecido tem avesso aproveitável. É um xadrez clássico de cozinha, no estilo das toalhas de cantina.'
+    answer: 'É tecido: os quadros são formados por fios tintos no urdume e na trama, com um detalhe dobby em relevo em toda a extensão do tecido. Por isso o padrão aparece dos dois lados, não desbota e não descasca, e o tecido tem avesso aproveitável. É um xadrez clássico de cozinha, no estilo das toalhas de cantina.'
   - question: 'Quantos metros de oxford xadrez para uma toalha de mesa?'
     answer: 'Na largura de 1,50 m, uma toalha para mesa de quatro lugares consome 2,00 m, e para seis lugares, 2,50 m. Para jogos americanos de 45 x 33 cm, 0,70 m rendem seis peças. Como o xadrez tem repetição, acrescente de 10 a 20 cm para alinhar os quadros nas bainhas e nos cantos.'
   - question: 'O oxford xadrez serve para festa junina?'
@@ -64,14 +64,14 @@ imageCredit:
 
 ## O que é o tecido oxford xadrez
 
-O oxford xadrez é um tecido de poliéster em que os quadros não são estampados, e sim tecidos com fios tintos no urdume e na trama. O resultado é o xadrez clássico de cozinha, aquele das toalhas de cantina e pizzaria, com um detalhe dobby em relevo que corre no sentido do comprimento e dá textura ao tecido. Como o padrão é tecido, ele aparece igual dos dois lados.
+O oxford xadrez é um tecido de poliéster em que os quadros não são estampados, e sim tecidos com fios tintos no urdume e na trama. O resultado é o xadrez clássico de cozinha, aquele das toalhas de cantina e pizzaria, com um detalhe dobby em relevo, presente em toda a extensão, que dá textura ao tecido. Como o padrão é tecido, ele aparece igual dos dois lados.
 
 Vendido com 1,50 m de largura e gramatura em torno de 140 g/m², ele tem o corpo certo para cair reto na mesa e a praticidade do poliéster: não encolhe, não desbota e amassa pouco. A cartela traz quadros de médio tamanho em vermelho, preto, marsala, rosa, azul e verde sobre fundo branco. Consulte as cores disponíveis.
 
 ## Características do oxford xadrez
 
 - **Xadrez tecido**, com cor firme e dupla face.
-- **Relevo dobby** discreto no sentido do comprimento.
+- **Relevo dobby** discreto em toda a extensão do tecido.
 - **100% poliéster**: lavagem fácil, secagem rápida e pouco amassado.
 - **Largura de 1,50 m**, para toalhas de quatro a seis lugares.
 - **Opaco**, com caimento reto.

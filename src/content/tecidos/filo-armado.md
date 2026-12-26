@@ -7,7 +7,7 @@ category: tecidos-para-festa-e-noivas
 secondaryCategories: []
 composition: '100% poliamida'
 width: '3,16 m'
-weight: '63 g/m²'
+weight: 'Cerca de 20 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Transparente'
 touch: 'Firme, seco e áspero'
@@ -21,7 +21,7 @@ uses:
 characteristics:
   - 'Rede de poliamida com acabamento rígido e alta sustentação'
   - 'Largura de 3,16 m, a maior entre os tules de armação'
-  - 'Gramatura de 63 g/m², leve para o volume que oferece'
+  - 'Gramatura em torno de 20 g/m², muito leve para o volume que oferece'
   - 'Não desfia e não precisa de bainha'
   - 'Malha um pouco mais aberta que a do tule de armação de poliéster'
 care:
@@ -45,7 +45,7 @@ related:
   - tafeta-bember
 featured: false
 order: 22
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Filó armado e tule de armação são a mesma coisa?'
     answer: 'São parecidos na função, mas não são iguais. O filó armado é de poliamida, tem 3,16 m de largura e uma malha um pouco mais aberta e mais firme. O tule de armação é de poliéster, com 2,80 m. O filó segura mais volume com menos camadas e é o preferido para anáguas de noiva e tutus prato; o tule de armação é um pouco mais macio.'
@@ -64,7 +64,7 @@ imageCredit:
 
 ## O que é o tecido filó armado
 
-O filó armado é uma rede de 100% poliamida com acabamento rígido, feita para estruturar saias e dar volume. A largura de 3,16 m é a maior entre os tecidos de armação, e a gramatura de 63 g/m² mantém a peça leve apesar da firmeza. Na prática, é o tecido que faz um vestido de noiva princesa ficar aberto e um tutu de balé se manter na horizontal.
+O filó armado é uma rede de 100% poliamida com acabamento rígido, feita para estruturar saias e dar volume. A largura de 3,16 m é a maior entre os tecidos de armação, e a gramatura em torno de 20 g/m² mantém a peça leve apesar da firmeza. Na prática, é o tecido que faz um vestido de noiva princesa ficar aberto e um tutu de balé se manter na horizontal.
 
 Na Rosolen Têxtil, ele atende ateliês de noivas, escolas de dança e produtores de fantasia de Ribeirão Preto que precisam de volume com poucas camadas.
 
@@ -99,7 +99,7 @@ Os valores variam com o franzido e a quantidade de camadas.
 
 ## Dicas de costura e modelagem
 
-Corte em camadas sobrepostas com cortador circular ou tesoura grande, usando pesos para segurar a rede. Use **agulha universal 80 ou 90**, linha de poliéster forte e ponto reto de 3,0 a 3,5 mm. Como a rede é aberta, franza com duas linhas paralelas para distribuir o volume por igual.
+Corte em camadas sobrepostas com cortador circular ou tesoura grande, usando pesos para segurar a rede. Use **agulha universal 70 ou 80**, linha de poliéster forte e ponto reto de 3,0 a 3,5 mm. Como a rede é aberta, franza com duas linhas paralelas para distribuir o volume por igual.
 
 Em anáguas, costure cada camada a uma faixa de cós de algodão ou tafetá e aumente o comprimento das camadas de dentro para fora. Para controlar a abertura, intercale camadas de filó armado e de tule macio. Em tutus de balé, fixe as camadas em uma calcinha de base, com comprimentos decrescentes do quadril para o cós. Bordas podem ficar cruas ou receber fita de cetim para suavizar.
 

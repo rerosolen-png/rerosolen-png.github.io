@@ -7,7 +7,7 @@ category: tecidos-para-roupas
 secondaryCategories: []
 composition: '97% algodão, 3% elastano'
 width: '1,50 m'
-weight: '162 g/m² (lisa) a 180 g/m² (estampada)'
+weight: '110 g/m² (lisa) a 120 g/m² (estampada)'
 elasticity: 'Leve, no sentido da largura'
 transparency: 'Opaco'
 touch: 'Macio e fresco, com leve flexibilidade'
@@ -45,7 +45,7 @@ related:
   - linho-com-elastano
 featured: false
 order: 14
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'A tricoline com elastano estica muito?'
     answer: 'Não. O elastano representa apenas 3% da composição, então a elasticidade é leve, em torno de 10% a 15% no sentido da largura, e o tecido continua sendo um plano, não uma malha. O ganho está no conforto: a camisa acompanha os movimentos dos braços e das costas sem repuxar, e a peça volta ao formato original depois de esticada.'
@@ -66,7 +66,7 @@ imageCredit:
 
 A tricoline com elastano é a tricoline de algodão que ganhou um pequeno percentual de fio elástico na trama. A composição mais comum é 97% algodão e 3% elastano, o suficiente para o tecido ceder alguns centímetros no sentido da largura e voltar ao lugar. Visualmente ela é igual à [tricoline 100% algodão](/tecidos/tricoline-100-algodao/): trama tela lisa, superfície uniforme e toque fresco.
 
-A largura é de 1,50 m e a gramatura fica entre 162 g/m² na versão lisa e cerca de 180 g/m² na estampada. É o tecido ideal para quem gosta do aspecto do algodão, mas quer uma camisa que acompanhe os movimentos do corpo sem repuxar nas costas e nos braços.
+A largura é de 1,50 m e a gramatura fica entre cerca de 110 g/m² na versão lisa e 120 g/m² na estampada. É o tecido ideal para quem gosta do aspecto do algodão, mas quer uma camisa que acompanhe os movimentos do corpo sem repuxar nas costas e nos braços.
 
 ## Características do tecido tricoline com elastano
 

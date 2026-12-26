@@ -7,7 +7,7 @@ category: alfaiataria-e-uniformes
 secondaryCategories: []
 composition: '80% poliéster, 20% viscose'
 width: '1,50 m'
-weight: '278 g/m²'
+weight: '185 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco'
 touch: 'Macio, leve e levemente texturizado'
@@ -46,7 +46,7 @@ related:
   - linho-misto
 featured: false
 order: 28
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Poliviscose é boa para terno?'
     answer: 'Sim. É a alfaiataria mais usada em ternos de uniforme e em ternos de custo acessível. A viscose dá toque macio e caimento próximo ao da lã, enquanto o poliéster mantém o terno sem amassar e com a cor firme. Para um terno de uso formal diário, é uma escolha equilibrada entre aparência, conforto e manutenção.'
@@ -67,7 +67,7 @@ imageCredit:
 
 A poliviscose é uma alfaiataria plana que combina 80% de poliéster com 20% de viscose. A viscose entra para dar toque macio, caimento mais próximo ao da lã e um pouco de respirabilidade; o poliéster garante durabilidade, resistência a amassados e custo controlado. A trama tem leve textura, típica dos tecidos de terno.
 
-Com largura de 1,50 m e gramatura em torno de 278 g/m², é o tecido indicado para ternos, paletós, coletes e calças que precisam parecer alfaiataria tradicional sem o preço nem os cuidados da lã. Na Rosolen Têxtil é vendida por metro, em tons sóbrios.
+Com largura de 1,50 m e gramatura em torno de 185 g/m², é o tecido indicado para ternos, paletós, coletes e calças que precisam parecer alfaiataria tradicional sem o preço nem os cuidados da lã. Na Rosolen Têxtil é vendida por metro, em tons sóbrios.
 
 ## Características da poliviscose
 

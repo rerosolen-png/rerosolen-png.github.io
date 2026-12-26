@@ -7,7 +7,7 @@ category: tecidos-para-festa-e-noivas
 secondaryCategories: []
 composition: '100% poliéster'
 width: '1,12 m'
-weight: '90 g/m²'
+weight: 'Cerca de 80 g/m²'
 elasticity: 'Leve flexibilidade na diagonal; sem elastano'
 transparency: 'Semitransparente entre as lantejoulas'
 touch: 'Liso e frio nas lantejoulas, com base de tule macia'
@@ -45,7 +45,7 @@ related:
   - lame
 featured: false
 order: 30
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O paetê tem direção no corte?'
     answer: 'Sim. As lantejoulas ficam sobrepostas como escamas, apontando para um lado. Todas as partes da peça devem ser cortadas no mesmo sentido, para que o brilho fique uniforme e as lantejoulas não levantem. Marque a direção no avesso antes de cortar e evite inverter moldes para economizar tecido.'
@@ -64,7 +64,7 @@ imageCredit:
 
 ## O que é o tecido paetê
 
-O paetê é um tecido de festa feito com lantejoulas brilhantes costuradas sobre uma base de tule de 100% poliéster. É leve para um tecido de lantejoulas, com cerca de 90 g/m², e tem largura de 1,12 m, menor que a dos tecidos de moda. As lantejoulas ficam sobrepostas em escamas, o que cria um brilho forte e um movimento de luz quando a peça se mexe.
+O paetê é um tecido de festa feito com lantejoulas brilhantes costuradas sobre uma base de tule de 100% poliéster. É leve para um tecido de lantejoulas, com cerca de 80 g/m², e tem largura de 1,12 m, menor que a dos tecidos de moda. As lantejoulas ficam sobrepostas em escamas, o que cria um brilho forte e um movimento de luz quando a peça se mexe.
 
 Na Rosolen Têxtil, é o tecido de carnaval por excelência, procurado por blocos, escolas de samba e ateliês de fantasia de Ribeirão Preto.
 

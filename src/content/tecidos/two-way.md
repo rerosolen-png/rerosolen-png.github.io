@@ -7,7 +7,7 @@ category: alfaiataria-e-uniformes
 secondaryCategories: []
 composition: '96% poliéster, 4% elastano'
 width: '1,47 m'
-weight: '323 g/m²'
+weight: '220 g/m²'
 elasticity: 'Elasticidade nos dois sentidos (largura e comprimento)'
 transparency: 'Opaco'
 touch: 'Macio, encorpado e liso'
@@ -46,7 +46,7 @@ related:
   - montaria
 featured: true
 order: 22
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Por que o tecido se chama two way?'
     answer: 'O nome vem do inglês e indica que o tecido estica em dois sentidos: na largura e no comprimento. Isso acontece porque o fio de elastano está presente tanto na trama quanto no urdume. O resultado é uma alfaiataria que acompanha o corpo em todos os movimentos, sem deformar.'
@@ -67,7 +67,7 @@ imageCredit:
 
 ## O que é o tecido two way
 
-O two way é um tecido plano de alfaiataria feito com 96% de poliéster e 4% de elastano, tecido de forma que o fio elástico atue nos dois sentidos: largura e comprimento. É daí que vem o nome. Com gramatura em torno de 323 g/m² e largura de 1,47 m, ele é encorpado, macio e muito durável.
+O two way é um tecido plano de alfaiataria feito com 96% de poliéster e 4% de elastano, tecido de forma que o fio elástico atue nos dois sentidos: largura e comprimento. É daí que vem o nome. Com gramatura em torno de 220 g/m² e largura de 1,47 m, ele é encorpado, macio e muito durável.
 
 É um dos tecidos mais usados por fábricas de uniforme no Brasil, porque une aparência de alfaiataria, conforto de movimento e resistência a lavagens industriais. Na Rosolen Têxtil o two way é vendido por metro, em cores lisas, para ateliês e para confecções que compram em quantidade.
 

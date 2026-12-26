@@ -7,7 +7,7 @@ category: alfaiataria-e-uniformes
 secondaryCategories: []
 composition: '100% poliéster'
 width: '1,50 m'
-weight: '231 g/m²'
+weight: 'Cerca de 155 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco'
 touch: 'Firme, encorpado e levemente texturizado'
@@ -45,7 +45,7 @@ related:
   - two-way
 featured: false
 order: 12
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre oxford melange e oxford liso?'
     answer: 'O oxford liso tem uma cor só, uniforme em toda a superfície. O melange usa fios de dois tons misturados, o que cria o efeito mescla, parecido com o de ternos de lã. Ele também é um pouco mais pesado e encorpado. Nos dois casos a composição é 100% poliéster e os cuidados são os mesmos.'
@@ -66,7 +66,7 @@ imageCredit:
 
 O oxford melange é uma variação do oxford tradicional em que a trama combina fios de dois tons próximos. O resultado é o efeito mescla, aquele visual pontilhado típico dos tecidos de lã de alfaiataria, só que em 100% poliéster e com a praticidade do oxford comum.
 
-É um tecido plano, com largura de 1,50 m e gramatura em torno de 231 g/m², ou seja, um pouco mais pesado e encorpado que o oxford liso. Essa diferença faz dele a escolha certa para paletós, calças e conjuntos de uniforme que precisam de aparência mais sofisticada sem perder a facilidade de manutenção.
+É um tecido plano, com largura de 1,50 m e gramatura em torno de 155 g/m², ou seja, um pouco mais pesado e encorpado que o oxford liso. Essa diferença faz dele a escolha certa para paletós, calças e conjuntos de uniforme que precisam de aparência mais sofisticada sem perder a facilidade de manutenção.
 
 ## Características do oxford melange
 

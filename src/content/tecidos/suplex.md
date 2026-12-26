@@ -22,8 +22,8 @@ characteristics:
   - 'Alta elasticidade com recuperação imediata, sem embolsar nos joelhos'
   - 'Opaco e encorpado, cobre bem mesmo esticado'
   - 'Versão poliéster: ótimo custo e cores vivas que resistem às lavagens'
-  - 'Versão poliamida: toque mais macio, proteção UV50+ e melhor resistência ao cloro'
-  - 'Seca rápido e não retém odor com facilidade'
+  - 'Versão poliamida: toque mais macio, mais elastano e proteção UV50+'
+  - 'Seca rápido e aguenta lavagens frequentes'
   - 'Aceita sublimação na versão poliéster em fundo branco'
 care:
   - 'Lavar à mão ou à máquina em água fria, ciclo delicado, pelo avesso'
@@ -46,10 +46,10 @@ related:
   - helanquinha
 featured: true
 order: 10
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre suplex de poliéster e suplex de poliamida?'
-    answer: 'A base muda e com ela o toque, o preço e a durabilidade. O suplex de poliéster tem cores muito vivas, custo menor e aceita sublimação; é a escolha para produção em volume. O suplex de poliamida é mais macio, tem mais elastano, proteção UV50+ e aguenta melhor cloro e suor, por isso vai para linhas premium, praia e piscina.'
+    answer: 'A base muda e com ela o toque, o preço e a durabilidade. O suplex de poliéster tem cores muito vivas, custo menor e aceita sublimação; é a escolha para produção em volume. O suplex de poliamida é mais macio, tem mais elastano e proteção UV50+, por isso vai para linhas premium e moda praia; depois da piscina, enxágue a peça, porque o cloro desgasta o elastano.'
   - question: 'Suplex fica transparente ao esticar?'
     answer: 'Um suplex de boa gramatura, em torno de 290 a 300 g/m², cobre bem mesmo em leggings justas e na posição de agachamento. Cores muito claras, como branco e nude, merecem um teste de transparência antes do corte, esticando o retalho sobre a mão. Se houver dúvida, forre o gancho e o cós com a própria malha.'
   - question: 'Quantos metros de suplex preciso para uma legging?'
@@ -67,7 +67,7 @@ imageCredit:
 
 O suplex é a malha padrão da moda fitness brasileira. Trata-se de uma malha de poliéster ou poliamida com alto teor de elastano, encorpada, opaca e com elasticidade muito alta nos dois sentidos. É o tecido das leggings, dos tops e dos macaquinhos de academia, e também de biquínis e maiôs.
 
-Existem duas famílias. O suplex de poliéster, com cerca de 6% de elastano, tem cores vivas, custo acessível e aceita sublimação. O suplex de poliamida, com cerca de 18% de elastano, é mais macio e firme, tem proteção UV50+ e resiste melhor ao cloro. Os dois vêm na largura de 1,65 m e gramatura próxima de 300 g/m². Na Rosolen Têxtil o suplex é a malha mais pedida pelas confecções fitness de Ribeirão Preto.
+Existem duas famílias. O suplex de poliéster, com cerca de 6% de elastano, tem cores vivas, custo acessível e aceita sublimação. O suplex de poliamida, com cerca de 18% de elastano, é mais macio e firme e tem proteção UV50+. Os dois vêm na largura de 1,65 m e gramatura próxima de 300 g/m². Na Rosolen Têxtil o suplex é a malha mais pedida pelas confecções fitness de Ribeirão Preto.
 
 ## Características do suplex
 

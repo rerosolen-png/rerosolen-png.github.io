@@ -45,12 +45,12 @@ related:
   - tecido-impermeavel
 featured: false
 order: 36
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Corano e courvin são a mesma coisa?'
     answer: 'Na prática, sim. Corano, courvin e courino são nomes populares para o couro sintético de PVC sobre base têxtil, usado em estofados. As diferenças entre marcas estão na espessura, na gravação da superfície e na base, que pode ser malha ou tecido. O corano sobre malha é o mais comum em tapeçaria por vestir melhor as curvas.'
   - question: 'Quantos metros de corano para cadeiras de jantar?'
-    answer: 'Para assentos de cadeira de jantar comuns, calcule 0,50 m por cadeira na largura de 1,40 m, o que permite aproveitar duas peças lado a lado: seis cadeiras saem com cerca de 1,50 m. Se a cadeira tiver encosto estofado, dobre a conta. Bancos de bar e banquetas também ficam em torno de 0,50 m cada.'
+    answer: 'Para assentos de cadeira de jantar comuns, calcule 0,60 m para cada duas cadeiras: na largura de 1,40 m cabem dois assentos lado a lado, já com a folga para grampear. Seis cadeiras saem com cerca de 1,80 m. Se a cadeira tiver encosto estofado, dobre a conta. Bancos de bar e banquetas ficam em torno de 0,50 m cada.'
   - question: 'O corano resseca ou descasca com o tempo?'
     answer: 'Com uso normal e limpeza correta, o corano dura muitos anos. O que acelera o desgaste é o sol direto, o calor e a limpeza com álcool ou solventes, que ressecam o PVC e fazem a superfície trincar. Mantenha as peças longe de janelas ensolaradas e limpe apenas com pano úmido e sabão neutro.'
 image: ../../assets/tecidos/corano.jpg
@@ -89,10 +89,10 @@ Para quem quer toque de tecido no sofá, o [suede](/tecidos/suede/) e o [bouclê
 
 | Peça                                | Metragem aproximada |
 | ----------------------------------- | ------------------- |
-| Assento de cadeira de jantar (cada) | 0,50 m              |
+| Assentos de cadeira de jantar (par) | 0,60 m              |
 | Cadeira com assento e encosto       | 1,00 m              |
 | Banqueta ou banco de bar            | 0,50 m              |
-| Pufe quadrado de 50 cm              | 1,00 m              |
+| Pufe quadrado de 50 cm              | 1,50 m              |
 | Cabeceira de casal 1,60 x 1,00 m    | 2,00 m              |
 | Maca de estética                    | 3,00 m              |
 

@@ -7,7 +7,7 @@ category: tecidos-para-roupas
 secondaryCategories: []
 composition: '100% poliéster'
 width: '1,50 m'
-weight: '169 g/m²'
+weight: 'Cerca de 113 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opacidade média; cores claras podem pedir forro'
 touch: 'Liso, leve e com textura crepada fina'
@@ -45,14 +45,14 @@ related:
   - crepe-acetinado
 featured: false
 order: 44
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O que significa crepe georgette 2400 torções?'
     answer: 'O número indica a quantidade de torções por metro que o fio recebe antes de ser tecido. Quanto maior a torção, mais marcada fica a textura crepada e mais encorpado e elástico ao toque o tecido se torna. O georgette de alta torção tem corpo médio, não amassa e cai bem, por isso é tão usado em blusas e vestidos.'
   - question: 'Crepe georgette precisa de forro?'
     answer: 'Nem sempre. Em cores escuras e médias, o georgette cobre bem e pode ser usado sem forro em blusas, saias e vestidos soltos. Em cores claras, como branco e bege, e em peças justas, um forro leve garante a cobertura. A opacidade média é uma das vantagens dele sobre a musseline e o chiffon.'
   - question: 'Qual a diferença entre georgette e musseline?'
-    answer: 'Os dois são crepes leves de poliéster, mas o georgette tem gramatura maior, em torno de 169 g/m², com corpo médio e opacidade melhor. A musseline é mais leve e translúcida, com caimento mais solto. Para peças de uso diário e uniformes, o georgette é mais prático; para festa com camadas, a musseline flui mais.'
+    answer: 'Os dois são crepes leves de poliéster, mas o georgette tem gramatura maior, em torno de 113 g/m², com corpo médio e opacidade melhor. A musseline é mais leve e translúcida, com caimento mais solto. Para peças de uso diário e uniformes, o georgette é mais prático; para festa com camadas, a musseline flui mais.'
 image: ../../assets/tecidos/crepe-georgette.jpg
 imageAlt: 'Tecido Crepe Georgette: foto ilustrativa da textura e do caimento'
 imageCredit:
@@ -64,7 +64,7 @@ imageCredit:
 
 ## O que é o tecido crepe georgette
 
-O crepe georgette é um tecido plano de poliéster feito com fios de alta torção, que criam uma textura crepada fina e uniforme. Essa torção dá ao tecido corpo médio, resistência ao amassado e um caimento fluido com leve estrutura. Na Rosolen Têxtil ele é vendido por metro na largura de 1,50 m, com gramatura em torno de 169 g/m².
+O crepe georgette é um tecido plano de poliéster feito com fios de alta torção, que criam uma textura crepada fina e uniforme. Essa torção dá ao tecido corpo médio, resistência ao amassado e um caimento fluido com leve estrutura. Na Rosolen Têxtil ele é vendido por metro na largura de 1,50 m, com gramatura em torno de 113 g/m².
 
 É o crepe leve mais versátil da loja: serve para a blusa do dia a dia, para o vestido de festa e para o uniforme feminino que precisa ficar bonito depois de horas de trabalho.
 

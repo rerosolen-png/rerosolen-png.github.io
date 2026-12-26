@@ -7,7 +7,7 @@ category: tecidos-para-festa-e-noivas
 secondaryCategories: [rendas-e-bordados]
 composition: '100% poliéster'
 width: '1,50 m'
-weight: '45 g/m²'
+weight: '30 g/m²'
 elasticity: 'Leve flexibilidade na diagonal; sem elastano'
 transparency: 'Transparente'
 touch: 'Leve, com relevo suave das lantejoulas'
@@ -21,7 +21,7 @@ uses:
 characteristics:
   - 'Tule fino bordado com linhas sinuosas de mini lantejoulas'
   - 'Brilho delicado, mais discreto que o paetê'
-  - 'Gramatura baixa, em torno de 45 g/m²'
+  - 'Gramatura baixa, em torno de 30 g/m²'
   - 'Lantejoulas no tom da base, para um efeito uniforme'
   - 'Bordado contínuo, sem direção definida de desenho'
 care:
@@ -45,7 +45,7 @@ related:
   - cetim-charmousse
 featured: false
 order: 26
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre tule bordado com lantejoulas e paetê?'
     answer: 'O tule bordado tem mini lantejoulas costuradas em linhas sobre uma rede fina, com brilho delicado e muito espaço de tule à vista, o que o deixa leve e elegante. O paetê tem lantejoulas maiores e mais densas, cobrindo quase toda a base, com brilho forte e peso maior. Para um vestido sofisticado, o tule bordado; para impacto e carnaval, o paetê.'
@@ -64,7 +64,7 @@ imageCredit:
 
 ## O que é o tecido tule bordado com lantejoulas
 
-O tule bordado com lantejoulas é um tule fino de 100% poliéster que recebe um bordado de linhas sinuosas e contínuas, pontuadas por mini lantejoulas no tom da base. O efeito é um brilho delicado e distribuído, sem a densidade de um paetê. Com 1,50 m de largura e cerca de 45 g/m², continua leve e transparente, pensado para ser a camada externa de vestidos de festa.
+O tule bordado com lantejoulas é um tule fino de 100% poliéster que recebe um bordado de linhas sinuosas e contínuas, pontuadas por mini lantejoulas no tom da base. O efeito é um brilho delicado e distribuído, sem a densidade de um paetê. Com 1,50 m de largura e cerca de 30 g/m², continua leve e transparente, pensado para ser a camada externa de vestidos de festa.
 
 Na Rosolen Têxtil, é um tecido procurado por ateliês de festa e de formatura de Ribeirão Preto que querem brilho elegante sem peso.
 

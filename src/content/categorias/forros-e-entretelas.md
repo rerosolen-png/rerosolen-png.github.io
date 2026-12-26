@@ -57,7 +57,7 @@ Compre o forro junto com o tecido principal, para acertar a cor no mesmo dia e e
 | Peça                         | Forro ou entretela           | Metragem aproximada |
 | ---------------------------- | ---------------------------- | ------------------- |
 | Vestido longo forrado        | Tafetá bember 1,50 m         | 3,00 m a 3,50 m     |
-| Vestido curto forrado        | Micro forro 1,50 m           | 1,50 m a 2,00 m     |
+| Vestido curto forrado        | Micro forro 3,00 m           | 1,50 m a 2,00 m     |
 | Saia forrada                 | Tafetá bember ou micro forro | 0,80 m a 1,20 m     |
 | Golas e punhos de 5 camisas  | Manta termocolante           | 0,50 m              |
 | Colcha de casal em patchwork | Manta acrílica 1,50 m        | 2,50 m a 3,00 m     |

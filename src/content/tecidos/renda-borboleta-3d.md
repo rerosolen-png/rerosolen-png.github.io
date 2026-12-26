@@ -7,7 +7,7 @@ category: rendas-e-bordados
 secondaryCategories: []
 composition: '100% poliéster'
 width: '1,30 m'
-weight: '55 g/m²'
+weight: '40 g/m²'
 elasticity: 'Leve flexibilidade na diagonal; sem elastano'
 transparency: 'Transparente'
 touch: 'Leve, com relevo solto das aplicações'
@@ -20,7 +20,7 @@ uses:
   - 'Apliques recortados para customização'
 characteristics:
   - 'Borboletas, flores e corações aplicados em relevo sobre tule transparente'
-  - 'Muito leve, com cerca de 55 g/m²'
+  - 'Muito leve, com cerca de 40 g/m²'
   - 'Aplicações soltas que se movem com a peça'
   - 'Base de tule fino que exige forro'
   - 'Motivos recortáveis para apliques'
@@ -45,10 +45,10 @@ related:
   - cetim-charmousse
 featured: false
 order: 16
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'A renda borboleta 3D precisa de forro?'
-    answer: 'Sim, sempre. A base é um tule transparente de 55 g/m², e as borboletas e flores são as únicas áreas com cobertura. Em vestidos, use forro de cetim charmousse na cor do tule ou em tom de pele. Em saias de festa, camadas de tule liso por baixo dão volume e cobertura ao mesmo tempo.'
+    answer: 'Sim, sempre. A base é um tule transparente, de cerca de 40 g/m², e as borboletas e flores são as únicas áreas com cobertura. Em vestidos, use forro de cetim charmousse na cor do tule ou em tom de pele. Em saias de festa, camadas de tule liso por baixo dão volume e cobertura ao mesmo tempo.'
   - question: 'Quantos metros de renda borboleta 3D preciso para um vestido de debutante?'
     answer: 'Para uma sobreposição de vestido longo reto, calcule de 3,00 m a 3,50 m na largura de 1,30 m. Em saias rodadas, de 4,50 m a 5,50 m. Uma solução comum é usar a renda apenas no corpete e no alto da saia, com 1,50 m a 2,00 m, e recortar borboletas extras para espalhar pelo tule liso da saia.'
   - question: 'Como costurar a renda borboleta sem achatar as aplicações?'
@@ -64,7 +64,7 @@ imageCredit:
 
 ## O que é o tecido renda borboleta 3D
 
-A renda borboleta 3D é um tule de 100% poliéster muito leve, com cerca de 55 g/m², sobre o qual são aplicadas borboletas, flores e corações bordados em separado, presos pela parte central e com as asas soltas. O efeito é delicado e romântico: as aplicações se mexem com o movimento da peça e criam sombra sobre o forro. A largura é de 1,30 m.
+A renda borboleta 3D é um tule de 100% poliéster muito leve, com cerca de 40 g/m², sobre o qual são aplicadas borboletas, flores e corações bordados em separado, presos pela parte central e com as asas soltas. O efeito é delicado e romântico: as aplicações se mexem com o movimento da peça e criam sombra sobre o forro. A largura é de 1,30 m.
 
 Na Rosolen Têxtil, é uma das rendas mais pedidas por ateliês de Ribeirão Preto para vestidos de debutante, de festa infantil e de daminha.
 
@@ -74,7 +74,7 @@ Na Rosolen Têxtil, é uma das rendas mais pedidas por ateliês de Ribeirão Pre
 - **Base de tule transparente**, muito leve.
 - **Motivos recortáveis**, que viram apliques avulsos.
 - **Caimento fluido**, parecido com o do tule liso.
-- **Semitransparência total**, pedindo forro em toda a peça.
+- **Transparência total**, pedindo forro em toda a peça.
 - **Largura de 1,30 m**.
 
 Consulte as cores e os desenhos disponíveis no momento da compra.

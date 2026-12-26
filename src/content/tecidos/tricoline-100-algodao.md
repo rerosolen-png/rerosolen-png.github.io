@@ -7,7 +7,7 @@ category: tecidos-para-roupas
 secondaryCategories: [artesanato-e-patchwork]
 composition: '100% algodão'
 width: '1,50 m'
-weight: '160 g/m²'
+weight: '105 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco'
 touch: 'Macio, liso e fresco'
@@ -45,7 +45,7 @@ related:
   - linho-misto
 featured: true
 order: 10
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'A tricoline 100% algodão encolhe na lavagem?'
     answer: 'Como toda fibra natural, a tricoline pode encolher entre 2% e 3% na primeira lavagem. Por isso recomendamos lavar o tecido antes de cortar, secar à sombra e passar antes de posicionar os moldes. Depois disso, as peças mantêm a medida com estabilidade.'
@@ -68,7 +68,7 @@ imageCredit:
 
 A tricoline 100% algodão é um tecido plano de trama tela, fechada e regular, feito apenas com fibra de algodão. É um dos tecidos mais vendidos da Rosolen Têxtil e um dos mais procurados por quem costura em Ribeirão Preto, porque reúne três qualidades difíceis de encontrar juntas: é fresco, tem bom corpo e é muito fácil de trabalhar.
 
-Com largura de 1,50 m e gramatura em torno de 160 g/m², a tricoline fica no meio do caminho entre os tecidos finos de camisaria e os algodões mais pesados. Isso explica por que ela serve tanto para uma camisa social quanto para uma colcha de patchwork ou um avental de cozinha.
+Com largura de 1,50 m e gramatura em torno de 105 g/m², a tricoline é leve, mas tem trama fechada o bastante para dar estrutura à peça. Isso explica por que ela serve tanto para uma camisa social quanto para uma colcha de patchwork ou um avental de cozinha.
 
 ## Características do tecido tricoline
 
@@ -107,7 +107,7 @@ Acabamentos simples funcionam bem: overloque, bainha dupla ou viés. Em golas, p
 
 ## Cuidados e lavagem
 
-Lave em água fria ou morna, com produtos suaves e sem alvejante nas cores escuras. Seque à sombra, para preservar o tom das estampas. A tricoline amassa, como todo algodão puro, mas passa com facilidade com ferro médio a quente, de preferência enquanto ainda está levemente úmida. Guarde as peças dobradas ou em cabide em local arejado.
+Lave em água fria ou morna, com produtos suaves e sem alvejante nas peças coloridas. Seque à sombra, para preservar o tom das estampas. A tricoline amassa, como todo algodão puro, mas passa com facilidade com ferro médio a quente, de preferência enquanto ainda está levemente úmida. Guarde as peças dobradas ou em cabide em local arejado.
 
 ## Tricoline em Ribeirão Preto: por que comprar na Rosolen Têxtil
 

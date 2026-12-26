@@ -7,7 +7,7 @@ category: artesanato-e-patchwork
 secondaryCategories: []
 composition: '100% algodão cru'
 width: '1,60 m'
-weight: '550 g/m²'
+weight: 'Cerca de 345 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco'
 touch: 'Firme, encorpado e levemente áspero'
@@ -19,7 +19,7 @@ uses:
   - 'Telas para pintura e estamparia'
   - 'Estofados leves e almofadas rústicas'
 characteristics:
-  - 'Tela simples e densa, com cerca de 550 g/m²'
+  - 'Tela simples e densa, com cerca de 345 g/m²'
   - 'Muito resistente ao rasgo e à abrasão'
   - 'Mantém a forma: ideal para bolsas que ficam em pé'
   - 'Algodão cru sem alvejamento, aceita tingimento e pintura'
@@ -45,10 +45,10 @@ related:
   - nylon-600
 featured: false
 order: 20
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre lonita e algodão cru?'
-    answer: 'Os dois são 100% algodão sem alvejar, mas a lonita é muito mais pesada, com cerca de 550 g/m² contra 150 a 200 g/m² do algodão cru comum. A lonita tem corpo de lona e serve para bolsas estruturadas, capas e protótipos. O algodão cru é leve, próprio para sacolas simples, forros, tingimento e decoração.'
+    answer: 'Os dois são 100% algodão sem alvejar, mas a lonita é bem mais pesada, com cerca de 345 g/m² contra 150 a 200 g/m² do algodão cru comum. A lonita tem corpo de lona e serve para bolsas estruturadas, capas e protótipos. O algodão cru é leve, próprio para sacolas simples, forros, tingimento e decoração.'
   - question: 'Quantos metros de lonita preciso para uma bolsa?'
     answer: 'Uma bolsa tote de 40 x 35 cm, com fundo e alças do mesmo tecido, usa cerca de 0,60 m na largura de 1,60 m. Mochilas simples pedem de 0,80 m a 1,00 m. Como a lonita é larga, muitas vezes duas bolsas cabem em um metro. Faça o risco no papel antes para aproveitar bem o corte.'
   - question: 'A lonita serve para fazer protótipo de roupa?'
@@ -66,13 +66,13 @@ imageCredit:
 
 ## O que é a lonita de algodão cru
 
-A lonita é uma tela de algodão cru pesada, com trama simples e muito fechada. Pense em uma lona de uso leve: firme o bastante para uma bolsa ficar em pé sozinha, mas ainda costurável em máquina doméstica. A Rosolen Têxtil vende lonita com 1,60 m de largura e cerca de 550 g/m², sempre no tom natural cru.
+A lonita é uma tela de algodão cru pesada, com trama simples e muito fechada. Pense em uma lona de uso leve: firme o bastante para uma bolsa ficar em pé sozinha, mas ainda costurável em máquina doméstica. A Rosolen Têxtil vende lonita com 1,60 m de largura e cerca de 345 g/m², sempre no tom natural cru.
 
 Ela ocupa um lugar entre o algodão cru fino, usado em sacolas simples, e a lona pesada de uso industrial. Por isso é a escolha de ateliês de bolsas, escolas de modelagem e artesãos que precisam de estrutura sem recorrer a materiais sintéticos.
 
 ## Características da lonita
 
-- **Peso alto**, em torno de 550 g/m², que garante corpo e durabilidade.
+- **Peso alto**, em torno de 345 g/m², que garante corpo e durabilidade.
 - **Trama tela cerrada**, resistente ao rasgo e ao desgaste por atrito.
 - **Sem elasticidade**, o que dá estabilidade para modelagem e para costuras retas.
 - **Algodão cru natural**, com pequenas pintas escuras da fibra, que aceita tingimento, estamparia e pintura.

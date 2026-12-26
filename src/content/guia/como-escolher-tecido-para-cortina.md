@@ -30,36 +30,36 @@ Os quatro tecidos são vendidos em larguras de 2,80 m ou 3,00 m, o que permite f
 
 ## Voil: leveza e luz difusa
 
-O [voil](/tecidos/voil/) é um tecido 100% poliéster, leve (cerca de 140 g/m²), de trama aberta e com alta transparência. Ele filtra a luz sem bloquear, dá privacidade parcial durante o dia e balança com o vento. Vem em largura de 3,00 m, em cores lisas e versões xadrez.
+O [voil](/tecidos/voil/) é um tecido 100% poliéster, muito leve (cerca de 50 g/m²), de trama aberta e com alta transparência. Ele filtra a luz sem bloquear, dá privacidade parcial durante o dia e balança com o vento. Vem em largura de 3,00 m, em cores lisas e versões xadrez.
 
-O [voil flamê](/tecidos/voil-flame/) tem fios irregulares que imitam o linho, é um pouco mais pesado (perto de 290 g/m²) e deixa passar menos luz, mantendo a leveza. É a escolha certa para salas em estilo escandinavo ou rústico. Como o voil é fino, o franzido deve ser generoso, de 2,5 a 3 vezes a largura do trilho, para a cortina não parecer rala.
+O [voil flamê](/tecidos/voil-flame/) tem fios irregulares que imitam o linho, é mais pesado (perto de 100 g/m²) e deixa passar menos luz, mantendo a leveza. É a escolha certa para salas em estilo escandinavo ou rústico. Como o voil é fino, o franzido deve ser generoso, de 2,5 a 3 vezes a largura do trilho, para a cortina não parecer rala.
 
 ## Oxford: o tecido mais versátil para cortina
 
-O [oxford para decoração](/tecidos/oxford-para-decoracao/) é um poliéster encorpado, com cerca de 420 g/m² e 3,00 m de largura, superfície lisa e trama levemente visível. Ele não amassa, não desbota com facilidade, aceita lavagem em máquina e tem dezenas de cores. Bloqueia parte da luz (as cores escuras bloqueiam mais) e é a opção mais econômica para uma cortina encorpada.
+O [oxford para decoração](/tecidos/oxford-para-decoracao/) é um poliéster de peso médio, com cerca de 140 g/m² e 3,00 m de largura, superfície lisa e trama levemente visível. Ele não amassa, não desbota com facilidade, aceita lavagem em máquina e tem dezenas de cores. Bloqueia parte da luz (as cores escuras bloqueiam mais) e é a opção mais econômica para uma cortina encorpada.
 
 O [oxford slub](/tecidos/oxford-slub/) é a versão texturizada, com fios de espessura irregular que lembram linho rústico. Fica bonito em salas e quartos de casal. Os dois tipos funcionam com franzido de 2 vezes e combinam muito bem com um voil na frente.
 
 ## Blackout: escuridão e conforto térmico
 
-O [blackout](/tecidos/blackout/) é um poliéster denso, com cerca de 570 g/m² e 2,80 m de largura, feito para reduzir a entrada de luz. As versões de tecido bloqueiam cerca de 70% da claridade e ainda ajudam a abafar ruído e calor; versões com revestimento emborrachado chegam perto do bloqueio total, mas são mais rígidas e não podem ser lavadas em máquina.
+O [blackout](/tecidos/blackout/) é um poliéster denso, com 200 a 260 g/m² e 2,80 m de largura, feito para reduzir a entrada de luz. As versões de tecido bloqueiam cerca de 70% da claridade e ainda ajudam a abafar ruído e calor; versões com revestimento emborrachado chegam perto do bloqueio total, mas são mais rígidas e não podem ser lavadas em máquina.
 
 Ele é indicado para quartos, quartos de bebê, home theater e para quem trabalha à noite e dorme de dia. Como é pesado, o franzido de 2 vezes é suficiente, e o trilho precisa estar bem fixado. Há também o blackout rústico, com trama aparente, que funciona sozinho como cortina decorativa.
 
 ## Jacquard: desenho e elegância
 
-O [jacquard](/tecidos/jacquard/) traz o desenho tecido na própria trama, em relevo e com brilho sutil: arabescos, damascos, florais e geométricos. Com 2,80 m de largura e cerca de 425 g/m², é encorpado, tem bom caimento e é a escolha de salas de jantar, salas de estar formais e hotelaria. Pede franzido de 2 a 2,5 vezes e combina com voil liso na frente ou com bandô.
+O [jacquard](/tecidos/jacquard/) traz o desenho tecido na própria trama, em relevo e com brilho sutil: arabescos, damascos, florais e geométricos. Com 2,80 m de largura e cerca de 150 g/m², é encorpado, tem bom caimento e é a escolha de salas de jantar, salas de estar formais e hotelaria. Pede franzido de 2 a 2,5 vezes e combina com voil liso na frente ou com bandô.
 
 ## Tabela comparativa
 
 | Tecido      | Largura | Peso aproximado | Luz                           | Ambientes                                     | Fator de franzido |
 | ----------- | ------- | --------------- | ----------------------------- | --------------------------------------------- | ----------------- |
-| Voil        | 3,00 m  | 140 g/m²        | Passa quase toda              | Sala, varanda, cozinha, quarto (com blackout) | 2,5x a 3x         |
-| Voil flamê  | 3,00 m  | 290 g/m²        | Passa boa parte               | Sala e quarto em estilo rústico               | 2,5x              |
-| Oxford liso | 3,00 m  | 420 g/m²        | Meia-luz                      | Sala, escritório, quarto infantil             | 2x                |
-| Oxford slub | 3,00 m  | 420 g/m²        | Meia-luz                      | Sala e quarto de casal                        | 2x                |
-| Blackout    | 2,80 m  | 570 g/m²        | Bloqueia cerca de 70% ou mais | Quarto, home theater                          | 2x                |
-| Jacquard    | 2,80 m  | 425 g/m²        | Meia-luz                      | Sala de jantar, ambientes formais             | 2x a 2,5x         |
+| Voil        | 3,00 m  | 50 g/m²         | Passa quase toda              | Sala, varanda, cozinha, quarto (com blackout) | 2,5x a 3x         |
+| Voil flamê  | 3,00 m  | 100 g/m²        | Passa boa parte               | Sala e quarto em estilo rústico               | 2,5x              |
+| Oxford liso | 3,00 m  | 140 g/m²        | Meia-luz                      | Sala, escritório, quarto infantil             | 2x                |
+| Oxford slub | 3,00 m  | 140 g/m²        | Meia-luz                      | Sala e quarto de casal                        | 2x                |
+| Blackout    | 2,80 m  | 200 a 260 g/m²  | Bloqueia cerca de 70% ou mais | Quarto, home theater                          | 2x                |
+| Jacquard    | 2,80 m  | 150 g/m²        | Meia-luz                      | Sala de jantar, ambientes formais             | 2x a 2,5x         |
 
 ## Como calcular a metragem da cortina
 

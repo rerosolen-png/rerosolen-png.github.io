@@ -2,15 +2,15 @@
 title: 'Jeans por Metro'
 shortName: 'Jeans'
 seoTitle: 'Jeans por Metro em Ribeirão Preto'
-description: 'Jeans por metro na Rosolen Têxtil, em Ribeirão Preto. Denim de algodão com elastano, encorpado e confortável, para calças, jaquetas, saias e shorts.'
+description: 'Jeans por metro na Rosolen Têxtil, em Ribeirão Preto. Denim de algodão com elastano, resistente e confortável, para calças, jaquetas, saias e shorts.'
 category: alfaiataria-e-uniformes
 secondaryCategories: [tecidos-para-roupas]
 composition: '75% algodão, 23% poliéster, 2% elastano'
 width: '1,65 m'
-weight: '300 g/m²'
+weight: 'Cerca de 180 g/m² (300 g por metro linear)'
 elasticity: 'Leve elasticidade na largura'
 transparency: 'Opaco'
-touch: 'Firme e encorpado, amacia com o uso'
+touch: 'Firme, amacia com o uso'
 uses:
   - 'Calças e shorts'
   - 'Jaquetas e coletes'
@@ -21,7 +21,7 @@ uses:
 characteristics:
   - 'Trama sarjada com diagonais visíveis e avesso mais claro'
   - 'Elastano que dá conforto a calças ajustadas'
-  - 'Encorpado e opaco, com caimento firme'
+  - 'Opaco, com caimento firme'
   - 'Resistente ao atrito e a muitas lavagens'
   - 'Pode soltar tinta nas primeiras lavagens, como todo índigo'
   - 'Encolhe um pouco na primeira lavagem, por causa do algodão'
@@ -45,7 +45,7 @@ related:
   - brim-misto
 featured: false
 order: 32
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O jeans por metro encolhe?'
     answer: 'Sim, um pouco. Com 75% de algodão, o jeans pode encolher de 2% a 4% na primeira lavagem, principalmente no comprimento. Por isso recomendamos lavar e secar o tecido antes de cortar. Depois disso, a peça mantém a medida e o elastano garante que o ajuste não fique apertado.'
@@ -68,13 +68,13 @@ imageCredit:
 
 O jeans vendido por metro na Rosolen Têxtil é um denim de sarja com 75% de algodão, 23% de poliéster e 2% de elastano. A base de algodão dá o toque e o visual clássico; o poliéster aumenta a resistência; o elastano traz o conforto de movimento que o jeanswear atual exige.
 
-Com largura de 1,65 m e gramatura em torno de 300 g/m², é um jeans de peso médio: encorpado o bastante para calças e jaquetas, mas sem a rigidez do denim cru pesado. A tonalidade de azul varia entre lotes, então convém comprar toda a metragem de uma peça de uma vez. Consulte os tons disponíveis.
+Com largura de 1,65 m e cerca de 300 g por metro linear, o que dá em torno de 180 g/m², é um jeans de peso leve a médio: tem corpo para calças, saias e jaquetas, sem a rigidez do denim cru pesado. A tonalidade de azul varia entre lotes, então convém comprar toda a metragem de uma peça de uma vez. Consulte os tons disponíveis.
 
 ## Características do jeans
 
 - **Trama sarjada** com diagonais visíveis e avesso mais claro.
 - **Leve elasticidade na largura**, para calças mais confortáveis.
-- **Encorpado e opaco**, com caimento firme que amacia com o uso.
+- **Opaco**, com caimento firme que amacia com o uso.
 - **Resistente** ao atrito e a muitas lavagens.
 - **Pode soltar tinta** nas primeiras lavagens, como todo índigo.
 - **Encolhe um pouco** na primeira lavagem, por causa do algodão.

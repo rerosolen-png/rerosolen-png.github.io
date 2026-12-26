@@ -45,12 +45,12 @@ related:
   - tricoline-100-algodao
 featured: false
 order: 14
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O feltro desfia quando cortado?'
     answer: 'Não. O feltro é um não tecido, formado por fibras prensadas, e não por fios tramados. Por isso o corte fica limpo e a borda não solta fiapos, mesmo em formatos pequenos e curvos. Isso dispensa bainha, overloque e viés, e explica por que ele é tão usado em lembrancinhas e trabalhos escolares.'
   - question: 'Quantas lembrancinhas saem de um metro de feltro?'
-    answer: 'Depende do tamanho. Em um metro de feltro com 1,40 m de largura cabem cerca de 140 peças de 10 x 10 cm ou 56 peças de 15 x 15 cm, sem contar as sobras entre os cortes. Para chaveiros de 6 cm, a conta passa de 300 unidades. Planeje o corte em grade para aproveitar tudo.'
+    answer: 'Depende do tamanho. Em um metro de feltro com 1,40 m de largura cabem cerca de 140 peças de 10 x 10 cm ou 54 peças de 15 x 15 cm, sem contar as sobras entre os cortes. Para chaveiros de 6 cm, a conta passa de 300 unidades. Planeje o corte em grade para aproveitar tudo.'
   - question: 'Feltro pode ir na máquina de lavar?'
     answer: 'O ideal é lavar à mão, com água fria e sabão neutro, sem torcer. A máquina pode deformar e embolar a superfície, principalmente em feltros mais finos. Para brinquedos de bebê, uma lavagem suave à mão e secagem na horizontal mantêm a peça macia e com as cores firmes por muito tempo.'
 image: ../../assets/tecidos/feltro.jpg
@@ -91,7 +91,7 @@ Na escola, serve para **murais, cartazes, painéis de datas comemorativas e cen�
 | ------------------------------ | ----------------------------------------- |
 | Lembrancinhas de 10 x 10 cm    | cerca de 140 peças                        |
 | Chaveiros de 6 x 6 cm          | mais de 300 peças                         |
-| Porta-docinhos de 15 x 15 cm   | cerca de 56 peças                         |
+| Porta-docinhos de 15 x 15 cm   | cerca de 54 peças                         |
 | Boneco de 25 cm com enchimento | 8 a 10 bonecos                            |
 | Mural escolar 1,00 x 1,40 m    | 1 mural                                   |
 

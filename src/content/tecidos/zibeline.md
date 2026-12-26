@@ -7,7 +7,7 @@ category: alfaiataria-e-uniformes
 secondaryCategories: [tecidos-para-festa-e-noivas]
 composition: '100% poliéster'
 width: '1,50 m'
-weight: '250 g/m²'
+weight: '165 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco'
 touch: 'Firme, liso e levemente acetinado'
@@ -46,7 +46,7 @@ related:
   - organza-cristal
 featured: false
 order: 30
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Zibeline é boa para vestido de festa?'
     answer: 'Sim, é um dos tecidos mais usados por ateliês de festa. A zibeline é opaca, encorpada e tem brilho discreto, o que valoriza corpetes, saias godê e vestidos de madrinha e formatura sem precisar de muitas camadas. Ela sustenta bem a modelagem e amassa pouco durante o evento.'
@@ -65,7 +65,7 @@ imageCredit:
 
 ## O que é o tecido zibeline
 
-A zibeline é um tecido plano de poliéster, encorpado e com acabamento levemente acetinado. A superfície tem um brilho contido, mais fosco que o cetim, e a trama firme sustenta modelagens estruturadas sem precisar de camadas extras. A gramatura fica em torno de 250 g/m², com largura de 1,50 m.
+A zibeline é um tecido plano de poliéster, encorpado e com acabamento levemente acetinado. A superfície tem um brilho contido, mais fosco que o cetim, e a trama firme sustenta modelagens estruturadas sem precisar de camadas extras. A gramatura fica em torno de 165 g/m², com largura de 1,50 m.
 
 É um tecido que vive entre dois mundos: aparece em ateliês de festa, em corpetes, saias godê e vestidos de madrinha, e em oficinas de alfaiataria, em calças, ternos e blazers de linhas limpas. Na Rosolen Têxtil a zibeline é vendida por metro, em cores lisas.
 

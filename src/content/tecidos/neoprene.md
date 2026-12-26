@@ -7,7 +7,7 @@ category: malhas
 secondaryCategories: [tecidos-para-festa-e-noivas]
 composition: '94% poliéster, 6% elastano'
 width: '1,50 m'
-weight: '400 a 440 g/m²'
+weight: 'Cerca de 290 g/m²'
 elasticity: 'Boa elasticidade nos dois sentidos, com recuperação firme'
 transparency: 'Opaco'
 touch: 'Liso, macio e encorpado, com leve efeito esponjoso'
@@ -45,7 +45,7 @@ related:
   - zibeline
 featured: false
 order: 24
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O neoprene de costura é o mesmo da roupa de mergulho?'
     answer: 'Não. O neoprene de mergulho é uma borracha sintética com tecido colado, grossa e isolante. O neoprene de costura, também chamado de scuba, é uma malha dupla de poliéster com elastano, com miolo levemente esponjoso, que imita a estrutura do original em versão fina e vestível. Ele é leve, elástico e serve para moda, não para água.'
@@ -68,7 +68,7 @@ imageCredit:
 
 O neoprene de costura, conhecido como scuba, é uma malha dupla de poliéster com elastano. Duas camadas de malha são unidas por fios internos, formando um miolo leve e esponjoso. O resultado é um tecido encorpado, que sustenta a forma das peças, mas estica e volta ao lugar com conforto.
 
-Com 1,50 m de largura e gramatura em torno de 400 g/m², o neoprene é a escolha para saias que ficam armadas sozinhas, vestidos tubinho sem forro, calças estruturadas e peças de festa com volume. Na Rosolen Têxtil ele atende confecções de moda feminina, ateliês de festa e artesãos que usam a malha em bolsas e acessórios em Ribeirão Preto.
+Com 1,50 m de largura e gramatura em torno de 290 g/m², o neoprene é a escolha para saias que ficam armadas sozinhas, vestidos tubinho sem forro, calças estruturadas e peças de festa com volume. Na Rosolen Têxtil ele atende confecções de moda feminina, ateliês de festa e artesãos que usam a malha em bolsas e acessórios em Ribeirão Preto.
 
 ## Características do neoprene
 

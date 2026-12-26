@@ -2,7 +2,7 @@
 title: 'Moletom por Metro'
 shortName: 'Moletom'
 seoTitle: 'Moletom por Metro em Ribeirão Preto'
-description: 'Moletom por metro na Rosolen Têxtil, em Ribeirão Preto. Malha felpada ou flanelada, de algodão e poliéster, para blusas, calças, casacos e abadás.'
+description: 'Moletom por metro na Rosolen Têxtil, em Ribeirão Preto. Malha felpada ou flanelada, de algodão e poliéster, para blusas, calças, casacos e uniformes.'
 category: tecidos-para-inverno
 secondaryCategories: [malhas]
 composition: '50% algodão e 50% poliéster (há versão 100% algodão)'
@@ -15,7 +15,7 @@ uses:
   - 'Blusas de moletom e casacos com capuz'
   - 'Calças de moletom e joggers'
   - 'Conjuntos de uniforme escolar de inverno'
-  - 'Abadás e camisetões de inverno'
+  - 'Moletons personalizados de turma, formatura e empresa'
   - 'Vestidos e saias de moletom'
   - 'Roupas infantis e pijamas'
 characteristics:
@@ -47,10 +47,10 @@ related:
   - malha-penteada
 featured: false
 order: 18
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre moletom felpado e moletom flanelado?'
-    answer: 'A diferença está no avesso. O felpado tem pequenas laçadas de fio aparentes, é mais fresco e mais usado em peças de meia-estação e em abadás. O flanelado passa por uma escovação que abre as laçadas e forma uma camada macia, mais quente, ideal para casacos e calças de inverno. O direito dos dois é liso e aceita estampa.'
+    answer: 'A diferença está no avesso. O felpado tem pequenas laçadas de fio aparentes, é mais fresco e mais usado em peças de meia-estação e em moletons de turma. O flanelado passa por uma escovação que abre as laçadas e forma uma camada macia, mais quente, ideal para casacos e calças de inverno. O direito dos dois é liso e aceita estampa.'
   - question: 'Moletom encolhe na lavagem?'
     answer: 'O moletom com algodão pode encolher de 3% a 5% na primeira lavagem, principalmente no comprimento. Lave a malha antes de cortar e deixe secar sem torcer. Confecções que não pré-lavam costumam aumentar um pouco o comprimento do molde. O moletom 50% algodão e 50% poliéster encolhe menos do que o 100% algodão.'
   - question: 'Quantos metros de moletom preciso para uma blusa com capuz?'
@@ -83,7 +83,7 @@ Consulte as cores disponíveis: cinza mescla, preto, marinho e branco são os cl
 
 ## Para que serve: ideias de uso
 
-Os **casacos com capuz, blusas de moletom e calças jogger** são o uso principal, tanto na moda quanto nos uniformes escolares de inverno. Abadás e camisetões de carnaval em cidades frias também saem em moletom felpado. Vestidos, saias e conjuntos de moletom aparecem nas coleções de inverno do streetwear.
+Os **casacos com capuz, blusas de moletom e calças jogger** são o uso principal, tanto na moda quanto nos uniformes escolares de inverno. Moletons personalizados de turma, de formatura e de empresa também saem em moletom, com estampa ou bordado no direito liso. Vestidos, saias e conjuntos de moletom aparecem nas coleções de inverno do streetwear.
 
 Na moda infantil, o tecido rende conjuntos, macacões e pijamas quentes. Em casa, vira mantas, almofadas e capas de almofada. Para pijamas e mantas ainda mais macios, compare com o [soft](/tecidos/soft/).
 

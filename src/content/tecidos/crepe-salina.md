@@ -7,7 +7,7 @@ category: tecidos-para-roupas
 secondaryCategories: []
 composition: '96% poliéster, 4% elastano'
 width: '1,47 m a 1,50 m'
-weight: '106 g/m²'
+weight: 'Cerca de 72 g/m²'
 elasticity: 'Leve, no sentido da largura'
 transparency: 'Levemente transparente em cores claras'
 touch: 'Leve, macio e com textura crepada suave'
@@ -19,7 +19,7 @@ uses:
   - 'Vestidos e macacões fluidos'
   - 'Uniformes femininos leves'
 characteristics:
-  - 'Crepe muito leve, com gramatura perto de 106 g/m²'
+  - 'Crepe muito leve, com gramatura perto de 72 g/m²'
   - 'Leve elasticidade que dá conforto às peças'
   - 'Caimento fluido e com movimento'
   - 'Amassa pouco e seca rápido'
@@ -45,14 +45,14 @@ related:
   - viscose-estampada
 featured: false
 order: 46
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O crepe salina é transparente?'
     answer: 'Em cores escuras e médias, não. Em branco, off-white e tons pastel, a baixa gramatura deixa o tecido levemente translúcido, principalmente contra a luz. Para blusas soltas isso raramente incomoda; em calças e vestidos claros, um forro leve de tafetá ou uma segunda camada do próprio salina resolve.'
   - question: 'Para que serve o elastano no crepe salina?'
     answer: 'Os 4% de elastano dão ao tecido uma elasticidade discreta no sentido da largura. Na prática, as peças ficam mais confortáveis, as costuras sofrem menos e o tecido recupera o formato depois de esticado. Isso é útil em calças com elástico, shorts e blusas justas no busto, sem transformar o salina em malha.'
   - question: 'Qual a diferença entre crepe salina e crepe georgette?'
-    answer: 'O salina é bem mais leve, com gramatura perto de 106 g/m², e tem elastano, o que o deixa mais fluido e confortável. O georgette é mais encorpado, em torno de 169 g/m², sem elastano e com opacidade melhor. Para kimonos, blusas e peças esvoaçantes, o salina é ideal; para vestidos e uniformes com mais estrutura, o georgette.'
+    answer: 'O salina é bem mais leve, com gramatura perto de 72 g/m², e tem elastano, o que o deixa mais fluido e confortável. O georgette é mais encorpado, em torno de 113 g/m², sem elastano e com opacidade melhor. Para kimonos, blusas e peças esvoaçantes, o salina é ideal; para vestidos e uniformes com mais estrutura, o georgette.'
 image: ../../assets/tecidos/crepe-salina.jpg
 imageAlt: 'Tecido Crepe Salina: foto ilustrativa da textura e do caimento'
 imageCredit:
@@ -64,7 +64,7 @@ imageCredit:
 
 ## O que é o tecido crepe salina
 
-O crepe salina é um dos crepes mais leves do mercado: um tecido plano de poliéster com 4% de elastano e gramatura em torno de 106 g/m². A textura crepada é suave, quase imperceptível ao toque, e o caimento é fluido, com movimento. O elastano dá uma elasticidade discreta que torna as peças confortáveis e fáceis de vestir.
+O crepe salina é um dos crepes mais leves do mercado: um tecido plano de poliéster com 4% de elastano e gramatura em torno de 72 g/m². A textura crepada é suave, quase imperceptível ao toque, e o caimento é fluido, com movimento. O elastano dá uma elasticidade discreta que torna as peças confortáveis e fáceis de vestir.
 
 Na Rosolen Têxtil ele é vendido por metro na largura de 1,47 m a 1,50 m. É o tecido preferido de quem produz kimonos, blusas de verão e conjuntos leves que precisam ter bom caimento sem pesar.
 

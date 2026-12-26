@@ -7,7 +7,7 @@ category: tecidos-para-festa-e-noivas
 secondaryCategories: []
 composition: '98% poliéster, 2% elastano'
 width: '1,30 m'
-weight: '267 g/m²'
+weight: 'Cerca de 205 g/m²'
 elasticity: 'Leve elasticidade no sentido da largura'
 transparency: 'Opaco, com base de tule no mesmo tom'
 touch: 'Liso e frio nas lantejoulas, com base macia'
@@ -29,7 +29,7 @@ care:
   - 'Não torcer; secar na horizontal à sombra'
   - 'Nunca passar ferro sobre as lantejoulas'
   - 'Guardar pendurado em capa de tecido'
-colors: 'Preto com dourado, preto com prata, bronze, branco, bege e outras combinações de festa'
+colors: 'Branco, azul royal e outras cores de festa, com a base de tule no tom das lantejoulas; consulte as cores disponíveis'
 keywords:
   - 'paetê spangle'
   - 'paetê de lantejoulas redondas'
@@ -45,7 +45,7 @@ related:
   - malha-lurex
 featured: false
 order: 32
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O paetê spangle estica?'
     answer: 'Tem leve elasticidade, de 10% a 15%, no sentido da largura, graças aos 2% de elastano na base de tule. Isso dá conforto em vestidos e saias ajustados, mas não substitui uma malha: a peça precisa de zíper ou abertura. Em costuras que vão esticar, use ponto zigue-zague estreito e linha de poliéster.'
@@ -66,7 +66,7 @@ imageCredit:
 
 ## O que é o tecido paetê spangle
 
-O paetê spangle é um tecido de festa com lantejoulas redondas e brilhantes costuradas sobre uma base de tule tinto no mesmo tom, feita de 98% poliéster e 2% elastano. Com largura de 1,30 m e gramatura em torno de 267 g/m², é mais pesado, mais opaco e mais encorpado que o paetê comum, e o pouco de elastano dá conforto em modelagens ajustadas.
+O paetê spangle é um tecido de festa com lantejoulas redondas e brilhantes costuradas sobre uma base de tule tinto no mesmo tom, feita de 98% poliéster e 2% elastano. Com largura de 1,30 m e gramatura em torno de 205 g/m², é mais pesado, mais opaco e mais encorpado que o paetê comum, e o pouco de elastano dá conforto em modelagens ajustadas.
 
 É o paetê que os ateliês de festa de Ribeirão Preto usam em vestidos de formatura, debutante e Réveillon, quando a cliente quer brilho total com acabamento de roupa.
 
@@ -79,7 +79,7 @@ O paetê spangle é um tecido de festa com lantejoulas redondas e brilhantes cos
 - **Direção de corte** definida pela sobreposição das lantejoulas.
 - **Largura de 1,30 m**, a considerar no risco dos moldes.
 
-Consulte as cores disponíveis no momento da compra; as combinações mais comuns unem fundo escuro com lantejoulas douradas ou prateadas.
+Consulte as cores disponíveis no momento da compra; a base de tule acompanha o tom das lantejoulas.
 
 ## Para que serve: ideias de uso
 
@@ -111,4 +111,4 @@ Limpe com pano úmido e sabão neutro ou lave à mão em água fria, sem esfrega
 
 ## Paetê spangle em Ribeirão Preto: por que comprar na Rosolen Têxtil
 
-A Rosolen Têxtil vende paetê spangle por metro, com corte na hora e condições de atacado para ateliês de festa e confecções. A loja fica na Avenida da Saudade, 891, em Campos Elíseos, Ribeirão Preto, desde 1995. Pelo WhatsApp, enviamos fotos das combinações de cor e ajudamos a calcular a metragem do vestido com forro. Conheça também a categoria de [tecidos para festa e noivas](/categorias/tecidos-para-festa-e-noivas/).
+A Rosolen Têxtil vende paetê spangle por metro, com corte na hora e condições de atacado para ateliês de festa e confecções. A loja fica na Avenida da Saudade, 891, em Campos Elíseos, Ribeirão Preto, desde 1995. Pelo WhatsApp, enviamos fotos das cores e ajudamos a calcular a metragem do vestido com forro. Conheça também a categoria de [tecidos para festa e noivas](/categorias/tecidos-para-festa-e-noivas/).

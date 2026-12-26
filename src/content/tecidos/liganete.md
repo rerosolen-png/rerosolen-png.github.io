@@ -7,7 +7,7 @@ category: malhas
 secondaryCategories: []
 composition: '92% poliéster, 8% elastano'
 width: '1,60 m'
-weight: '300 a 360 g/m²'
+weight: '190 a 225 g/m²'
 elasticity: 'Alta, nos dois sentidos, com ótima recuperação'
 transparency: 'Opaca nas cores médias e escuras; tons claros podem transparecer'
 touch: 'Gelado, liso e muito macio'
@@ -46,12 +46,12 @@ related:
   - tule-de-malha
 featured: false
 order: 18
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Por que a liganete é chamada de malha fria?'
     answer: 'O nome vem da sensação ao toque. O fio de poliéster microfibra, bem fino e liso, não retém calor e dá a impressão de malha gelada quando encosta na pele. Por isso ela é tão usada em pijamas, camisolas e lingerie para o verão. A fluidez do caimento também ajuda, já que a peça não gruda no corpo.'
   - question: 'Liganete serve para biquíni e maiô?'
-    answer: 'Sim, desde que seja uma liganete com elastano, como a de 92% poliéster e 8% elastano. Ela estica nos dois sentidos, seca rápido e aguenta água salgada e cloro. Para peças de banho, forre com a própria malha ou com uma malha de forro para dar cobertura e durabilidade. Para alta compressão, o suplex é mais firme.'
+    answer: 'Sim, desde que seja uma liganete com elastano, como a de 92% poliéster e 8% elastano. Ela estica nos dois sentidos e seca rápido. Para peças de banho, forre com a própria malha ou com uma malha de forro para dar cobertura e durabilidade, e enxágue em água doce depois do uso, porque cloro e sal desgastam o elastano. Para alta compressão, o suplex é mais firme.'
   - question: 'Quantos metros de liganete preciso para um pijama?'
     answer: 'Na largura de 1,60 m, um pijama adulto de camiseta e short consome cerca de 1,30 m; a versão de calça e manga longa fica entre 2,00 m e 2,20 m. Uma camisola curta usa em torno de 1,00 m. Como a malha é elástica, modele com pouca folga para a peça não ficar larga demais.'
 image: ../../assets/tecidos/liganete.jpg
@@ -77,7 +77,7 @@ Com largura de 1,60 m e boa densidade, ela cobre bem nas cores médias e escuras
 - **Caimento fluido e leve**, sem volume nem rigidez.
 - **Elasticidade alta** nos dois sentidos e retorno imediato à forma.
 - **Superfície lisa** com brilho acetinado suave.
-- **Secagem rápida** e resistência a cloro e água do mar.
+- **Secagem rápida**, prática para pijamas, lingerie e saídas de praia.
 - **Não amassa** e dispensa ferro no dia a dia.
 
 Nos tons claros, principalmente branco e nude, a liganete pode transparecer em peças justas. Nesses casos, forre com [crepe segunda pele](/tecidos/segunda-pele/) ou com a própria malha. Consulte as cores disponíveis antes de fechar a produção.

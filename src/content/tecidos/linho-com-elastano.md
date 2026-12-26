@@ -7,7 +7,7 @@ category: tecidos-para-roupas
 secondaryCategories: [alfaiataria-e-uniformes]
 composition: '51% viscose, 47% linho, 2% elastano'
 width: '1,45 m'
-weight: '294 g/m²'
+weight: 'Cerca de 200 g/m²'
 elasticity: 'Leve, no sentido da largura'
 transparency: 'Opaco'
 touch: 'Macio, fresco e com leve textura'
@@ -20,7 +20,7 @@ uses:
   - 'Uniformes femininos de verão'
 characteristics:
   - 'Mistura de linho e viscose com fio elástico na largura'
-  - 'Gramatura alta, com corpo para peças estruturadas'
+  - 'Gramatura média, com corpo para calças, saias e blazers leves'
   - 'Conforto de movimento sem aspecto de malha'
   - 'Fresco e respirável, graças às fibras celulósicas'
   - 'Amassa pouco em comparação com o linho puro'
@@ -45,10 +45,10 @@ related:
   - sarja-com-elastano
 featured: false
 order: 36
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O linho com elastano é bom para calça?'
-    answer: 'É um dos melhores tecidos de verão para calças. A gramatura perto de 294 g/m² dá corpo à modelagem, e os 2% de elastano permitem sentar, agachar e caminhar sem que a peça repuxe. A mistura de linho e viscose mantém o frescor. Funciona em calças retas, pantacourts, bermudas e shorts de cintura alta.'
+    answer: 'É um dos melhores tecidos de verão para calças. A gramatura em torno de 200 g/m² dá corpo à modelagem, e os 2% de elastano permitem sentar, agachar e caminhar sem que a peça repuxe. A mistura de linho e viscose mantém o frescor. Funciona em calças retas, pantacourts, bermudas e shorts de cintura alta.'
   - question: 'O linho com elastano amassa como o linho puro?'
     answer: 'Amassa bem menos. A viscose suaviza as marcas e o elastano ajuda a trama a se recompor quando a peça é pendurada. Ainda assim, trata-se de um tecido com linho, então algumas marcas de uso aparecem ao longo do dia, principalmente atrás dos joelhos. Para reduzir, pendure a peça para secar e passe pelo avesso.'
   - question: 'Posso usar o linho com elastano em uniforme?'
@@ -68,12 +68,12 @@ imageCredit:
 
 O linho com elastano é um tecido plano que mistura linho, viscose e uma pequena porção de fio elástico. A composição mais comum é 51% viscose, 47% linho e 2% elastano. O linho traz o frescor e a textura natural, a viscose dá maciez e reduz o amassado, e o elastano acrescenta a mobilidade que peças ajustadas precisam.
 
-Com largura de 1,45 m e gramatura em torno de 294 g/m², é o mais encorpado da família dos linhos vendidos por metro na Rosolen Têxtil. Pense nele como o tecido de alfaiataria casual de verão: sustenta a modelagem de uma calça e continua fresco nas tardes quentes de Ribeirão Preto.
+Com largura de 1,45 m e gramatura em torno de 200 g/m², tem peso médio, parecido com o dos outros linhos vendidos por metro na Rosolen Têxtil. Pense nele como o tecido de alfaiataria casual de verão: sustenta a modelagem de uma calça e continua fresco nas tardes quentes de Ribeirão Preto.
 
 ## Características do tecido linho com elastano
 
 - **Elasticidade leve na largura**, com boa recuperação.
-- **Corpo e peso** que sustentam calças, saias e blazers.
+- **Corpo médio**, que sustenta calças, saias e blazers leves.
 - **Fresco e respirável**, por ser quase todo de fibras celulósicas.
 - **Toque macio**, mais suave que o do linho puro.
 - **Opaco** em todas as cores.
@@ -85,7 +85,7 @@ A cartela costuma trazer tons de moda, como verde oliva, verde jade, cor de linh
 
 As peças de baixo são o ponto forte: **calças retas, pantacourts, bermudas de alfaiataria, shorts de cintura alta e saias lápis**. O stretch resolve o incômodo do linho tradicional em modelagens justas.
 
-Ele também rende **vestidos tubinho, blazers desestruturados, coletes, macacões de pernas retas e conjuntos completos** para o trabalho ou para eventos de dia. Em uniformes femininos de verão, oferece aparência sofisticada e conforto para longas jornadas. Para blusas e camisas soltas, o [linho misto](/tecidos/linho-misto/) é mais leve e combina perfeitamente na mesma paleta. Quem precisa de um tecido mais pesado para calça pode comparar com a [sarja com elastano](/tecidos/sarja-com-elastano/).
+Ele também rende **vestidos tubinho, blazers desestruturados, coletes, macacões de pernas retas e conjuntos completos** para o trabalho ou para eventos de dia. Em uniformes femininos de verão, oferece aparência sofisticada e conforto para longas jornadas. Para blusas e camisas soltas, o [linho misto](/tecidos/linho-misto/), sem elastano, combina perfeitamente na mesma paleta. Quem precisa de um tecido mais pesado para calça pode comparar com a [sarja com elastano](/tecidos/sarja-com-elastano/).
 
 ### Consumo médio de tecido por peça
 
@@ -103,7 +103,7 @@ Valores calculados na largura de 1,45 m, com folga para a pré-lavagem.
 
 Posicione os moldes com o sentido do fio no comprimento da peça, para que a elasticidade da largura envolva o corpo. É possível reduzir a folga de conforto em 1 cm a 2 cm nas laterais de calças e saias. Faça o overloque das bordas logo após o corte, porque a presença do linho faz o tecido desfiar.
 
-Use **agulha stretch ou universal 90**, linha de poliéster e ponto reto de 3 mm. Feche gancho e laterais com ponto reto seguido de overloque ou com overloque de quatro fios. Cós, lapelas e vistas pedem entretela flexível, que acompanha o stretch sem engessar. Não estique o tecido ao costurar e passe o ferro acompanhando o fio.
+Use **agulha stretch ou universal 80 ou 90**, linha de poliéster e ponto reto de 3 mm. Feche gancho e laterais com ponto reto seguido de overloque ou com overloque de quatro fios. Cós, lapelas e vistas pedem entretela flexível, que acompanha o stretch sem engessar. Não estique o tecido ao costurar e passe o ferro acompanhando o fio.
 
 ## Cuidados e lavagem
 

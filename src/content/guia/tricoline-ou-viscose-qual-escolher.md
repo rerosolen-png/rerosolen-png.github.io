@@ -31,13 +31,13 @@ Na prática, a decisão depende de três perguntas: a peça deve ficar armada ou
 
 ## O que é a tricoline
 
-A tricoline é um tecido plano de trama tela, fechada e regular, feito com algodão. A versão clássica é a [tricoline 100% algodão](/tecidos/tricoline-100-algodao/), com 1,50 m de largura e cerca de 160 g/m². Há ainda a tricoline mista (poliéster e algodão), que amassa menos, e a [tricoline com elastano](/tecidos/tricoline-com-elastano/), com um toque de stretch para peças mais justas.
+A tricoline é um tecido plano de trama tela, fechada e regular, feito com algodão. A versão clássica é a [tricoline 100% algodão](/tecidos/tricoline-100-algodao/), com 1,50 m de largura e cerca de 105 g/m². Há ainda a tricoline mista (poliéster e algodão), que amassa menos, e a [tricoline com elastano](/tecidos/tricoline-com-elastano/), com um toque de stretch para peças mais justas.
 
 Suas marcas registradas são a superfície lisa, que recebe estampas nítidas, o corpo leve com estrutura e a estabilidade no corte. Ela não tem elasticidade, não escorrega na mesa e aceita bem entretela, pregas e vincos, por isso é o tecido preferido de quem está aprendendo a costurar.
 
 ## O que é a viscose
 
-A viscose é uma fibra fabricada a partir da celulose, geralmente de madeira ou de outras plantas. Por isso tem toque e frescor parecidos com os do algodão, mas com caimento muito mais fluido e um leve brilho natural. A [viscose estampada](/tecidos/viscose-estampada/) é vendida em largura de 1,40 m a 1,50 m, com gramatura em torno de 160 a 170 g/m², e é um dos tecidos mais procurados para a moda feminina de verão.
+A viscose é uma fibra fabricada a partir da celulose, geralmente de madeira ou de outras plantas. Por isso tem toque e frescor parecidos com os do algodão, mas com caimento muito mais fluido e um leve brilho natural. A [viscose estampada](/tecidos/viscose-estampada/) é vendida em largura de 1,40 m a 1,50 m, com gramatura em torno de 120 g/m², e é um dos tecidos mais procurados para a moda feminina de verão.
 
 A família é grande: a [viscose lisa](/tecidos/viscose-lisa/) para peças de cor única, o [viscolinho](/tecidos/viscolinho/) com aspecto rústico de linho e maior gramatura, e a viscose sarjada, mais encorpada. Todas compartilham a mesma característica: o tecido acompanha o movimento do corpo, não marca volumes e fica fresco mesmo nos dias mais quentes de Ribeirão Preto.
 
@@ -47,7 +47,7 @@ A família é grande: a [viscose lisa](/tecidos/viscose-lisa/) para peças de co
 | ---------------------- | ----------------------------------- | ------------------------------------- |
 | Composição             | 100% algodão                        | 100% viscose (celulose)               |
 | Largura                | 1,50 m                              | 1,40 m a 1,50 m                       |
-| Gramatura              | Cerca de 160 g/m²                   | Cerca de 160 a 170 g/m²               |
+| Gramatura              | Cerca de 105 g/m²                   | Cerca de 120 g/m²                     |
 | Caimento               | Estruturado, com corpo              | Fluido, solto, com movimento          |
 | Toque                  | Seco, liso e fresco                 | Macio, sedoso e fresco                |
 | Transparência          | Opaca                               | Opacidade média (claras pedem forro)  |

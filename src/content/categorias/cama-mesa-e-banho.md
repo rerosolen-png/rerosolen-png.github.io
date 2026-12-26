@@ -36,7 +36,7 @@ Enxoval vai para a máquina de lavar toda semana, por isso a escolha pesa mais n
 
 - **Composição**: percal 100% algodão é o mais fresco e macio; percal misto, com poliéster, amassa menos e seca rápido; o atoalhado pode ser 100% algodão ou misto; o oxford é poliéster e serve para mesa e decoração.
 - **Largura**: percais para lençol têm 2,50 m, o que evita emendas em camas de casal; atoalhado, matelado e oxford têm 1,40 m a 1,60 m; pano de prato e pano de chão vêm em larguras próprias.
-- **Gramatura**: para lençol, percal de 230 a 400 fios; para toalhas, atoalhado de 350 a 500 g/m²; para colcha, matelado pesado.
+- **Gramatura**: para lençol, percal de 230 a 400 fios; para toalhas e roupões, atoalhado de 200 a 220 g/m²; para colcha, matelado pesado.
 - **Caimento**: o percal é fluido e macio; o oxford e a toalha térmica são firmes e sentam bem na mesa.
 - **Transparência**: percais finos e claros podem ser levemente translúcidos; os demais são opacos.
 - **Elasticidade**: só o percal flex estica, o que ajuda em lençóis de elástico para colchões altos.

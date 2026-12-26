@@ -7,9 +7,9 @@ category: alfaiataria-e-uniformes
 secondaryCategories: [tecidos-para-festa-e-noivas]
 composition: '100% poliéster'
 width: '1,47 m'
-weight: '229 g/m²'
+weight: 'Cerca de 155 g/m²'
 elasticity: 'Sem elasticidade'
-transparency: 'Opaco'
+transparency: 'Opaco na maioria das cores; tons claros podem pedir forro'
 touch: 'Firme, pesado e levemente acetinado'
 uses:
   - 'Vestidos de festa, madrinha e formatura'
@@ -46,10 +46,10 @@ related:
   - two-way
 featured: false
 order: 18
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O crepe acetinado precisa de forro?'
-    answer: 'Na maioria das cores, não. O crepe acetinado pesado é opaco e tem gramatura em torno de 229 g/m², o que garante cobertura mesmo em saias e vestidos. Em tons muito claros, como branco e off-white, ou em peças justas, um forro de tafetá bember melhora o caimento e evita transparência sob luz forte.'
+    answer: 'Na maioria das cores, não. O crepe acetinado pesado é opaco e tem gramatura em torno de 155 g/m², o que dá boa cobertura em saias e vestidos. Em tons muito claros, como branco e off-white, ou em peças justas, um forro de tafetá bember melhora o caimento e evita transparência sob luz forte.'
   - question: 'Qual lado do crepe acetinado é o direito?'
     answer: 'O lado direito é o que tem o brilho acetinado; o avesso é fosco e crepado. Como os dois lados podem ser usados, a escolha depende do efeito desejado. O importante é marcar todas as peças com fita ou giz antes de costurar, para não misturar as faces na mesma roupa.'
   - question: 'Quantos metros preciso para um vestido longo de festa?'
@@ -65,7 +65,7 @@ imageCredit:
 
 ## O que é o tecido crepe acetinado pesado
 
-O crepe acetinado pesado é um tecido plano de poliéster com superfície levemente brilhante e textura crepada discreta. Diferente dos crepes leves e esvoaçantes, ele tem corpo: a gramatura fica em torno de 229 g/m², o que garante caimento firme e peças com estrutura, mesmo sem forro.
+O crepe acetinado pesado é um tecido plano de poliéster com superfície levemente brilhante e textura crepada discreta. Diferente dos crepes leves e esvoaçantes, ele tem corpo: a gramatura fica em torno de 155 g/m², o que garante caimento firme e peças com estrutura, mesmo sem forro.
 
 A largura é de 1,47 m. O brilho suave lembra um cetim fosco, por isso ele transita entre a moda festa e o dia a dia mais arrumado. Na Rosolen Têxtil é vendido por metro, tanto para ateliês de festa quanto para confecções que produzem camisas e calças de corte alfaiataria.
 

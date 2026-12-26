@@ -7,7 +7,7 @@ category: tecidos-para-roupas
 secondaryCategories: [alfaiataria-e-uniformes]
 composition: '55% viscose, 45% linho'
 width: '1,38 m a 1,45 m'
-weight: '213 g/m² a 276 g/m²'
+weight: '200 g/m² a 213 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco'
 touch: 'Macio, fresco e com leve textura'
@@ -45,12 +45,12 @@ related:
   - poliviscose
 featured: true
 order: 34
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre linho misto e linho puro?'
     answer: 'O linho puro é 100% fibra de linho: mais fresco, mais rústico e amassa muito. O linho misto combina cerca de 45% de linho com 55% de viscose, o que deixa o tecido mais macio, com brilho discreto e bem menos propenso a amassar. Para o dia a dia e para uniformes, o misto costuma ser a escolha mais prática.'
   - question: 'O linho misto serve para alfaiataria?'
-    answer: 'Sim. A versão com gramatura mais alta, perto de 276 g/m², sustenta calças, blazers desestruturados e coletes de verão. A versão risca de giz, mais leve, é pensada justamente para conjuntos de alfaiataria casual. Use entretela leve nas lapelas e um forro fino de tafetá para dar acabamento às peças.'
+    answer: 'Sim. Com gramatura média, em torno de 200 a 213 g/m², ele sustenta calças, blazers desestruturados e coletes de verão. A versão risca de giz é pensada justamente para conjuntos de alfaiataria casual. Use entretela leve nas lapelas e um forro fino de tafetá para dar acabamento às peças.'
   - question: 'O linho misto encolhe?'
     answer: 'Pode encolher de 3% a 6% na primeira lavagem, por causa da viscose e do linho, duas fibras que absorvem bastante água. Lave o tecido em água fria, seque à sombra e passe antes de cortar. Depois dessa preparação, as peças prontas mantêm a medida, desde que não sejam secas na secadora em temperatura alta.'
 image: ../../assets/tecidos/linho-misto.jpg
@@ -66,7 +66,7 @@ imageCredit:
 
 O linho misto é um tecido plano que combina fibra de linho com fibra de viscose, geralmente na proporção de 45% de linho para 55% de viscose. A mistura foi criada para resolver os dois pontos fracos do linho puro, o amassado e o toque mais áspero, sem perder o frescor e o aspecto natural que fazem do linho um clássico do verão.
 
-Na Rosolen Têxtil ele é vendido por metro em duas versões: a tinta, com largura de 1,38 m e gramatura em torno de 276 g/m², e a risca de giz, com 1,45 m e cerca de 213 g/m², pensada para alfaiataria casual. É um dos tecidos mais procurados por ateliês e confecções de Ribeirão Preto na estação quente.
+Na Rosolen Têxtil ele é vendido por metro em duas versões: a tinta, com largura de 1,38 m e gramatura em torno de 200 g/m², e a risca de giz, com 1,45 m e cerca de 213 g/m², pensada para alfaiataria casual. É um dos tecidos mais procurados por ateliês e confecções de Ribeirão Preto na estação quente.
 
 ## Características do tecido linho misto
 

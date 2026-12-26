@@ -7,7 +7,7 @@ category: tecidos-para-roupas
 secondaryCategories: [alfaiataria-e-uniformes]
 composition: '65% viscose, 32% poliéster, 3% elastano'
 width: '1,47 m'
-weight: '230 g/m²'
+weight: '155 g/m²'
 elasticity: 'Leve, no sentido da largura'
 transparency: 'Opaco'
 touch: 'Macio, sedoso e fluido'
@@ -45,12 +45,12 @@ related:
   - viscolinho-com-elastano
 featured: false
 order: 50
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Tencel denim é jeans?'
     answer: 'Ele tem o visual do jeans, com a trama sarjada e as cores típicas, mas a construção é diferente. O tencel denim é feito principalmente de viscose, com poliéster e um pouco de elastano, por isso é muito mais leve, macio e fluido que o jeans de algodão. Serve para camisas e vestidos, não para calças de trabalho pesado.'
   - question: 'O tencel denim serve para calça?'
-    answer: 'Serve para calças de alfaiataria leve, com visual jeans e caimento fluido, como pantalonas e calças retas de cintura alta. Não é indicado para jeans justos de uso intenso, porque a gramatura perto de 230 g/m² e a viscose não têm a resistência do denim de algodão. Para esse uso, prefira o jeans tradicional ou a sarja com elastano.'
+    answer: 'Serve para calças de alfaiataria leve, com visual jeans e caimento fluido, como pantalonas e calças retas de cintura alta. Não é indicado para jeans justos de uso intenso, porque a gramatura perto de 155 g/m² e a viscose não têm a resistência do denim de algodão. Para esse uso, prefira o jeans tradicional ou a sarja com elastano.'
   - question: 'O tencel denim encolhe?'
     answer: 'Pode encolher de 3% a 5% na primeira lavagem, por causa da viscose. Molhe o tecido em água fria, seque à sombra e passe antes de cortar os moldes. Depois disso, lave as peças no ciclo delicado, viradas do avesso e sem secadora, e elas manterão a medida e a cor por muito tempo.'
 image: ../../assets/tecidos/tencel-denim.jpg
@@ -66,7 +66,7 @@ imageCredit:
 
 O tencel denim com elastano é um tecido plano de armação sarja que reproduz o visual do jeans com uma composição bem mais leve: cerca de 65% de viscose, 32% de poliéster e 3% de elastano. O resultado é um denim macio, sedoso e fluido, que cai como uma viscose e tem a cara do jeans que todo mundo conhece.
 
-Na Rosolen Têxtil ele é vendido por metro na largura de 1,47 m, com gramatura em torno de 230 g/m². É o tecido certo para quem quer uma camisa jeans que não pesa nem esquenta, ou um vestido com visual despojado e caimento elegante.
+Na Rosolen Têxtil ele é vendido por metro na largura de 1,47 m, com gramatura em torno de 155 g/m². O nome tencel é comercial e vem do toque: a fibra deste tecido é a viscose, não o liocel. É o tecido certo para quem quer uma camisa jeans que não pesa nem esquenta, ou um vestido com visual despojado e caimento elegante.
 
 ## Características do tecido tencel denim
 
@@ -99,7 +99,7 @@ Valores calculados na largura de 1,47 m, com folga para a pré-lavagem.
 
 ## Dicas de costura e modelagem
 
-O tencel denim é mais macio que o jeans, então não precisa de agulha para denim. Mesmo assim, por ter corpo e elastano, pede **agulha stretch ou universal 90**, linha de poliéster e ponto reto de 3 mm. Para o visual jeans autêntico, use linha caramelo ou laranja no pesponto duplo de bolsos, carcelas e costuras laterais.
+O tencel denim é mais macio que o jeans, então não precisa de agulha para denim. Por ser leve e ter elastano, pede **agulha stretch ou universal 80**, linha de poliéster e ponto reto de 3 mm. Para o visual jeans autêntico, use linha caramelo ou laranja no pesponto duplo de bolsos, carcelas e costuras laterais.
 
 Corte com o sentido do fio no comprimento, para que a elasticidade fique na largura. Faça o overloque das bordas logo após o corte, pois a viscose desfia. Golas, carcelas e punhos pedem entretela leve. Botões de pressão e rebites metálicos funcionam bem e reforçam o estilo. Passe o ferro acompanhando o fio, sem esticar o tecido.
 

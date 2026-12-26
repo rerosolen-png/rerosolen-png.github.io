@@ -7,10 +7,10 @@ category: alfaiataria-e-uniformes
 secondaryCategories: [artesanato-e-patchwork]
 composition: '100% algodão'
 width: '1,60 m'
-weight: '280 g/m²'
+weight: 'Cerca de 175 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco'
-touch: 'Firme, seco e encorpado'
+touch: 'Firme e seco, com peso leve a médio'
 uses:
   - 'Uniformes de trabalho'
   - 'Calças e jaquetas'
@@ -21,7 +21,7 @@ uses:
 characteristics:
   - 'Fibra natural, respirável e agradável no calor'
   - 'Trama sarjada densa, que resiste ao atrito e a rasgos'
-  - 'Encorpado e opaco, com estrutura para peças de trabalho'
+  - 'Firme e opaco, com peso leve a médio para peças de trabalho'
   - 'Aceita bem tingimento, serigrafia e bordado'
   - 'Amassa e encolhe um pouco, como todo algodão puro'
   - 'Amacia a cada lavagem sem perder a resistência'
@@ -46,14 +46,14 @@ related:
   - lonita
 featured: false
 order: 36
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre brim e sarja?'
-    answer: 'Na prática, o brim é uma sarja de algodão mais densa e pesada, pensada para roupas de trabalho. Os dois têm trama com diagonais visíveis. A sarja de moda costuma ser mais leve, com acabamento macio e, às vezes, elastano. O brim prioriza resistência, com gramatura em torno de 280 g/m² e trama fechada.'
+    answer: 'Na prática, o brim é uma sarja de algodão de trama fechada, pensada para roupas de trabalho. Os dois têm trama com diagonais visíveis. A sarja de moda costuma ter acabamento mais macio e, às vezes, elastano. O brim prioriza resistência; o nosso é um brim leve, com gramatura em torno de 175 g/m².'
   - question: 'O brim 100% algodão encolhe?'
     answer: 'Sim. Como todo algodão puro, o brim pode encolher de 3% a 5% na primeira lavagem. Lave e seque o tecido antes de cortar, principalmente em uniformes com medidas padronizadas. Depois da pré-lavagem, as peças mantêm a medida de forma estável e não precisam de novos ajustes.'
   - question: 'Brim serve para fazer bolsa?'
-    answer: 'Serve muito bem. O brim é encorpado, resistente e fácil de costurar em máquinas domésticas com agulha 90 ou 100. Rende bolsas tote, mochilas, ecobags e nécessaires com boa estrutura, sem precisar de entretela pesada. Para bolsas ainda mais firmes, a lonita de algodão cru é uma alternativa.'
+    answer: 'Serve muito bem. O brim é firme, resistente e fácil de costurar em máquinas domésticas com agulha 80 ou 90. Rende bolsas tote, mochilas, ecobags e nécessaires; com forro ou entretela, a peça ganha estrutura. Para bolsas ainda mais firmes, a lonita de algodão cru é uma alternativa.'
 image: ../../assets/tecidos/brim.jpg
 imageAlt: 'Tecido Brim 100% Algodão: foto ilustrativa da textura e do caimento'
 imageCredit:
@@ -67,13 +67,13 @@ imageCredit:
 
 O brim 100% algodão é um tecido plano de trama sarjada, denso e robusto, feito apenas com fibra de algodão. É o tecido tradicional dos uniformes de trabalho brasileiros, dos macacões de oficina às calças de operário, e também um velho conhecido de quem faz bolsas e artesanato resistente.
 
-Com largura de 1,60 m e gramatura em torno de 280 g/m², tem peso médio-pesado e caimento firme. Por ser algodão puro, respira, absorve o suor e é confortável mesmo em ambientes quentes. Na Rosolen Têxtil o brim é vendido por metro, em cores lisas, para confecções e artesãos.
+Com largura de 1,60 m e gramatura em torno de 175 g/m², é um brim leve, de caimento firme. Por ser algodão puro, respira, absorve o suor e é confortável mesmo em ambientes quentes. Na Rosolen Têxtil o brim é vendido por metro, em cores lisas, para confecções e artesãos.
 
 ## Características do brim
 
 - **Fibra natural**, respirável e agradável no calor.
 - **Trama sarjada densa**, que resiste ao atrito e a rasgos.
-- **Encorpado e opaco**, com estrutura para peças de trabalho.
+- **Firme e opaco**, com peso leve a médio para peças de trabalho.
 - **Sem elasticidade**, com modelagem que deve prever folgas.
 - **Amassa e encolhe** um pouco, como todo algodão puro.
 - **Aceita bem tingimento e estamparia**, inclusive serigrafia.
@@ -100,7 +100,7 @@ Valores para a largura de 1,60 m; ajuste conforme tamanho e modelagem.
 
 ## Dicas de costura e modelagem
 
-Use **agulha para jeans 90 ou 100** e linha de poliéster resistente. Ponto reto de 3 mm a 3,5 mm nas costuras e pespontos. Em cruzamentos de muitas camadas, reduza a velocidade e use um calço para a máquina não travar.
+Use **agulha universal ou para jeans 80 ou 90** e linha de poliéster resistente. Ponto reto de 3 mm a 3,5 mm nas costuras e pespontos. Em cruzamentos de muitas camadas, reduza a velocidade e use um calço para a máquina não travar.
 
 Pré-lave o tecido antes de cortar, para tirar o encolhimento inicial. Faça overloque nas margens ou use costura francesa em bolsas sem forro. Reforce bolsos e alças com travetes. Passe com ferro quente e vapor: o algodão aceita calor alto e as costuras ficam bem abertas.
 

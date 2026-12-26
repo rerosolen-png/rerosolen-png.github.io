@@ -7,7 +7,7 @@ category: alfaiataria-e-uniformes
 secondaryCategories: [tecidos-para-roupas]
 composition: '100% poliéster'
 width: '1,50 m'
-weight: '208 g/m²'
+weight: 'Cerca de 140 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco'
 touch: 'Firme, seco e com leve textura'
@@ -17,9 +17,9 @@ uses:
   - 'Saias e vestidos de trabalho'
   - 'Jalecos e aventais'
   - 'Coletes e bermudas'
-  - 'Bandeiras e faixas'
+  - 'Toalhas de mesa, bandeiras e faixas'
 characteristics:
-  - 'Trama tipo cesta, com pequenos quadrados visíveis na superfície'
+  - 'Trama em tela fechada, com grão miúdo e regular na superfície'
   - 'Alta resistência ao uso diário e a muitas lavagens'
   - 'Amassa pouco e dispensa passar na maioria das peças'
   - 'Caimento estruturado, com corpo leve a médio'
@@ -46,7 +46,7 @@ related:
   - two-way
 featured: true
 order: 10
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O oxford é um bom tecido para uniforme?'
     answer: 'Sim. O oxford é um dos tecidos mais usados em uniformes no Brasil porque aguenta lavagens frequentes, amassa pouco, seca rápido e mantém a cor. Como é 100% poliéster, não encolhe e tem custo acessível por metro, o que facilita produzir lotes grandes com padrão uniforme.'
@@ -67,9 +67,9 @@ imageCredit:
 
 ## O que é o tecido oxford
 
-O oxford é um tecido plano de poliéster com uma trama em pequenos quadrados, parecida com uma cesta miúda, que dá a ele um aspecto levemente texturizado e muito regular. No Brasil, é o tecido padrão das fábricas de uniforme: quem costura fardamento escolar, jaleco ou blazer de recepção quase sempre começa por ele.
+O oxford é um tecido plano de poliéster, com trama em tela e fio texturizado, que formam um grão miúdo e dão a ele um aspecto levemente texturizado e muito regular. No Brasil, é o tecido padrão das fábricas de uniforme: quem costura fardamento escolar, jaleco ou blazer de recepção quase sempre começa por ele.
 
-Com largura de 1,50 m e gramatura em torno de 208 g/m², o oxford tem corpo leve a médio. Ele dá estrutura à peça sem pesar, mantém o vinco e sai da máquina de lavar quase pronto para vestir. Na Rosolen Têxtil ele é vendido por metro, em cortes do tamanho que o cliente precisa.
+Com largura de 1,50 m e gramatura em torno de 140 g/m², o oxford tem corpo leve a médio. Ele dá estrutura à peça sem pesar, mantém o vinco e sai da máquina de lavar quase pronto para vestir. Na Rosolen Têxtil ele é vendido por metro, em cortes do tamanho que o cliente precisa.
 
 ## Características do oxford
 
@@ -87,7 +87,7 @@ O oxford liso vem em uma cartela de cores ampla, que atende às paletas mais ped
 
 O uso número um é o **uniforme profissional**: calças, saias, coletes, blazers, jalecos e aventais para escolas, hospitais, restaurantes, lojas e indústrias. Também aparece em **camisas de uniforme** mais estruturadas e em **bermudas e calças escolares**.
 
-Fora do uniforme, serve para roupas sociais de uso intenso, bandeiras, faixas, painéis de eventos e fantasias que precisam de estrutura. Para um visual mais sofisticado em paletós, veja o [oxford melange](/tecidos/oxford-melange/). Para camisaria leve, a [oxfordine](/tecidos/oxfordine/) é a irmã mais fina do oxford.
+Fora do uniforme, serve para roupas sociais de uso intenso, toalhas de mesa, bandeiras, faixas, painéis de eventos e fantasias que precisam de estrutura. Para um visual mais sofisticado em paletós, veja o [oxford melange](/tecidos/oxford-melange/). Para camisaria leve, a [oxfordine](/tecidos/oxfordine/) é a irmã mais fina do oxford.
 
 ### Consumo médio de tecido por peça
 

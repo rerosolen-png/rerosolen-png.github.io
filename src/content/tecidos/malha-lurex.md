@@ -7,7 +7,7 @@ category: malhas
 secondaryCategories: [tecidos-para-festa-e-noivas]
 composition: '100% poliéster, com fio metalizado'
 width: '1,50 m'
-weight: '110 a 120 g/m²'
+weight: '75 a 80 g/m²'
 elasticity: 'Boa, nos dois sentidos, pela estrutura da malha'
 transparency: 'Levemente transparente'
 touch: 'Leve, fluido e com textura fina do fio metálico'
@@ -46,7 +46,7 @@ related:
   - tule-de-malha
 featured: false
 order: 30
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'A malha lurex solta brilho como o tecido glitter?'
     answer: 'Não. No tecido glitter, as partículas são coladas sobre a base e se desprendem com o uso. Na malha lurex, o brilho vem de um fio metalizado tramado junto com o poliéster, por isso ele faz parte da estrutura e não solta. A malha é mais durável e confortável, e não deixa resíduo nas outras roupas.'

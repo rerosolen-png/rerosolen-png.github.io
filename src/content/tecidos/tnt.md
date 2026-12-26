@@ -46,12 +46,12 @@ related:
   - tule
 featured: false
 order: 16
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre TNT 40 g e TNT 80 g?'
     answer: 'A diferença é a gramatura, ou seja, a quantidade de material por metro quadrado. O TNT 40 g é mais fino, leve e um pouco transparente, ótimo para forros de mesa, cortinas e bandeirinhas. O TNT 80 g é o dobro de espesso, opaco e mais firme, indicado para sacolas, aventais, fantasias e qualquer peça que precise de corpo.'
   - question: 'Quantos metros de TNT preciso para uma mesa de festa?'
-    answer: 'Para uma mesa retangular de 2,00 m com caída de 30 cm, calcule 2,60 m na largura de 1,40 m. Mesas de convidados redondas de 1,20 m pedem 1,80 m cada. Como o TNT não desfia, não precisa de folga para bainha. Para mesas maiores, emende dois panos com cola quente ou fita dupla-face.'
+    answer: 'Para uma mesa retangular de 2,00 m com caída de 30 cm, calcule 2,60 m na largura de 1,40 m. Em mesas de convidados redondas de 1,20 m, um quadrado de 1,40 m cobre o tampo com 10 cm de caída; para caída maior, emende dois panos. Como o TNT não desfia, não precisa de folga para bainha. A emenda pode ser feita com cola quente ou fita dupla-face.'
   - question: 'TNT pode ser passado a ferro?'
     answer: 'Não. O TNT é feito de polipropileno, um plástico que amolece e derrete com o calor do ferro. Para tirar vincos, estique o TNT sobre a mesa e passe a mão, ou deixe pendurado por algumas horas. Se for indispensável alisar, use o ferro na temperatura mínima, com um pano grosso entre o ferro e o TNT, e sem parar em um ponto.'
 image: ../../assets/tecidos/tnt.jpg
@@ -88,14 +88,14 @@ O TNT 80 g atende ainda **aventais, toucas, capas e protetores descartáveis**, 
 
 ### Consumo médio de TNT por mesa e projeto
 
-| Projeto                               | Metragem aproximada (largura 1,40 m)     |
-| ------------------------------------- | ---------------------------------------- |
-| Toalha para mesa retangular de 2,00 m | 2,60 m                                   |
-| Toalha para mesa redonda de 1,20 m    | 1,80 m                                   |
-| Caminho de mesa 0,45 x 2,00 m         | 0,70 m (três caminhos por largura)       |
-| Painel de fundo 2,00 x 2,20 m         | 4,40 m (dois panos emendados)            |
-| Sacola de lembrancinha 20 x 25 cm     | cerca de 30 sacolas por metro (TNT 80 g) |
-| Fantasia infantil simples             | 1,00 m a 1,50 m (TNT 80 g)               |
+| Projeto                               | Metragem aproximada (largura 1,40 m)    |
+| ------------------------------------- | --------------------------------------- |
+| Toalha para mesa retangular de 2,00 m | 2,60 m                                  |
+| Toalha para mesa redonda de 1,20 m    | 1,40 m (caída de 10 cm)                 |
+| Caminho de mesa 0,45 x 2,00 m         | 2,00 m (rende três caminhos na largura) |
+| Painel de fundo 2,00 x 2,20 m         | 4,40 m (dois panos emendados)           |
+| Sacola de lembrancinha 20 x 25 cm     | 8 a 10 sacolas por metro (TNT 80 g)     |
+| Fantasia infantil simples             | 1,00 m a 1,50 m (TNT 80 g)              |
 
 ## Dicas de costura e confecção
 

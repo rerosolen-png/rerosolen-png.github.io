@@ -7,7 +7,7 @@ category: tecidos-para-festa-e-noivas
 secondaryCategories: []
 composition: '100% poliéster'
 width: '1,50 m'
-weight: '120 g/m²'
+weight: '80 g/m²'
 elasticity: 'Leve flexibilidade; sem elastano'
 transparency: 'Semitransparente'
 touch: 'Macio, com relevo em fios ondulados'
@@ -45,10 +45,10 @@ related:
   - malha-lurex
 featured: false
 order: 34
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O que é o tecido serpentina?'
-    answer: 'É um tecido de festa de 100% poliéster com fios metálicos ondulados aplicados em relevo sobre uma base leve, criando um brilho intenso e uma textura tridimensional que lembra serpentinas de carnaval. Tem 1,50 m de largura e cerca de 120 g/m², é maleável e mais confortável de vestir que o paetê, por isso é muito usado em fantasias.'
+    answer: 'É um tecido de festa de 100% poliéster com fios metálicos ondulados aplicados em relevo sobre uma base leve, criando um brilho intenso e uma textura tridimensional que lembra serpentinas de carnaval. Tem 1,50 m de largura e cerca de 80 g/m², é maleável e mais confortável de vestir que o paetê, por isso é muito usado em fantasias.'
   - question: 'Serpentina precisa de forro?'
     answer: 'Sim, em quase todos os casos. A base é semitransparente e os fios em relevo podem incomodar em contato direto com a pele. Em croppeds, bodies e hot pants, forre com malha ou cetim com elastano. Em saias e sobreposições soltas, um forro de cetim charmousse dá cor de fundo e conforto.'
   - question: 'Quantos metros de serpentina preciso para uma fantasia de carnaval?'
@@ -66,7 +66,7 @@ imageCredit:
 
 ## O que é o tecido serpentina
 
-O tecido serpentina é um plano leve de 100% poliéster com fios metálicos ondulados aplicados em relevo sobre a base. O brilho é alto e a textura tridimensional lembra as serpentinas lançadas no carnaval, daí o nome. Com largura de 1,50 m e cerca de 120 g/m², é maleável, leve e mais confortável que o paetê para peças que ficam o dia inteiro no corpo.
+O tecido serpentina é um plano leve de 100% poliéster com fios metálicos ondulados aplicados em relevo sobre a base. O brilho é alto e a textura tridimensional lembra as serpentinas lançadas no carnaval, daí o nome. Com largura de 1,50 m e cerca de 80 g/m², é maleável, leve e mais confortável que o paetê para peças que ficam o dia inteiro no corpo.
 
 Na Rosolen Têxtil, é um dos tecidos mais procurados por blocos, escolas de samba e ateliês de fantasia de Ribeirão Preto na temporada de carnaval.
 

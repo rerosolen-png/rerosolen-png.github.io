@@ -7,7 +7,7 @@ category: tecidos-para-roupas
 secondaryCategories: [tecidos-para-decoracao]
 composition: '100% poliéster (base têxtil com cobertura sintética)'
 width: '1,40 m'
-weight: '348 g/m²'
+weight: 'Cerca de 250 g/m²'
 elasticity: 'Elasticidade média na largura'
 transparency: 'Opaco'
 touch: 'Macio, liso e flexível, com aspecto de couro'
@@ -46,7 +46,7 @@ related:
   - nylon-600
 featured: false
 order: 60
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Couro ecológico e couro sintético são a mesma coisa?'
     answer: 'Na prática, sim. Os dois termos designam materiais sem origem animal, com base têxtil coberta por uma camada que imita o couro. O nome ecológico se refere apenas a não usar pele animal, não a um processo de produção sustentável. O nosso tem base de poliéster, é macio e flexível.'
@@ -67,7 +67,7 @@ imageCredit:
 
 O couro ecológico é um material sintético composto por uma base têxtil de poliéster coberta por uma camada que imita a aparência e o toque do couro. Não envolve pele animal, por isso o nome. O resultado é um tecido macio, flexível e com visual uniforme, sem as variações e os defeitos naturais do couro verdadeiro.
 
-Com largura de 1,40 m e gramatura em torno de 348 g/m², tem peso médio e elasticidade moderada na largura, o que permite usá-lo em roupas e não apenas em acessórios. Na Rosolen Têxtil ele é vendido por metro, em cores lisas, para costureiras, ateliês, artesãos e decoradores.
+Com largura de 1,40 m e gramatura em torno de 250 g/m², tem peso médio e elasticidade moderada na largura, o que permite usá-lo em roupas e não apenas em acessórios. Na Rosolen Têxtil ele é vendido por metro, em cores lisas, para costureiras, ateliês, artesãos e decoradores.
 
 ## Características do couro ecológico
 

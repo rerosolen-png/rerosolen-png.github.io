@@ -14,7 +14,7 @@ touch: 'Espuma leve e flexível, com face metalizada lisa'
 uses:
   - 'Bolsas e sacolas térmicas'
   - 'Marmiteiras e porta-mamadeira'
-  - 'Luvas de forno, descansos de panela e capas de bule'
+  - 'Capas de bule, abafadores de café e porta-garrafas'
   - 'Forro de bolsas de praia e de piquenique'
   - 'Isolamento de cestas, caixas e cooler de tecido'
   - 'Artesanato e lembrancinhas térmicas'
@@ -27,7 +27,7 @@ characteristics:
 care:
   - 'Limpar a peça pronta com pano úmido e detergente neutro'
   - 'Não lavar à máquina nem deixar de molho'
-  - 'Não passar a ferro: a espuma derrete'
+  - 'Não passar a ferro nem encostar em panelas e formas quentes: a espuma derrete'
   - 'Guardar enrolada ou plana, sem vinco'
 colors: 'Face prateada com verso branco'
 keywords:
@@ -45,10 +45,10 @@ related:
   - oxford-para-decoracao
 featured: false
 order: 20
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Quantos metros de manta térmica preciso para uma bolsa térmica?'
-    answer: 'Uma bolsa térmica de 30 x 25 x 15 cm usa cerca de 0,50 m de manta na largura de 1,20 m. Marmiteiras individuais pedem 0,30 m, e um porta-mamadeira, 0,15 m. Como a manta não tem direito e avesso de corte, aproveite bem o risco: um metro costuma render duas bolsas médias ou quatro marmiteiras.'
+    answer: 'Uma bolsa térmica de 30 x 25 x 15 cm usa cerca de 0,50 m de manta na largura de 1,20 m. Marmiteiras individuais pedem 0,30 m, e um porta-mamadeira, 0,15 m. Como a manta não tem direito e avesso de corte, aproveite bem o risco: um metro costuma render duas bolsas médias ou três marmiteiras.'
   - question: 'A manta térmica pode ser costurada na máquina?'
     answer: 'Sim, em qualquer máquina doméstica. Use agulha 90 ou 100, ponto reto de 3,5 mm e pé de teflon ou de rolete, porque a face aluminizada gruda no pé comum. Se não tiver esse pé, cole uma fita adesiva na base do calcador. Costure devagar e evite descosturar: os furos da agulha ficam marcados.'
   - question: 'Qual lado da manta fica voltado para dentro da bolsa?'
@@ -81,7 +81,7 @@ A manta térmica é uma espuma fina de polietileno com uma das faces revestida p
 
 ## Para que serve: ideias de uso
 
-O uso mais popular é em **bolsas térmicas, sacolas de supermercado, bolsas de praia e mochilas de piquenique**. Em escala menor, serve para **marmiteiras, porta-mamadeira, porta-garrafa, porta-vinho e lancheiras escolares**. Na cozinha, é o recheio de **luvas de forno, descansos de panela, capas de bule e abafadores de café**.
+O uso mais popular é em **bolsas térmicas, sacolas de supermercado, bolsas de praia e mochilas de piquenique**. Em escala menor, serve para **marmiteiras, porta-mamadeira, porta-garrafa, porta-vinho e lancheiras escolares**. Na cozinha, é o recheio de **capas de bule, abafadores de café e capas de garrafa térmica**. Não use em luvas de forno nem em descansos de panela: a espuma de polietileno derrete em contato com formas e panelas quentes.
 
 Também isola **cestas de café da manhã, caixas de entrega de alimentos e coolers de tecido** para eventos. Artesãos usam a manta em lembrancinhas térmicas, como porta-copos e porta-latas. Para o tecido externo, o [nylon 600](/tecidos/nylon-600/) e o [oxford para decoração](/tecidos/oxford-para-decoracao/) são os mais usados. Para o forro interno, o [tecido impermeável](/tecidos/tecido-impermeavel/) protege a face metalizada. Se a bolsa precisar de estrutura, some uma camada de [entretela termocolante](/tecidos/manta-termocolante/) no tecido externo.
 
@@ -93,7 +93,7 @@ Também isola **cestas de café da manhã, caixas de entrega de alimentos e cool
 | Sacola térmica de supermercado 40 x 35 x 20 cm | 0,80 m                               |
 | Marmiteira individual                          | 0,30 m                               |
 | Porta-mamadeira ou porta-garrafa               | 0,15 m                               |
-| Luva de forno (par)                            | 0,20 m                               |
+| Capa de bule ou abafador de café               | 0,30 m                               |
 | Lancheira escolar 25 x 20 x 12 cm              | 0,40 m                               |
 
 ## Dicas de costura e confecção

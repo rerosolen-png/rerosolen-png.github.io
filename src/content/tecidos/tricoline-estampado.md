@@ -7,7 +7,7 @@ category: tecidos-para-roupas
 secondaryCategories: [artesanato-e-patchwork]
 composition: '100% algodão'
 width: '1,50 m'
-weight: '180 g/m²'
+weight: '120 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco'
 touch: 'Macio, liso e fresco'
@@ -45,10 +45,10 @@ related:
   - chita
 featured: true
 order: 12
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre tricoline estampado e tricoline lisa?'
-    answer: 'A base é a mesma: tecido plano de algodão com trama tela. A versão estampada costuma ter gramatura um pouco maior, em torno de 180 g/m², porque recebe o desenho por processo de estamparia. Na prática ela tem um pouco mais de corpo, o que ajuda em bolsas, nécessaires e peças de patchwork.'
+    answer: 'A base é a mesma: tecido plano de algodão com trama tela. A versão estampada costuma ter gramatura um pouco maior, em torno de 120 g/m². Na prática ela tem um pouco mais de corpo, o que ajuda em bolsas, nécessaires e peças de patchwork.'
   - question: 'A estampa da tricoline desbota na lavagem?'
     answer: 'Estampas de boa qualidade sobre algodão resistem bem ao uso. Para prolongar a vida das cores, lave em água fria, com a peça virada do avesso, e seque sempre à sombra. Evite alvejante e deixar o tecido de molho por muito tempo. Na primeira lavagem, lave separado das peças claras.'
   - question: 'Como calcular a metragem de tricoline estampado para patchwork?'
@@ -66,7 +66,7 @@ imageCredit:
 
 O tricoline estampado 100% algodão é a versão com desenho do tecido plano mais popular da costura brasileira. A base é a mesma tricoline de trama tela, feita só com algodão, que recebe a estampa por cilindro ou por processo digital. O resultado é um tecido fresco, firme e cheio de personalidade, pronto para virar vestido, camisa, colcha ou nécessaire.
 
-Com largura de 1,50 m e gramatura em torno de 180 g/m², ele é um pouco mais encorpado que a [tricoline lisa](/tecidos/tricoline-100-algodao/). Essa diferença é bem-vinda em projetos de patchwork e em acessórios, que ganham estrutura sem precisar de entretela pesada.
+Com largura de 1,50 m e gramatura em torno de 120 g/m², ele é um pouco mais encorpado que a [tricoline lisa](/tecidos/tricoline-100-algodao/). Essa diferença é bem-vinda em projetos de patchwork e em acessórios, que ganham estrutura sem precisar de entretela pesada.
 
 ## Características do tecido tricoline estampado
 

@@ -7,7 +7,7 @@ category: tecidos-para-inverno
 secondaryCategories: [cama-mesa-e-banho]
 composition: '100% poliéster'
 width: '1,60 m'
-weight: '380 a 400 g/m²'
+weight: '240 a 250 g/m²'
 elasticity: 'Boa elasticidade no sentido da largura, com recuperação adequada'
 transparency: 'Opaco'
 touch: 'Muito macio, felpudo e quente'
@@ -46,10 +46,10 @@ related:
   - moletinho
 featured: true
 order: 10
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre soft e fleece?'
-    answer: 'Os dois são malhas de poliéster felpadas, mas o soft é mais denso e mais pesado, com felpa dos dois lados e toque mais aveludado; é o preferido para pijamas, mantas e roupões. O fleece é mais leve e mais fino, bom para jaquetas, forros e mantas de viagem. Na prática, o soft aquece mais e o fleece pesa menos.'
+    answer: 'Os dois são malhas de poliéster felpadas, mas o soft é mais denso, com felpa dos dois lados e toque mais aveludado; é o preferido para pijamas, mantas e roupões. O fleece costuma ser mais fino, bom para jaquetas, forros e mantas de viagem. Na prática, o soft aquece mais e o fleece faz menos volume.'
   - question: 'O tecido soft solta pelinhos ou faz bolinhas?'
     answer: 'Um soft de boa qualidade solta pouca felpa e resiste bem ao pilling, porque o poliéster é uma fibra forte. Com o tempo e o atrito, as bolinhas podem aparecer em áreas de desgaste, como axilas e joelhos de pijamas. Lavar pelo avesso, em água fria e sem secadora quente, prolonga muito a aparência da peça.'
   - question: 'Quantos metros de soft preciso para um pijama?'
@@ -69,7 +69,7 @@ imageCredit:
 
 O soft é uma malha de poliéster com felpa dos dois lados, densa, muito macia e quente. É o tecido dos pijamas de inverno, das mantas de sofá e dos roupões felpudos que aparecem em todas as lojas assim que o frio chega. Apesar de ser uma malha, ele tem corpo e cobertura de cobertor, sem o peso de uma manta de lã.
 
-Com 1,60 m de largura e cerca de 390 g/m², o soft rende bem e tem custo acessível. Na Rosolen Têxtil ele é o tecido de inverno mais vendido, procurado por confecções de pijama, artesãos de pet shop e mães que costuram mantinhas de bebê em Ribeirão Preto e região.
+Com 1,60 m de largura e cerca de 245 g/m², o soft rende bem e tem custo acessível. Na Rosolen Têxtil ele é o tecido de inverno mais vendido, procurado por confecções de pijama, artesãos de pet shop e mães que costuram mantinhas de bebê em Ribeirão Preto e região.
 
 ## Características do soft
 
@@ -80,7 +80,7 @@ Com 1,60 m de largura e cerca de 390 g/m², o soft rende bem e tem custo acessí
 - **Hipoalergênico**, bom para bebês e para quem tem alergia a lã.
 - **Opaco** em todas as cores, com boa elasticidade na largura.
 
-Consulte as cores e estampas disponíveis: além dos lisos, costumam chegar estampas infantis e xadrezes na temporada de inverno. Para um tecido mais leve, veja o [fleece](/tecidos/fleece/); para o efeito de pelo de carneiro, a [sherpa](/tecidos/sherpa/).
+Consulte as cores e estampas disponíveis: além dos lisos, costumam chegar estampas infantis e xadrezes na temporada de inverno. Para um tecido mais fino, veja o [fleece](/tecidos/fleece/); para o efeito de pelo de carneiro, a [sherpa](/tecidos/sherpa/).
 
 ## Para que serve: ideias de uso
 

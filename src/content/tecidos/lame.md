@@ -45,7 +45,7 @@ related:
   - malha-lurex
 featured: false
 order: 36
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O lamê estica?'
     answer: 'O lamê plano tradicional não tem elastano e não estica. Ele é um tecido fino de poliéster metalizado, com caimento seco, próprio para peças soltas, capas, saias e detalhes. Para peças justas que precisam esticar, como bodies e leggings metalizadas, a opção é uma malha com brilho, como a malha lurex ou a malha cirrê.'
@@ -95,7 +95,7 @@ Na decoração, serve para painéis, laços, forros de caixa de presente, árvor
 | Capa curta                    | 1,20 m              |
 | Saia franzida de carnaval     | 1,00 m a 1,50 m     |
 | Túnica de teatro              | 2,50 m a 3,00 m     |
-| Painel de festa 2,00 x 2,00 m | 3,00 m              |
+| Painel de festa 2,00 x 2,00 m | 4,00 m              |
 
 Os valores consideram a largura de 1,40 m a 1,50 m e modelagem sem forro.
 

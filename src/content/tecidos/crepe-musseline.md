@@ -7,7 +7,7 @@ category: tecidos-para-roupas
 secondaryCategories: [tecidos-para-festa-e-noivas]
 composition: '100% poliéster'
 width: '1,50 m'
-weight: '140 g/m²'
+weight: 'Cerca de 93 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Levemente transparente; a versão cristal pede forro'
 touch: 'Leve, seco e levemente crepado'
@@ -45,10 +45,10 @@ related:
   - tafeta-bember
 featured: false
 order: 42
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre crepe musseline e musseline cristal?'
-    answer: 'As duas têm a mesma base de poliéster e gramatura parecida, perto de 140 g/m². A musseline comum tem textura crepada mais marcada e cobre um pouco melhor. A musseline cristal é mais lisa, com leve brilho e transparência maior, por isso quase sempre pede forro. Para sobreposições e mangas, a cristal fica mais delicada.'
+    answer: 'As duas têm a mesma base de poliéster e gramatura parecida, perto de 93 g/m². A musseline comum tem textura crepada mais marcada e cobre um pouco melhor. A musseline cristal é mais lisa, com leve brilho e transparência maior, por isso quase sempre pede forro. Para sobreposições e mangas, a cristal fica mais delicada.'
   - question: 'O crepe musseline precisa de forro?'
     answer: 'Depende da cor e da peça. Em tons escuros e em blusas soltas, a musseline comum pode ser usada sem forro. Em cores claras, em vestidos e em saias, o forro de tafetá ou de cetim garante cobertura e melhora o caimento. A versão cristal, mais transparente, pede forro em qualquer peça de corpo inteiro.'
   - question: 'Quantos metros de musseline preciso para um vestido de madrinha?'
@@ -66,7 +66,7 @@ imageCredit:
 
 ## O que é o tecido crepe musseline
 
-O crepe musseline é um tecido plano leve, feito de poliéster com fios torcidos que formam uma superfície crepada e fosca. É o tecido mais usado em vestidos de festa no Brasil, porque une caimento fluido, leve transparência e facilidade de manutenção. Na Rosolen Têxtil ele é vendido por metro na largura de 1,50 m, com gramatura em torno de 140 g/m².
+O crepe musseline é um tecido plano leve, feito de poliéster com fios torcidos que formam uma superfície crepada e fosca. É o tecido mais usado em vestidos de festa no Brasil, porque une caimento fluido, leve transparência e facilidade de manutenção. Na Rosolen Têxtil ele é vendido por metro na largura de 1,50 m, com gramatura em torno de 93 g/m².
 
 Existe também a versão musseline cristal, mais lisa, com brilho sutil e transparência maior, usada em sobreposições e peças com várias camadas. As duas servem tanto para festa quanto para peças casuais fluidas.
 

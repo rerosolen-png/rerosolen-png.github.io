@@ -7,7 +7,7 @@ category: tecidos-para-inverno
 secondaryCategories: []
 composition: '100% poliéster'
 width: '1,60 m'
-weight: '380 a 400 g/m²'
+weight: '240 a 250 g/m²'
 elasticity: 'Leve elasticidade no sentido da largura'
 transparency: 'Opaco'
 touch: 'Felpudo, encaracolado e muito quente'
@@ -46,7 +46,7 @@ related:
   - velboa
 featured: false
 order: 12
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Sherpa esquenta tanto quanto lã de carneiro de verdade?'
     answer: 'A sherpa retém muito bem o calor, porque o pelo encaracolado prende o ar junto ao corpo, mas a lã natural ainda é superior em isolamento e em respirabilidade. Em compensação, a sherpa é mais leve, não pinica, não dá alergia, custa muito menos e lava na máquina. Para o inverno de Ribeirão Preto, ela é mais do que suficiente.'
@@ -67,7 +67,7 @@ imageCredit:
 
 A sherpa é um tecido de poliéster com pelo curto e encaracolado que imita a lã de carneiro. O avesso é uma malha fina e estável; o direito, uma camada de pelo denso que prende o ar e aquece. É o tecido dos forros de jaqueta jeans, dos casacos estilo aviador e dos coletes que dominam as coleções de inverno nos últimos anos.
 
-Com 1,60 m de largura e cerca de 390 g/m², a sherpa é quente sem ser pesada. Na Rosolen Têxtil ela é procurada por confecções de moda inverno, ateliês que forram jaquetas, artesãos de pelúcia e pet shops de Ribeirão Preto e região.
+Com 1,60 m de largura e cerca de 245 g/m², a sherpa é quente sem ser pesada. Na Rosolen Têxtil ela é procurada por confecções de moda inverno, ateliês que forram jaquetas, artesãos de pelúcia e pet shops de Ribeirão Preto e região.
 
 ## Características da sherpa
 
@@ -84,7 +84,7 @@ A sherpa tem sentido de pelo e esquenta bastante: em Ribeirão Preto, rende mais
 
 Na moda, a sherpa aparece em **jaquetas e casacos de inverno**, inteiros ou com o pelo só no forro, na gola e nos punhos. O **forro de jaqueta [jeans](/tecidos/jeans/)** é o uso mais famoso, seguido dos coletes, dos casacos estilo aviador e dos capuzes de [moletom](/tecidos/moletom/).
 
-Em casa, vira mantas, almofadas, pantufas e capas de banquinho. No artesanato, dá ursos, ovelhas, fantasias de carneiro para presépio e escola, e caminhas e cobertores para pets. Para mantas e pijamas inteiros, o [soft](/tecidos/soft/) é mais leve e mais fácil de costurar.
+Em casa, vira mantas, almofadas, pantufas e capas de banquinho. No artesanato, dá ursos, ovelhas, fantasias de carneiro para presépio e escola, e caminhas e cobertores para pets. Para mantas e pijamas inteiros, o [soft](/tecidos/soft/) é mais fino e mais fácil de costurar.
 
 ### Consumo médio de tecido por peça
 

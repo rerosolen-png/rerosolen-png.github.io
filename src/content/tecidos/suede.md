@@ -22,7 +22,7 @@ characteristics:
   - 'Superfície aveludada de pelo muito curto, com aspecto de camurça'
   - 'Base de malha, que acompanha curvas e cantos do estofado'
   - 'Toque macio e visual fosco, sem brilho'
-  - 'Poliéster que não desbota e aceita limpeza a seco com escova'
+  - 'Poliéster de cor firme, que aceita limpeza a seco com escova'
   - 'Fácil de grampear e de costurar'
 care:
   - 'Aspirar com bocal de escova toda semana'
@@ -44,14 +44,14 @@ related:
   - tecido-impermeavel
 featured: false
 order: 26
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Suede é bom para sofá de casa com pet?'
     answer: 'O suede tem pelo muito curto e superfície fechada, o que dificulta que as unhas enganchem e facilita retirar pelos com escova ou rolo adesivo. É uma escolha popular para casas com cachorro ou gato. Manchas saem com pano úmido e sabão neutro. Para proteção total contra líquidos, compare com um tecido impermeável.'
   - question: 'Quantos metros de suede para reformar um sofá?'
     answer: 'Um sofá de dois lugares consome em média de 7 a 9 metros, e um de três lugares de 10 a 12 metros, na largura de 1,42 m. Poltronas ficam entre 4 e 6 metros. Os valores variam com o modelo, a profundidade do assento e a quantidade de almofadas soltas. Peça ao tapeceiro a medição antes de comprar.'
   - question: 'O suede desbota ou solta pelo com o tempo?'
-    answer: 'Não. Por ser 100% poliéster tinto no fio, o suede mantém a cor por anos, mesmo em ambientes claros, e o pelo curto é preso à base de malha, sem soltar. O que pode acontecer é o amassamento do pelo em áreas de uso intenso, que volta ao normal com uma escovada leve no sentido da fibra.'
+    answer: 'Em uso normal, não. Por ser 100% poliéster, o suede mantém bem a cor por anos, desde que não fique sob sol direto, e o pelo curto é preso à base de malha, sem soltar. O que pode acontecer é o amassamento do pelo em áreas de uso intenso, que volta ao normal com uma escovada leve no sentido da fibra.'
 image: ../../assets/tecidos/suede.jpg
 imageAlt: 'Tecido Suede para Estofado: foto ilustrativa da textura e do caimento'
 imageCredit:
@@ -72,7 +72,7 @@ O suede é um tecido de poliéster com superfície aveludada de pelo muito curto
 - **Toque aveludado** com pelo raso e uniforme.
 - **Visual fosco** e elegante, que combina com decorações modernas e clássicas.
 - **Base de malha** com leve elasticidade, que ajuda a vestir curvas e cantos.
-- **100% poliéster**: não desbota, não encolhe e resiste ao uso diário.
+- **100% poliéster**: tem cor firme, não encolhe e resiste ao uso diário.
 - **Limpeza fácil**: aspirador, escova e pano úmido resolvem a maior parte das sujeiras.
 - **Opaco**, com boa cobertura mesmo em cores claras.
 

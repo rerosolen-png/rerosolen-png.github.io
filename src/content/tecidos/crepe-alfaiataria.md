@@ -7,7 +7,7 @@ category: alfaiataria-e-uniformes
 secondaryCategories: []
 composition: '90% poliéster, 10% elastano'
 width: '1,47 m'
-weight: '264 g/m²'
+weight: 'Cerca de 180 g/m²'
 elasticity: 'Elasticidade média, concentrada na largura'
 transparency: 'Opaco'
 touch: 'Encorpado, macio e com leve textura crepada'
@@ -22,7 +22,7 @@ characteristics:
   - 'Encorpado, com caimento firme que esconde marcas de roupa íntima'
   - 'Elastano que dá conforto em calças e saias justas'
   - 'Textura crepada fina, fosca e elegante'
-  - 'Opaco até nas cores claras'
+  - 'Boa cobertura, mesmo nas cores claras'
   - 'Amassa pouco e recupera a forma depois de sentado'
   - 'Não encolhe e mantém a cor com as lavagens'
 care:
@@ -46,12 +46,12 @@ related:
   - bengaline
 featured: false
 order: 20
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O crepe de alfaiataria com elastano estica muito?'
     answer: 'Tem elasticidade média, concentrada na largura. Não é uma malha: ele cede o suficiente para dar conforto ao sentar e caminhar, mas mantém a estrutura de um tecido plano. Por isso a modelagem segue a lógica da alfaiataria tradicional, apenas com folgas de conforto um pouco menores.'
   - question: 'Posso fazer calça de alfaiataria com este crepe?'
-    answer: 'Sim, é uma das melhores escolhas para calças de corte reto, pantalona e skinny social. O peso em torno de 264 g/m² garante caimento firme, o elastano dá conforto e a textura crepada esconde pequenas marcas. Use entretela de malha no cós e ponto elástico nas costuras que vão esticar.'
+    answer: 'Sim, é uma das melhores escolhas para calças de corte reto, pantalona e skinny social. A gramatura em torno de 180 g/m² dá caimento firme, o elastano dá conforto e a textura crepada esconde pequenas marcas. Use entretela de malha no cós e ponto elástico nas costuras que vão esticar.'
   - question: 'Qual a diferença entre crepe de alfaiataria e two way?'
     answer: 'O crepe de alfaiataria tem superfície fosca e crepada, com elastano atuando mais na largura. O two way é liso, um pouco mais pesado e estica nos dois sentidos. Para blazers e peças com textura, o crepe agrada mais; para uniformes de uso intenso e calças muito ajustadas, o two way tende a durar mais.'
 image: ../../assets/tecidos/crepe-alfaiataria.jpg
@@ -67,7 +67,7 @@ imageCredit:
 
 ## O que é o tecido crepe de alfaiataria com elastano
 
-O crepe de alfaiataria com elastano é um tecido plano de poliéster com 10% de elastano e superfície levemente crepada. É encorpado, com gramatura em torno de 264 g/m², e tem elasticidade suficiente para acompanhar o corpo sem perder a estrutura que uma peça de alfaiataria exige.
+O crepe de alfaiataria com elastano é um tecido plano de poliéster com 10% de elastano e superfície levemente crepada. É encorpado, com gramatura em torno de 180 g/m², e tem elasticidade suficiente para acompanhar o corpo sem perder a estrutura que uma peça de alfaiataria exige.
 
 Com largura de 1,47 m, é um dos tecidos mais versáteis para quem costura blazers, calças e vestidos tubinho. O elastano dá conforto de uso e facilita a costura, porque o tecido se acomoda melhor nas curvas e nos ajustes. Na Rosolen Têxtil ele é vendido por metro, em várias cores lisas.
 
@@ -76,7 +76,7 @@ Com largura de 1,47 m, é um dos tecidos mais versáteis para quem costura blaze
 - **Encorpado**, com caimento firme que esconde marcas de roupa íntima.
 - **Elasticidade na largura**, garantindo conforto em calças e saias justas.
 - **Textura crepada fina**, fosca e elegante.
-- **Opaco**, até nas cores claras.
+- **Boa cobertura**, mesmo nas cores claras.
 - **Amassa pouco** e recupera a forma depois de sentado.
 - **Não encolhe** e mantém a cor com as lavagens.
 

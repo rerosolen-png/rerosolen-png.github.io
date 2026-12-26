@@ -7,7 +7,7 @@ category: tecidos-para-festa-e-noivas
 secondaryCategories: []
 composition: '100% poliéster'
 width: '1,47 m'
-weight: '41 g/m²'
+weight: 'Cerca de 28 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Transparente'
 touch: 'Seco, leve e levemente crocante'
@@ -21,8 +21,8 @@ uses:
 characteristics:
   - 'Transparência total com brilho sutil e vítreo'
   - 'Leve estrutura que segura volume em mangas e babados'
-  - 'Gramatura muito baixa, em torno de 41 g/m²'
-  - 'Não desfia tanto quanto o tule e aceita bainha enrolada'
+  - 'Gramatura muito baixa, em torno de 28 g/m²'
+  - 'Desfia nas bordas cortadas; pede bainha enrolada ou costura francesa'
   - 'Vinca com facilidade, o que permite pregas marcadas'
 care:
   - 'Lavar à mão com água fria e sabão neutro'
@@ -45,14 +45,14 @@ related:
   - cetim-bucol
 featured: false
 order: 16
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre organza cristal e tule?'
     answer: 'A organza é um tecido plano fechado e transparente, com brilho vítreo e leve rigidez que segura o formato de mangas e babados. O tule é uma rede aberta, com furinhos visíveis, mais macia e mais usada em camadas para dar volume. Para sobreposição com pregas e laços estruturados, a organza; para saias em camadas e véus, o tule.'
   - question: 'Organza cristal pode ser usada em vestido de noiva?'
     answer: 'Sim, principalmente como sobreposição de saias, mangas transparentes, capas e laços grandes nas costas. Como é totalmente transparente, sempre precisa de uma base opaca, como cetim bucol ou charmousse. Em saias de várias camadas, a organza dá um volume mais leve e brilhante do que o tule comum.'
   - question: 'Quantos metros de organza preciso para decorar uma mesa de festa?'
-    answer: 'Para um caimento drapeado na frente de uma mesa de 2,00 m, calcule de 4,00 m a 6,00 m na largura de 1,47 m, dependendo do franzido. Para laços de cadeira, cada laço usa cerca de 0,30 m de largura por 2,50 m de comprimento, ou seja, 1 m de tecido rende cerca de 4 a 5 laços.'
+    answer: 'Para um caimento drapeado na frente de uma mesa de 2,00 m, calcule de 4,00 m a 6,00 m na largura de 1,47 m, dependendo do franzido. Para laços de cadeira, cada laço usa uma faixa de cerca de 0,30 m de largura por 2,50 m de comprimento, cortada no comprimento do tecido: um corte de 2,50 m rende 4 laços.'
 image: ../../assets/tecidos/organza-cristal.jpg
 imageAlt: 'Tecido Organza Cristal: foto ilustrativa da textura e do caimento'
 imageCredit:
@@ -64,7 +64,7 @@ imageCredit:
 
 ## O que é o tecido organza cristal
 
-A organza cristal é um tecido plano muito fino, feito em 100% poliéster, com largura de 1,47 m e gramatura de apenas 41 g/m². O nome cristal vem do brilho vítreo e da transparência total, que lembram um vidro fino. Diferente do chiffon, a organza tem toque seco e uma leve rigidez, o que a deixa com estrutura própria: mangas bufantes ficam de pé, babados ganham volume e laços mantêm o formato.
+A organza cristal é um tecido plano muito fino, feito em 100% poliéster, com largura de 1,47 m e gramatura em torno de 28 g/m². O nome cristal vem do brilho vítreo e da transparência total, que lembram um vidro fino. Diferente do chiffon, a organza tem toque seco e uma leve rigidez, o que a deixa com estrutura própria: mangas bufantes ficam de pé, babados ganham volume e laços mantêm o formato.
 
 É um dos tecidos de festa mais versáteis da Rosolen Têxtil, usado tanto por ateliês de Ribeirão Preto quanto por decoradores de eventos e escolas de dança.
 
@@ -75,7 +75,7 @@ A organza cristal é um tecido plano muito fino, feito em 100% poliéster, com l
 - **Muito leve**, quase sem peso na peça.
 - **Vinca com facilidade**, o que serve para pregas e tem de ser considerado na armazenagem.
 - **Sem elasticidade**, com corte preciso e estável.
-- **Não desfia tanto quanto o chiffon**, aceitando bainha enrolada fina.
+- **Desfia nas bordas cortadas**, por isso pede bainha enrolada fina ou costura francesa.
 
 A cartela de cores cobre os tons clássicos de festa e de decoração. Consulte as cores disponíveis no momento da compra.
 
@@ -93,7 +93,7 @@ Na decoração de eventos, serve para cortinas de fundo, drapeados de mesa, laç
 | Par de mangas bufantes            | 0,80 m a 1,00 m     |
 | Fantasia infantil com saia rodada | 1,50 m a 2,00 m     |
 | Drapeado de mesa de 2,00 m        | 4,00 m a 6,00 m     |
-| Laço de cadeira (cada)            | 0,25 m              |
+| Laços de cadeira (4 unidades)     | 2,50 m              |
 
 Os valores consideram a largura de 1,47 m e variam com o franzido desejado.
 

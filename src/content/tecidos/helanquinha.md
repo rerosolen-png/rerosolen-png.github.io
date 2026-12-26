@@ -7,14 +7,14 @@ category: malhas
 secondaryCategories: [esportivos-e-fitness]
 composition: '100% poliéster'
 width: '1,80 m'
-weight: '190 a 200 g/m²'
+weight: '105 a 110 g/m²'
 elasticity: 'Boa elasticidade no sentido da largura'
 transparency: 'Semiopaco; cores claras podem transparecer'
 touch: 'Liso, leve e fresco'
 uses:
   - 'Camisetas e regatas esportivas'
   - 'Abadás e camisetas promocionais'
-  - 'Shorts e bermudas de treino'
+  - 'Fantasias e figurinos de festa'
   - 'Forro de sofá, cama e almofadas'
   - 'Decoração de festas e eventos'
   - 'Forro de peças de malha'
@@ -46,10 +46,10 @@ related:
   - suplex
 featured: true
 order: 10
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre helanquinha e helanca escolar?'
-    answer: 'As duas são malhas de poliéster, mas a helanquinha é a versão leve, com cerca de 190 a 200 g/m², usada em camisetas, regatas e abadás. A helanca escolar é mais pesada e encorpada, com 250 a 300 g/m², feita para calças e agasalhos de uniforme. Para peças de verão e eventos, fique com a helanquinha.'
+    answer: 'As duas são malhas de poliéster, mas a helanquinha é a versão leve, com cerca de 105 a 110 g/m², usada em camisetas, regatas e abadás. A helanca escolar é mais pesada e encorpada, com 250 a 300 g/m², feita para calças e agasalhos de uniforme. Para peças de verão e eventos, fique com a helanquinha.'
   - question: 'Helanquinha serve para sublimação?'
     answer: 'Sim. Por ser 100% poliéster, a helanquinha branca ou em tons muito claros aceita sublimação com boa fixação de cor. O resultado fica mais nítido em malhas lisas e claras. Para estampas em serigrafia, qualquer cor funciona, desde que a tinta seja indicada para poliéster e a cura respeite a temperatura da malha.'
   - question: 'Quantos metros de helanquinha preciso para uma camiseta?'
@@ -67,7 +67,7 @@ imageCredit:
 
 A helanquinha, também chamada de helanca light, é uma malha de poliéster leve, elástica e de secagem rápida. É a irmã mais fina da helanca tradicional: enquanto a versão pesada vai para calças de uniforme escolar, a helanquinha foi feita para camisetas, regatas e peças de uso intenso ao ar livre.
 
-Com largura de 1,80 m e gramatura em torno de 190 a 200 g/m², ela rende muito por metro e tem um custo baixo por peça. Por isso é a malha preferida de quem produz abadás, camisetas promocionais, uniformes de time e kits para eventos esportivos. Na Rosolen Têxtil ela está entre as malhas mais pedidas pelas confecções da região.
+Com largura de 1,80 m e gramatura em torno de 105 a 110 g/m², ela rende muito por metro e tem um custo baixo por peça. Por isso é a malha preferida de quem produz abadás, camisetas promocionais, uniformes de time e kits para eventos esportivos. Na Rosolen Têxtil ela está entre as malhas mais pedidas pelas confecções da região.
 
 ## Características da helanquinha
 
@@ -82,7 +82,7 @@ A helanquinha não é uma malha térmica nem acolchoada. Pense nela como uma bas
 
 ## Para que serve: ideias de uso
 
-O uso mais comum é a **camisetaria esportiva e promocional**: camisetas de corrida, regatas, abadás de carnaval e micareta, uniformes de futebol amador e camisetas de evento. Shorts, bermudas e calções de treino também ficam bons na helanquinha, com cós de elástico.
+O uso mais comum é a **camisetaria esportiva e promocional**: camisetas de corrida, regatas, abadás de carnaval e micareta, uniformes de futebol amador e camisetas de evento. Fantasias e figurinos de escola também saem na helanquinha; para shorts e calções, que pedem mais cobertura, prefira uma malha mais encorpada, como o [dry fit](/tecidos/dry-fit/).
 
 Na decoração, a malha aparece como **forro de sofá, capa de almofada, forro de cama** e revestimento de painéis e mesas em festas, porque é larga, barata e estica sem marcar costura. Lojas e escolas usam a helanquinha para faixas, bandeiras de torcida e cortinas de palco. Para camisetas de uso diário com toque mais natural, compare com a [malha PV](/tecidos/malha-pv/).
 
@@ -93,8 +93,8 @@ Na decoração, a malha aparece como **forro de sofá, capa de almofada, forro d
 | Regata                      | 0,60 m              |
 | Camiseta manga curta        | 0,70 m a 0,80 m     |
 | Abadá tamanho único         | 0,90 m              |
-| Short de treino             | 0,50 m a 0,60 m     |
-| Capa de almofada 45 x 45 cm | 0,30 m              |
+| Fantasia infantil simples   | 1,00 m a 1,20 m     |
+| Capa de almofada 45 x 45 cm | 0,50 m              |
 
 Os valores consideram a largura de 1,80 m e podem variar conforme a modelagem e o tamanho.
 

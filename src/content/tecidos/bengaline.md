@@ -23,7 +23,7 @@ characteristics:
   - 'Fio elástico na largura, com boa recuperação'
   - 'Encorpado, modela o corpo sem marcar'
   - 'Opaco em todas as cores, inclusive o branco'
-  - 'Amassa pouco e não encolhe'
+  - 'Amassa pouco e quase não encolhe'
 care:
   - 'Lavar à máquina em água fria, virado do avesso'
   - 'Não usar alvejante nem secadora'
@@ -45,7 +45,7 @@ related:
   - viscolinho-com-elastano
 featured: false
 order: 54
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Bengaline é malha ou tecido plano?'
     answer: 'É um tecido plano. A elasticidade vem de um fio de elastano inserido na trama, no sentido da largura, e não da construção em malha. Por isso a bengaline estica ao redor do corpo, como uma calça justa precisa, mas é estável no comprimento e mantém a forma das peças. O canelado fino transversal é a marca registrada do tecido.'
@@ -76,7 +76,7 @@ Na Rosolen Têxtil ela é vendida por metro na largura de 1,50 m, com gramatura 
 - **Canelado fino transversal**, que dá textura discreta.
 - **Encorpada**, modela o corpo sem marcar.
 - **Opaca** em todas as cores, inclusive o branco.
-- **Amassa pouco** e não encolhe, o que dispensa pré-lavagem.
+- **Amassa pouco** e quase não encolhe; a pré-lavagem só vale a pena na versão com viscose, em peças de medida justa.
 - **Toque firme e liso**, com leve brilho nas versões com viscose.
 
 A cartela costuma trazer os neutros de uniforme, como preto, marinho, cinza e branco, além de tons de moda. Consulte as cores disponíveis no momento da compra.
@@ -97,11 +97,11 @@ Em uniformes de atendimento, recepção, farmácias e eventos, a bengaline é us
 | Vestido tubinho             | 1,60 m a 1,80 m     |
 | Blazer curto                | 1,80 m a 2,00 m     |
 
-Valores calculados na largura de 1,50 m. Como o tecido não encolhe, não é preciso folga para pré-lavagem.
+Valores calculados na largura de 1,50 m. Como o tecido quase não encolhe, não é preciso folga para pré-lavagem.
 
 ## Dicas de costura e modelagem
 
-A regra de ouro da bengaline é a direção do fio: a elasticidade está na largura, então os moldes devem ser posicionados com o comprimento da peça no sentido do fio, para que o stretch envolva o corpo. Em calças justas, é possível reduzir a folga de conforto em 2 cm a 4 cm no quadril.
+A regra de ouro da bengaline é a direção do fio: a elasticidade está na largura, então os moldes devem ser posicionados com o comprimento da peça no sentido do fio, para que o stretch envolva o corpo. Antes de cortar, puxe o tecido nos dois sentidos para confirmar: em alguns lotes de bengaline a elasticidade corre no comprimento, e aí o molde deve ser girado. Em calças justas, é possível reduzir a folga de conforto em 2 cm a 4 cm no quadril.
 
 Use **agulha stretch 80 ou 90**, linha de poliéster e ponto reto de 3 mm. Feche gancho, laterais e entrepernas com ponto reto seguido de overloque, ou com overloque de quatro fios; costuras de ziguezague estreito também aguentam o esforço. Cós com elástico embutido ou com entretela flexível mantém a forma sem apertar. Não estique o tecido ao costurar e passe o ferro no sentido do fio, em temperatura morna.
 

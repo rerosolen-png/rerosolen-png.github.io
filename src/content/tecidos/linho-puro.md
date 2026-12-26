@@ -7,7 +7,7 @@ category: tecidos-para-roupas
 secondaryCategories: []
 composition: '100% linho'
 width: '1,37 m'
-weight: '267 g/m²'
+weight: 'Cerca de 195 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco; tons claros podem transparecer levemente'
 touch: 'Seco, fresco e levemente rústico'
@@ -44,7 +44,7 @@ related:
   - linho-rustico-poliester
 featured: false
 order: 32
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Linho puro amassa muito?'
     answer: 'Sim, o linho amassa com facilidade porque a fibra tem pouca elasticidade. Isso faz parte do charme do tecido e é aceito como característica natural. Para reduzir as marcas, pendure as peças para secar, passe ainda úmidas com ferro quente e evite dobrar em malas apertadas. O linho misto com viscose amassa bem menos.'
@@ -65,7 +65,7 @@ imageCredit:
 
 ## O que é o tecido linho puro
 
-O linho puro é um tecido plano feito apenas com fibra de linho, extraída do caule da planta. É uma das fibras têxteis mais antigas do mundo e segue sendo sinônimo de elegância natural: fresco, resistente e com uma textura irregular que nenhuma imitação reproduz por completo. Na Rosolen Têxtil ele é vendido por metro na largura de 1,37 m, com gramatura em torno de 267 g/m².
+O linho puro é um tecido plano feito apenas com fibra de linho, extraída do caule da planta. É uma das fibras têxteis mais antigas do mundo e segue sendo sinônimo de elegância natural: fresco, resistente e com uma textura irregular que nenhuma imitação reproduz por completo. Na Rosolen Têxtil ele é vendido por metro na largura de 1,37 m, com gramatura em torno de 195 g/m².
 
 Esse peso médio é o mais versátil da categoria. Serve para camisas com corpo, vestidos estruturados e calças de alfaiataria leve, sem ser pesado demais para o verão de Ribeirão Preto.
 

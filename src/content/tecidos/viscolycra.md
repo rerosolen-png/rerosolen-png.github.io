@@ -7,7 +7,7 @@ category: malhas
 secondaryCategories: []
 composition: '96% viscose, 4% elastano'
 width: '1,65 m'
-weight: '250 a 350 g/m²'
+weight: 'Cerca de 210 g/m²'
 elasticity: 'Alta, nos dois sentidos, com boa recuperação'
 transparency: 'Opaca; tons muito claros podem transparecer em peças justas'
 touch: 'Macio, fresco e fluido'
@@ -46,7 +46,7 @@ related:
   - moletinho
 featured: true
 order: 20
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Viscolycra encolhe na lavagem?'
     answer: 'Pode encolher, porque a viscose é uma fibra que reage à água. O recuo costuma ficar entre 3% e 5%, mais no comprimento. Lave a malha antes de cortar, seque na horizontal e deixe descansar antes de posicionar os moldes. Depois disso, as peças mantêm a medida com estabilidade nas lavagens seguintes.'

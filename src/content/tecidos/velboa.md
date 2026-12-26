@@ -45,7 +45,7 @@ related:
   - fleece
 featured: false
 order: 24
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre velboa, soft e sherpa?'
     answer: 'Os três são de poliéster e quentes, mas têm superfícies diferentes. A velboa tem pelo curto, denso e brilhante, parecido com pelúcia de bicho. O soft tem toque aveludado sem pelo visível e é mais usado em pijamas e mantas. A sherpa imita lã de carneiro, com pelo encaracolado, e aparece em forros de casaco.'
@@ -81,7 +81,7 @@ Consulte as cores disponíveis: além dos tons de bicho, como bege, marrom e cin
 
 ## Para que serve: ideias de uso
 
-A velboa é a matéria-prima de **ursos, coelhos, cachorrinhos e bonecos de pelúcia**, de amigurumis costurados e de almofadas em formato de animal. Em fantasias, cobre **orelhas, caudas, capuzes e macacões** de leão, tigre, urso e dinossauro, além de mascotes de escola e de time.
+A velboa é a matéria-prima de **ursos, coelhos, cachorrinhos e bonecos de pelúcia**, de naninhas e de almofadas em formato de animal. Em fantasias, cobre **orelhas, caudas, capuzes e macacões** de leão, tigre, urso e dinossauro, além de mascotes de escola e de time.
 
 Na casa, vira **mantas, cobertores de bebê, pantufas, capas de almofada e pufes**. Na linha pet, é usada em **caminhas, cobertores e brinquedos** para cães e gatos. Na moda de inverno, forra capuzes e golas. Para enchimento, combine com a [manta acrílica](/tecidos/manta-acrilica/). Para detalhes como olhos, focinhos e patas, o [feltro](/tecidos/feltro/) encaixa perfeitamente. Para mantas e pijamas sem pelo, o [soft](/tecidos/soft/) é a alternativa; para forro de casaco, veja a [sherpa](/tecidos/sherpa/).
 

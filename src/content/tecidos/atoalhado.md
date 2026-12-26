@@ -7,7 +7,7 @@ category: cama-mesa-e-banho
 secondaryCategories: []
 composition: '100% poliéster (versão premium: 80% poliéster, 20% poliamida)'
 width: '1,45 m'
-weight: '200 a 300 g/m², conforme a versão'
+weight: '200 a 220 g/m², conforme a versão'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco'
 touch: 'Felpudo e macio dos dois lados'
@@ -45,7 +45,7 @@ related:
   - soft
 featured: false
 order: 20
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Atoalhado de poliéster absorve bem?'
     answer: 'O atoalhado comum de poliéster absorve menos que o algodão e é mais usado em panos de limpeza, forros e artesanato. A versão premium, com poliamida na composição, tem felpa mais alta e absorção bem melhor, servindo para toalhas de banho, praia e roupões. Para absorção máxima, o atoalhado 100% algodão continua imbatível.'
@@ -74,7 +74,7 @@ A Rosolen Têxtil trabalha com três versões, todas com 1,45 m de largura. O **
 - **Tinto em cores lisas**, com boa fixação.
 - **Secagem rápida**, mais veloz que a do algodão.
 - **Resistente a lavagens** frequentes sem perder cor nem felpa.
-- **Gramatura entre 200 e 300 g/m²**, conforme a versão.
+- **Gramatura entre 200 e 220 g/m²**, conforme a versão.
 - **Opaco**, com corpo médio.
 
 A cartela inclui branco, azuis, rosas, vermelho, cinza e outros lisos. Consulte as cores disponíveis.

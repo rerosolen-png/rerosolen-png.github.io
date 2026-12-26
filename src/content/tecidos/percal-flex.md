@@ -28,7 +28,7 @@ care:
   - 'Lavar à máquina em água fria, ciclo normal'
   - 'Não usar cloro'
   - 'Secar à sombra ou em secadora na temperatura baixa'
-  - 'Não precisa passar; se quiser, use ferro frio'
+  - 'Não precisa passar; se quiser, use ferro em temperatura baixa'
 colors: 'Lisos em neutros, pastéis e tons escuros, além de estampas florais, geométricas e infantis; consulte as opções disponíveis'
 keywords:
   - 'percal flex'
@@ -44,7 +44,7 @@ related:
   - matelado
 featured: false
 order: 16
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Percal flex é algodão?'
     answer: 'Não. O percal flex é uma microfibra 100% poliéster, tecida com fios muito finos que dão toque macio e escorregadio. O nome percal vem do uso, não da composição. A vantagem é a praticidade: não amassa, não encolhe, seca em poucas horas e tem preço acessível. Para quem prefere fibra natural, o percal 230 fios é a opção.'
@@ -103,7 +103,7 @@ A microfibra escorrega: corte em camada única, com pesos ou muitos alfinetes, e
 
 ## Cuidados e lavagem
 
-Lave em água fria com sabão neutro, sem cloro, em ciclo normal. Seque à sombra ou em secadora na temperatura baixa; o tecido fica seco em poucas horas no varal. Não precisa passar. Se quiser, use ferro frio e pano por cima, pois o poliéster fino marca com calor alto. Lave as estampas do avesso para preservar as cores.
+Lave em água fria com sabão neutro, sem cloro, em ciclo normal. Seque à sombra ou em secadora na temperatura baixa; o tecido fica seco em poucas horas no varal. Não precisa passar. Se quiser, use ferro em temperatura baixa e pano por cima, pois o poliéster fino marca com calor alto. Lave as estampas do avesso para preservar as cores.
 
 ## Percal flex em Ribeirão Preto: por que comprar na Rosolen Têxtil
 

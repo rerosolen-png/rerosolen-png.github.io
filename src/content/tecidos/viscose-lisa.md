@@ -7,7 +7,7 @@ category: tecidos-para-roupas
 secondaryCategories: []
 composition: '100% viscose'
 width: '1,47 m'
-weight: '140 g/m²'
+weight: '95 a 115 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opacidade média; tons claros pedem forro em peças justas'
 touch: 'Liso, sedoso e frio'
@@ -44,7 +44,7 @@ related:
   - tricoline-100-algodao
 featured: false
 order: 22
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre viscose lisa e popeline de viscose?'
     answer: 'Na prática são o mesmo produto. Popeline é o nome da armação, uma trama tela com fios finos e fechados que deixa a superfície lisa e levemente acetinada. Quando essa armação é feita em viscose, o mercado chama de viscose lisa, viscose popeline ou popeline de viscose. O caimento é fluido e o toque é fresco em todas as versões.'
@@ -65,7 +65,7 @@ imageCredit:
 
 A viscose lisa, também chamada de popeline de viscose, é um tecido plano feito de fibra de celulose regenerada, tecido em armação popeline. Isso significa fios finos, trama fechada e superfície lisa, com um brilho sutil que lembra a seda. É a versão sem estampa da viscose que domina as araras de verão no Brasil.
 
-Com largura de 1,47 m e gramatura leve, em torno de 140 g/m², ela tem caimento fluido e toque frio. Serve tanto para peças inteiras quanto para forrar tecidos estampados ou transparentes, quando se quer manter o frescor da roupa.
+Com largura de 1,47 m e gramatura leve, entre 95 e 115 g/m², ela tem caimento fluido e toque frio. Serve tanto para peças inteiras quanto para forrar tecidos estampados ou transparentes, quando se quer manter o frescor da roupa.
 
 ## Características do tecido viscose lisa
 

@@ -7,7 +7,7 @@ category: malhas
 secondaryCategories: [alfaiataria-e-uniformes]
 composition: '97% poliéster, 3% elastano'
 width: '1,50 m'
-weight: '450 a 500 g/m²'
+weight: '300 a 330 g/m²'
 elasticity: 'Boa elasticidade, com recuperação firme'
 transparency: 'Opaca'
 touch: 'Encorpado, macio e com textura em diagonal'
@@ -46,7 +46,7 @@ related:
   - moletinho
 featured: false
 order: 32
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Por que a malha se chama montaria?'
     answer: 'O nome vem das calças de montaria, as peças justas e firmes usadas na equitação, que pedem um tecido elástico e encorpado ao mesmo tempo. A malha herdou o nome porque reúne as duas qualidades: estica para dar mobilidade e tem corpo para manter a forma. Hoje ela serve muito mais para alfaiataria e uniformes do que para cavalgar.'
@@ -69,7 +69,7 @@ imageCredit:
 
 A malha montaria é uma malha de poliéster com elastano, pesada e encorpada, com superfície em diagonal que lembra a sarja dos tecidos planos. Ela une o conforto de uma malha ao visual de alfaiataria: estica, acompanha o corpo e volta ao lugar, mas mantém o caimento reto de uma calça social.
 
-Com 1,50 m de largura e cerca de 450 a 500 g/m², é uma das malhas mais densas do mercado. Na Rosolen Têxtil ela é procurada por confecções de moda feminina, empresas que uniformizam equipes de recepção e escritório, e costureiras de Ribeirão Preto que fazem calças sob medida com conforto de malha.
+Com 1,50 m de largura e cerca de 300 a 330 g/m², é uma malha de gramatura alta, bem mais encorpada que as malhas de camiseta. Na Rosolen Têxtil ela é procurada por confecções de moda feminina, empresas que uniformizam equipes de recepção e escritório, e costureiras de Ribeirão Preto que fazem calças sob medida com conforto de malha.
 
 ## Características da malha montaria
 

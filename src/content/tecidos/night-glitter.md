@@ -7,7 +7,7 @@ category: tecidos-para-festa-e-noivas
 secondaryCategories: []
 composition: '100% poliéster com glitter aplicado'
 width: '1,50 m'
-weight: '120 g/m²'
+weight: 'Cerca de 80 g/m²'
 elasticity: 'Leve flexibilidade; sem elastano'
 transparency: 'Semitransparente'
 touch: 'Macio, com superfície levemente granulada pelo glitter'
@@ -22,7 +22,7 @@ characteristics:
   - 'Superfície inteira coberta por glitter fino e brilhante'
   - 'Base leve e fluida, com bom caimento'
   - 'Mais cobertura que o tule com glitter'
-  - 'Gramatura média, em torno de 120 g/m²'
+  - 'Gramatura leve, em torno de 80 g/m²'
   - 'Brilho uniforme que reflete bem a luz de palco'
 care:
   - 'Lavar à mão com água fria, sem esfregar'
@@ -45,7 +45,7 @@ related:
   - malha-lurex
 featured: false
 order: 28
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre tecido glitter e tule com glitter?'
     answer: 'O tule com glitter é uma rede aberta e transparente, com glitter sobre os fios, pensada para sobreposição e volume. O tecido glitter tem base fechada, mais encorpada, com glitter cobrindo toda a superfície, e dá mais cobertura e brilho contínuo. Para a camada externa de uma saia, o tule; para um vestido ou figurino inteiro, o tecido glitter.'
@@ -64,7 +64,7 @@ imageCredit:
 
 ## O que é o tecido glitter (night glitter)
 
-O tecido glitter, conhecido no mercado como night glitter, é um plano leve de 100% poliéster com toda a superfície coberta por glitter fino. Diferente do tule com glitter, a base é fechada e dá cobertura, com gramatura em torno de 120 g/m² e largura de 1,50 m. O resultado é um brilho contínuo e intenso, com caimento fluido que valoriza drapeados e franzidos.
+O tecido glitter, conhecido no mercado como night glitter, é um plano leve de 100% poliéster com toda a superfície coberta por glitter fino. Diferente do tule com glitter, a base é fechada e dá cobertura, com gramatura em torno de 80 g/m² e largura de 1,50 m. O resultado é um brilho contínuo e intenso, com caimento fluido que valoriza drapeados e franzidos.
 
 É o tecido que escolas de dança, blocos de carnaval e ateliês de festa de Ribeirão Preto procuram na Rosolen Têxtil para figurinos de impacto.
 

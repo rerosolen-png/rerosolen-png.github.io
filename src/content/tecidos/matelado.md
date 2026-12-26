@@ -45,12 +45,12 @@ related:
   - manta-acrilica
 featured: false
 order: 18
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O que é tecido matelado?'
     answer: 'Matelado é o nome popular do matelassê: um tecido que já vem acolchoado de fábrica, com uma camada de enchimento entre a face e o forro, costurada em padrão de losangos ou ondas. Ele dispensa a etapa de quiltar: basta cortar, fazer o acabamento das bordas e a colcha está pronta. A versão da loja é 100% poliéster, tinta em cores lisas.'
   - question: 'Quantos metros de matelado para uma colcha de casal?'
-    answer: 'Na largura de 2,40 m, uma colcha de casal com queda nas laterais mede cerca de 2,40 m por 2,60 m: compre 2,60 m e acrescente 0,60 m para dois porta-travesseiros. Para solteiro, 2,00 m de tecido bastam, com sobra para um porta-travesseiro. Para queen, a queda lateral fica mais curta; calcule 2,80 m.'
+    answer: 'Na largura de 2,40 m, uma colcha de casal com queda nas laterais mede cerca de 2,40 m por 2,60 m: compre 2,60 m e acrescente 1,10 m para dois porta-travesseiros. Para solteiro, 1,60 m fazem a colcha; com 2,20 m sai também um porta-travesseiro. Para queen, a queda lateral fica mais curta; calcule 2,80 m.'
   - question: 'O matelado pode ir na máquina de lavar?'
     answer: 'Sim. Lave em água fria com sabão neutro, ciclo normal ou delicado, sem cloro. Como é 100% poliéster, o enchimento não embola e a colcha não encolhe. Seque à sombra, estendida, e não use secadora quente. Não precisa passar; se quiser, use ferro morno pelo lado do forro, sem pressionar o relevo.'
 image: ../../assets/tecidos/matelado.jpg
@@ -87,14 +87,14 @@ Para o jogo de lençol que vai por baixo, combine com o [percal 400 fios](/tecid
 
 | Peça                                | Metragem aproximada |
 | ----------------------------------- | ------------------- |
-| Colcha de solteiro (1,60 x 2,40 m)  | 2,00 m              |
+| Colcha de solteiro (1,60 x 2,40 m)  | 1,60 m              |
 | Colcha de casal (2,40 x 2,60 m)     | 2,60 m              |
 | Colcha queen (2,40 x 2,80 m)        | 2,80 m              |
-| Porta-travesseiro 50 x 70 cm (cada) | 0,30 m              |
+| Porta-travesseiro 50 x 70 cm (cada) | 0,55 m              |
 | Protetor de berço                   | 1,00 m              |
 | Capa de almofada 45 x 45 cm         | 0,50 m              |
 
-Os valores usam a largura do tecido como largura da colcha, com a queda nas laterais e no pé.
+Os valores usam a largura de 2,40 m do tecido como um dos lados da colcha, com a queda nas laterais e no pé.
 
 ## Dicas de costura e confecção
 

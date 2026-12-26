@@ -7,7 +7,7 @@ category: rendas-e-bordados
 secondaryCategories: [tecidos-para-festa-e-noivas]
 composition: '100% poliéster'
 width: '1,25 m'
-weight: '169 g/m²'
+weight: '135 g/m²'
 elasticity: 'Leve flexibilidade na diagonal; sem elastano'
 transparency: 'Transparente entre os motivos'
 touch: 'Macio, com relevo suave do bordado'
@@ -45,7 +45,7 @@ related:
   - cetim-charmousse
 featured: false
 order: 10
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre renda bordada em tule e renda acetinada?'
     answer: 'As duas são bordadas com fio acetinado sobre tule, mas a renda bordada em tule tem motivos espaçados, com áreas de tule transparente entre as flores, para um visual mais leve. A renda acetinada tem o bordado cobrindo toda a largura, com pouco tule à vista, o que dá mais cobertura e um aspecto mais rico e pesado.'
@@ -64,7 +64,7 @@ imageCredit:
 
 ## O que é o tecido renda bordada em tule
 
-A renda bordada em tule é uma renda de 100% poliéster feita com bordado de fio acetinado sobre uma base de tule fino. Os motivos, geralmente florais, aparecem espaçados, com áreas de tule transparente entre eles, o que deixa o conjunto leve e delicado. A largura é de 1,25 m e a gramatura fica em torno de 169 g/m². O fio acetinado dá um brilho sutil ao desenho, sem lantejoulas nem pedrarias.
+A renda bordada em tule é uma renda de 100% poliéster feita com bordado de fio acetinado sobre uma base de tule fino. Os motivos, geralmente florais, aparecem espaçados, com áreas de tule transparente entre eles, o que deixa o conjunto leve e delicado. A largura é de 1,25 m e a gramatura fica em torno de 135 g/m². O fio acetinado dá um brilho sutil ao desenho, sem lantejoulas nem pedrarias.
 
 Na Rosolen Têxtil, é uma das rendas mais pedidas por ateliês de noivas e de festa de Ribeirão Preto, pelo equilíbrio entre preço e acabamento.
 

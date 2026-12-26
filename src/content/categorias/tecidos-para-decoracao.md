@@ -36,7 +36,7 @@ Tecido de decoração precisa resistir ao sol, ao atrito e à lavagem por muito 
 
 - **Composição**: o poliéster domina a categoria por manter a cor e não encolher; linho rústico e algodão têm visual natural, mas desbotam mais no sol; corano e impermeável repelem líquidos.
 - **Largura**: voil, voil flamê e blackout têm 3,00 m e são cortados na altura da cortina; oxford, jacquard, gorgurão e suede têm 1,40 m a 1,50 m.
-- **Gramatura**: cortinas leves pedem voil (abaixo de 100 g/m²); cortinas de volume e toalhas, oxford e jacquard (180 a 300 g/m²); estofados, suede, gorgurão e bouclê (acima de 300 g/m²).
+- **Gramatura**: cortinas leves pedem voil (abaixo de 100 g/m²); cortinas de volume e toalhas, oxford e jacquard (140 a 200 g/m²); estofados, suede, gorgurão e bouclê (de 190 a 350 g/m²).
 - **Caimento**: voil e oxford formam pregas suaves; jacquard e linho rústico têm pregas marcadas; gorgurão e suede são firmes e esticam bem.
 - **Transparência**: voil é translúcido; blackout bloqueia de 90% a 100% da luz; os demais são opacos.
 - **Elasticidade**: tecidos de decoração não devem esticar, para não deformar em capas e estofados.

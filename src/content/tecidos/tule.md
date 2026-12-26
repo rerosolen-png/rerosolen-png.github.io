@@ -7,7 +7,7 @@ category: tecidos-para-festa-e-noivas
 secondaryCategories: [tecidos-para-decoracao]
 composition: '100% poliéster'
 width: '1,20 m ou 2,40 m'
-weight: '10 g/m² a 15 g/m²'
+weight: 'Cerca de 8 g/m²'
 elasticity: 'Leve flexibilidade na diagonal; sem elastano'
 transparency: 'Transparente'
 touch: 'Macio, leve e um pouco áspero na rede'
@@ -46,7 +46,7 @@ related:
   - tule-bordado
 featured: true
 order: 18
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre tule de 1,20 m e tule de 2,40 m?'
     answer: 'O tecido é o mesmo; muda só a largura. O tule de 1,20 m é prático para laços, pompons, lembrancinhas e peças pequenas. O de 2,40 m rende mais em saias longas, véus, painéis de festa e decoração de mesa, porque permite cortar o comprimento da peça na largura do tecido, com menos emendas e menos desperdício.'
@@ -65,7 +65,7 @@ imageCredit:
 
 ## O que é o tecido tule
 
-O tule é uma rede fina de 100% poliéster, com malhas hexagonais pequenas e regulares, pensada para dar volume e transparência sem peso. É um dos tecidos mais leves que existem: cada metro quadrado pesa entre 10 e 15 gramas. Na Rosolen Têxtil, ele é vendido em duas larguras, 1,20 m e 2,40 m, para atender tanto a costureira que faz laços e lembrancinhas quanto o ateliê que corta saias longas e painéis de decoração.
+O tule é uma rede fina de 100% poliéster, com malhas hexagonais pequenas e regulares, pensada para dar volume e transparência sem peso. É um dos tecidos mais leves que existem: cada metro quadrado pesa menos de 10 gramas. Na Rosolen Têxtil, ele é vendido em duas larguras, 1,20 m e 2,40 m, para atender tanto a costureira que faz laços e lembrancinhas quanto o ateliê que corta saias longas e painéis de decoração.
 
 É o tecido de festa mais procurado por clientes de Ribeirão Preto, usado em casamentos, aniversários, apresentações de balé e carnaval.
 

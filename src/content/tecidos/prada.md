@@ -2,12 +2,12 @@
 title: 'Tecido Prada'
 shortName: 'Prada'
 seoTitle: 'Tecido Prada por Metro em Ribeirão Preto'
-description: 'Tecido prada por metro na Rosolen Têxtil, em Ribeirão Preto. Alfaiataria pesada de poliéster com elastano para blazers, saias lápis, calças e uniformes.'
+description: 'Tecido prada por metro na Rosolen Têxtil, em Ribeirão Preto. Alfaiataria encorpada de poliéster com elastano para blazers, saias lápis, calças e uniformes.'
 category: alfaiataria-e-uniformes
 secondaryCategories: []
 composition: '96% poliéster, 4% elastano'
 width: '1,47 m'
-weight: '325 g/m²'
+weight: '220 g/m²'
 elasticity: 'Elasticidade média, principalmente na largura'
 transparency: 'Opaco'
 touch: 'Liso, encorpado e com leve brilho'
@@ -46,10 +46,10 @@ related:
   - gabardine
 featured: false
 order: 24
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O tecido prada serve para vestido de noiva?'
-    answer: 'Pode servir para vestidos de noiva civil e para modelos de linhas retas e estruturadas, porque é opaco, pesado e tem brilho sutil. Para vestidos tradicionais com saia ampla, tecidos como zibeline e cetim bucol oferecem mais volume e brilho. Converse com a gente sobre o modelo antes de escolher.'
+    answer: 'Pode servir para vestidos de noiva civil e para modelos de linhas retas e estruturadas, porque é opaco, encorpado e tem brilho sutil. Para vestidos tradicionais com saia ampla, tecidos como zibeline e cetim bucol oferecem mais volume e brilho. Converse com a gente sobre o modelo antes de escolher.'
   - question: 'Prada e two way são o mesmo tecido?'
     answer: 'São parecidos, mas não iguais. Os dois têm composição próxima, de poliéster com 4% de elastano, e peso semelhante. O prada tem brilho mais perceptível e elasticidade concentrada na largura; o two way é mais fosco e estica nos dois sentidos. A escolha depende do visual e do conforto que a peça pede.'
   - question: 'Quantos metros de prada preciso para uma saia lápis?'
@@ -65,7 +65,7 @@ imageCredit:
 
 ## O que é o tecido prada
 
-O tecido prada é uma alfaiataria plana de poliéster com 4% de elastano, superfície lisa e um brilho muito sutil. É um dos mais pesados da categoria, com gramatura em torno de 325 g/m², e por isso entrega caimento firme e aparência de peça cara mesmo em modelagens simples.
+O tecido prada é uma alfaiataria plana de poliéster com 4% de elastano, superfície lisa e um brilho muito sutil. É um tecido encorpado, com gramatura em torno de 220 g/m², e por isso entrega caimento firme e aparência de peça cara mesmo em modelagens simples.
 
 A largura é de 1,47 m. Apesar de aparecer em listas de tecidos para noivas, o prada é antes de tudo um tecido de alfaiataria e uniforme: blazers, saias lápis, calças e vestidos tubinho. Na Rosolen Têxtil ele é vendido por metro, em cores lisas, para ateliês e confecções.
 
@@ -100,7 +100,7 @@ Os valores consideram a largura de 1,47 m e variam conforme tamanho e modelagem.
 
 ## Dicas de costura e modelagem
 
-Use **agulha ponta bola ou stretch 90**, pois o tecido é denso. Linha de poliéster e ponto reto de 3 mm nas costuras estruturais; zigue-zague estreito nas que precisam esticar. Reduza um pouco a pressão do calcador para o tecido não marcar.
+Use **agulha stretch ou universal 80 ou 90**, pois o tecido é denso e tem elastano. Linha de poliéster e ponto reto de 3 mm nas costuras estruturais; zigue-zague estreito nas que precisam esticar. Reduza um pouco a pressão do calcador para o tecido não marcar.
 
 O prada aceita bem zíper invisível, pences profundas e recortes. Entretelas de malha termocolante são as indicadas em golas, lapelas e cós. Bainhas ficam melhores com ponto invisível à mão ou na máquina. Passe com ferro morno, pelo avesso e com pano protetor, porque o brilho pode marcar com calor excessivo.
 

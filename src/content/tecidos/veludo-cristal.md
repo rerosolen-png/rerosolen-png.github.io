@@ -7,7 +7,7 @@ category: malhas
 secondaryCategories: [tecidos-para-festa-e-noivas]
 composition: '95% poliéster, 5% elastano'
 width: '1,50 m'
-weight: '340 a 360 g/m²'
+weight: '230 a 250 g/m²'
 elasticity: 'Boa elasticidade nos dois sentidos, com recuperação adequada'
 transparency: 'Opaco'
 touch: 'Felpudo, macio e aveludado'
@@ -46,7 +46,7 @@ related:
   - night-glitter
 featured: false
 order: 26
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre veludo cristal e veludo molhado?'
     answer: 'Os dois são veludos de malha com elastano, mas o veludo molhado tem o pelo amassado de propósito, criando manchas de brilho irregulares, como se estivesse úmido. O veludo cristal tem pelo uniforme e brilho limpo, com reflexo cristalino que muda conforme a luz. Para um visual clássico de festa, o cristal costuma ser a escolha.'
@@ -67,7 +67,7 @@ imageCredit:
 
 O veludo cristal é um veludo de malha: uma base de poliéster com elastano coberta por um pelo curto, denso e brilhante. O nome vem do reflexo cristalino da superfície, que muda de tom conforme a luz e o sentido do pelo. Diferente dos veludos planos e rígidos, ele estica nos dois sentidos e acompanha o corpo.
 
-Com 1,50 m de largura e cerca de 350 g/m², é um tecido de festa com toque de inverno: quente, macio e opaco. Na Rosolen Têxtil o veludo cristal é procurado por ateliês de festa, confecções de moda noite e grupos de dança de Ribeirão Preto, sobretudo nos meses frios e nas temporadas de formatura.
+Com 1,50 m de largura e cerca de 240 g/m², é um tecido de festa com toque de inverno: quente, macio e opaco. Na Rosolen Têxtil o veludo cristal é procurado por ateliês de festa, confecções de moda noite e grupos de dança de Ribeirão Preto, sobretudo nos meses frios e nas temporadas de formatura.
 
 ## Características do veludo cristal
 

@@ -7,7 +7,7 @@ category: esportivos-e-fitness
 secondaryCategories: [malhas]
 composition: '100% poliéster'
 width: '1,80 m'
-weight: '140 a 240 g/m² (conforme a versão)'
+weight: '130 a 135 g/m² (conforme a versão)'
 elasticity: 'Moderada, pela estrutura da malha, sem elastano'
 transparency: 'Opaco nas cores médias e escuras'
 touch: 'Seco, leve e liso (ou texturizado, na versão colmeia)'
@@ -46,7 +46,7 @@ related:
   - helanca-escolar
 featured: false
 order: 12
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre dry fit liso e dry fit colmeia?'
     answer: 'O liso tem superfície uniforme e fechada, ideal para sublimação e para estampas nítidas. O colmeia tem uma estrutura com pequenos furos em relevo, como favos, que aumenta a passagem de ar e deixa a camiseta ainda mais fresca. Para uniformes de futebol e corrida em dias quentes, o colmeia é o preferido; para camisetas personalizadas, o liso.'
@@ -73,7 +73,7 @@ A malha vem em duas versões. A lisa tem superfície uniforme e fechada, ótima 
 
 - **Secagem rápida**: o suor evapora em vez de encharcar a malha.
 - **Leve e fresco**, feito para o calor e para o esforço físico.
-- **Opaco** nas cores médias e escuras; o branco cobre bem nas gramaturas maiores.
+- **Opaco** nas cores médias e escuras; o branco, por ser uma malha leve, pode transparecer um pouco.
 - **Elasticidade moderada**, suficiente para o movimento, sem elastano.
 - **Cores vivas** e resistentes ao sol e a lavagens frequentes.
 - **Base ideal para sublimação**, principalmente na versão lisa.

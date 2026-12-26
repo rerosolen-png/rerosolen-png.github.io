@@ -7,7 +7,7 @@ category: tecidos-para-festa-e-noivas
 secondaryCategories: []
 composition: '100% poliéster'
 width: '1,47 m'
-weight: '235 g/m²'
+weight: 'Cerca de 160 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco'
 touch: 'Firme, liso e encorpado'
@@ -19,7 +19,7 @@ uses:
   - 'Vestidos de debutante'
   - 'Calças e conjuntos de festa'
 characteristics:
-  - 'Gramatura alta que sustenta modelagens estruturadas'
+  - 'Gramatura alta para um cetim, que sustenta modelagens estruturadas'
   - 'Brilho acetinado sofisticado, sem excesso de reflexo'
   - 'Opaco mesmo em branco e off-white, dispensando forro duplo'
   - 'Mantém pregas, godês e laços com volume'
@@ -45,7 +45,7 @@ related:
   - organza-cristal
 featured: false
 order: 14
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Cetim bucol serve para vestido de noiva?'
     answer: 'Sim, é um dos tecidos mais usados em vestidos de noiva com modelagem estruturada, como saias evasê, princesa e sereia com cauda. A gramatura alta cobre bem, mantém o volume da saia e tem brilho elegante. Costuma ser combinado com tule ou organza na sobreposição e com forro leve no corpo da peça.'
@@ -66,7 +66,7 @@ imageCredit:
 
 ## O que é o tecido cetim bucol
 
-O cetim bucol é um cetim pesado de 100% poliéster, com largura de 1,47 m e gramatura de aproximadamente 235 g/m², o dobro de um cetim leve. Essa densidade dá ao tecido corpo e sustentação, por isso ele é conhecido no mercado como cetim para noivas: segura o volume de uma saia ampla, forma pregas firmes e cobre bem mesmo nas cores claras.
+O cetim bucol é um cetim pesado de 100% poliéster, com largura de 1,47 m e gramatura de aproximadamente 160 g/m², o dobro de um cetim leve. Essa densidade dá ao tecido corpo e sustentação, por isso ele é conhecido no mercado como cetim para noivas: segura o volume de uma saia ampla, forma pregas firmes e cobre bem mesmo nas cores claras.
 
 É o tecido que os ateliês de noivas e de formatura de Ribeirão Preto procuram quando o projeto exige estrutura e um brilho elegante, sem a transparência dos cetins finos.
 

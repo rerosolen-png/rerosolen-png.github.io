@@ -22,7 +22,7 @@ characteristics:
   - 'Estampas temáticas: patinhas, ossinhos, casinhas, cães e gatos'
   - 'Oxford de poliéster, firme e resistente ao uso diário'
   - 'Seca rápido e não encolhe'
-  - 'Não retém odor com facilidade e lava bem'
+  - 'Absorve pouca umidade e lava bem'
   - 'Fácil de cortar e costurar em máquina doméstica'
 care:
   - 'Lavar à máquina em água fria ou morna, com sabão neutro'
@@ -45,7 +45,7 @@ related:
   - manta-acrilica
 featured: false
 order: 38
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Quantos metros de oxford pet preciso para uma caminha de cachorro?'
     answer: 'Uma caminha redonda de 60 cm com borda usa cerca de 1,50 m na largura de 1,47 m. Caminhas retangulares de 70 x 50 cm, tipo colchonete com capa, pedem 1,20 m. Para raças grandes, com caminha de 1,00 m, calcule de 2,50 m a 3,00 m. Some mais tecido se quiser capa removível com zíper.'
@@ -76,7 +76,7 @@ A estrutura oxford dá resistência ao uso diário sem deixar o tecido pesado. P
 - **Trama firme e fechada**, que não prende unhas e não deforma.
 - **Secagem rápida** e pouco amassado.
 - **Opaco**, cobre bem enchimentos e forros escuros.
-- **Baixa retenção de odores** em comparação com fibras naturais.
+- **Absorve pouca umidade**, o que facilita a lavagem frequente das capas.
 - **Fácil de costurar**, sem elasticidade e sem escorregar sob o pé calcador.
 
 As estampas mudam com frequência. Consulte as cores e desenhos disponíveis no momento da compra.
@@ -102,7 +102,7 @@ Em decoração, serve para **toalhas de mesa de aniversário pet, cortinas de co
 
 Use **agulha 80 ou 90**, linha de poliéster e ponto reto de 3 mm. O oxford não escorrega e corta bem com tesoura ou cortador circular. Faça o overloque nas bordas, porque o poliéster desfia um pouco. Em caminhas, costure as bordas duas vezes e use ponto de reforço nos cantos, onde o animal mais força.
 
-Prefira zíper em capas removíveis: facilita a lavagem e prolonga a vida da caminha. Em caminhas redondas, franza a borda com dois fios de alinhavo para distribuir o volume. Fitas de cadarço na base evitam que a caminha deslize no piso.
+Prefira zíper em capas removíveis: facilita a lavagem e prolonga a vida da caminha. Em caminhas redondas, franza a borda com dois fios de alinhavo para distribuir o volume. Um fundo de tecido antiderrapante evita que a caminha deslize no piso.
 
 ## Cuidados e lavagem
 
@@ -110,4 +110,4 @@ Lave à máquina em água fria ou morna, com sabão neutro e sem alvejante. Capa
 
 ## Oxford pet em Ribeirão Preto: por que comprar na Rosolen Têxtil
 
-Na Rosolen Têxtil, em Ribeirão Preto, o oxford pet é vendido por metro desde 1995, na Avenida da Saudade, 891, Campos Elíseos. Ateliês de caminhas, pet shops e artesãos têm preço de varejo e de atacado, corte na hora e ajuda para calcular a metragem de cada modelo. Pedimos fotos das estampas pelo WhatsApp. Conheça também a passadeira antiderrapante, ideal para a área de alimentação do pet, e explore a categoria de [tecidos para decoração](/categorias/tecidos-para-decoracao/).
+Na Rosolen Têxtil, em Ribeirão Preto, o oxford pet é vendido por metro desde 1995, na Avenida da Saudade, 891, Campos Elíseos. Ateliês de caminhas, pet shops e artesãos têm preço de varejo e de atacado, corte na hora e ajuda para calcular a metragem de cada modelo. Peça fotos das estampas pelo WhatsApp. Conheça também a passadeira antiderrapante, ideal para a área de alimentação do pet, e explore a categoria de [tecidos para decoração](/categorias/tecidos-para-decoracao/).

@@ -7,7 +7,7 @@ category: cama-mesa-e-banho
 secondaryCategories: []
 composition: '100% algodão'
 width: '2,50 m'
-weight: '110 g/m²'
+weight: '100 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco'
 touch: 'Liso, fresco e macio'
@@ -45,7 +45,7 @@ related:
   - flanela-cueiro
 featured: false
 order: 12
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Percal 230 fios ou 400 fios: qual escolher?'
     answer: 'O 230 fios é o equilíbrio entre preço e qualidade: tem toque fresco, boa durabilidade e largura de 2,50 m, suficiente para casal. O 400 fios é mais denso, sedoso e tem 2,80 m, próprio para queen e king e para quem busca padrão de hotel. Para enxovais do dia a dia e pousadas, o 230 fios atende muito bem.'
@@ -68,7 +68,7 @@ imageCredit:
 
 O percal 230 fios é um tecido plano de algodão puro, de trama tela fechada, feito para roupa de cama. O número indica quantos fios de trama e urdume cabem em uma polegada quadrada: com 230, a superfície fica lisa, fresca e resistente, sem o peso de um tecido pesado. É o percal mais procurado por costureiras de enxoval, porque une qualidade de algodão a um custo acessível.
 
-A largura de 2,50 m permite cortar lençóis de solteiro e de casal sem emenda. Com gramatura em torno de 110 g/m², ele é leve e arejado, ideal para o clima quente da maior parte do ano no interior paulista.
+A largura de 2,50 m permite cortar lençóis de solteiro e de casal sem emenda. Com gramatura em torno de 100 g/m², ele é leve e arejado, ideal para o clima quente da maior parte do ano no interior paulista.
 
 ## Características do percal 230 fios
 

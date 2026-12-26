@@ -7,14 +7,14 @@ category: cama-mesa-e-banho
 secondaryCategories: []
 composition: '100% algodão'
 width: '1,40 m'
-weight: '290 g/m²'
+weight: 'Cerca de 210 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco'
 touch: 'Felpudo, macio e absorvente'
 uses:
   - 'Toalhas de banho, rosto e piso'
   - 'Roupões e saídas de banho'
-  - 'Toalhas com capuz, babadores e fraldas de banho'
+  - 'Toalhas com capuz, babadores e toalhas de boca'
   - 'Cangas e saídas de praia'
   - 'Toalhas de hotel e spa'
   - 'Artesanato e lembrancinhas bordadas'
@@ -45,7 +45,7 @@ related:
   - tricoline-100-algodao
 featured: false
 order: 22
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O atoalhado 100% algodão encolhe?'
     answer: 'Sim, como todo algodão puro, pode encolher entre 3% e 5% na primeira lavagem. Lave e seque o tecido antes de cortar, principalmente para roupões e toalhas com medidas certas. Depois disso, a felpa estabiliza e fica ainda mais macia e absorvente, porque a lavagem retira o resíduo de acabamento da fábrica.'
@@ -66,7 +66,7 @@ imageCredit:
 
 ## O que é o tecido atoalhado 100% algodão
 
-O atoalhado 100% algodão é a felpa clássica das toalhas de banho: uma base tecida da qual saem laçadas de fio de algodão dos dois lados. Essas laçadas multiplicam a superfície de contato com a pele e absorvem a água com rapidez. Vendido por metro, com 1,40 m de largura e gramatura em torno de 290 g/m², ele permite fazer toalhas, roupões e peças de bebê nas medidas e cores que o projeto pedir.
+O atoalhado 100% algodão é a felpa clássica das toalhas de banho: uma base tecida da qual saem laçadas de fio de algodão dos dois lados. Essas laçadas multiplicam a superfície de contato com a pele e absorvem a água com rapidez. Vendido por metro, com 1,40 m de largura e gramatura em torno de 210 g/m², ele permite fazer toalhas, roupões e peças de bebê nas medidas e cores que o projeto pedir.
 
 É o tecido escolhido quando absorção e maciez importam mais que o preço: enxoval de bebê, toalhas de hotel e spa, roupões de presente. Para usos mais simples, o [atoalhado de poliéster](/tecidos/atoalhado/) atende com custo menor.
 
@@ -77,13 +77,13 @@ O atoalhado 100% algodão é a felpa clássica das toalhas de banho: uma base te
 - **Felpa dupla**, uniforme dos dois lados.
 - **Tolera água quente**, o que facilita a higienização de peças de bebê e de hotel.
 - **Fica mais macio** a cada lavagem.
-- **Opaco**, com corpo médio e caimento de toalha.
+- **Opaco**, com felpa de peso leve a médio e caimento de toalha.
 
 A cartela traz branco, preto, azuis, rosas e outros tons lisos. Consulte as cores disponíveis.
 
 ## Para que serve: ideias de uso
 
-Toalhas de banho, rosto e piso, roupões e saídas de banho são os usos principais. No enxoval de bebê, o tecido vira toalhas com capuz, fraldas de banho, babadores e toalhas de boca. Na praia, cangas e saídas de praia. Em hotéis, pousadas e spas, rende toalhas e roupões padronizados com bordado do logotipo. No artesanato, serve para lembrancinhas de maternidade, kits de banho bordados e brinquedos de pano.
+Toalhas de banho, rosto e piso, roupões e saídas de banho são os usos principais. No enxoval de bebê, o tecido vira toalhas com capuz, babadores e toalhas de boca. Na praia, cangas e saídas de praia. Em hotéis, pousadas e spas, rende toalhas e roupões padronizados com bordado do logotipo. No artesanato, serve para lembrancinhas de maternidade, kits de banho bordados e brinquedos de pano.
 
 Para o jogo de cama que acompanha, veja o [percal 400 fios](/tecidos/percal-400-fios/). Para cueiros e mantas leves, a [flanela para cueiro](/tecidos/flanela-cueiro/) completa o enxoval.
 

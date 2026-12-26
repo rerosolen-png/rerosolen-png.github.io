@@ -7,7 +7,7 @@ category: tecidos-para-roupas
 secondaryCategories: []
 composition: '100% poliéster'
 width: '1,50 m'
-weight: '150 g/m²'
+weight: 'Cerca de 165 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opacidade média; cores claras podem pedir forro'
 touch: 'Seco, leve e com textura crepada'
@@ -45,14 +45,14 @@ related:
   - viscose-lisa
 featured: false
 order: 48
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O que é o tecido duna air flow?'
     answer: 'É um crepe de poliéster leve, com textura fina e fosca, feito para peças básicas de moda feminina. O nome faz referência ao caimento solto e arejado. Ele não amassa, seca rápido e tem cor firme, por isso é um dos tecidos mais usados por confecções que produzem blusas, calças e vestidos em volume.'
   - question: 'Duna air flow precisa de forro?'
     answer: 'Em cores escuras e médias, não. O tecido tem opacidade média e cobre bem em blusas, saias e calças soltas. Em branco, bege e tons pastel, peças justas ou usadas contra a luz podem transparecer um pouco; nesses casos, um forro leve de tafetá resolve. Em blusas claras soltas, costuma dispensar forro.'
   - question: 'Qual a diferença entre duna air flow e crepe georgette?'
-    answer: 'Os dois são crepes de poliéster leves e práticos. O duna tem textura um pouco mais marcada e caimento mais solto e seco, com toque fosco. O georgette tem fios de alta torção, textura mais fina e um pouco mais de corpo. Na prática, os dois atendem às mesmas peças; a escolha costuma ser pela cor e pelo toque.'
+    answer: 'Os dois são crepes de poliéster leves e práticos. O duna tem textura um pouco mais marcada e caimento mais solto e seco, com toque fosco. O georgette tem fios de alta torção, textura mais fina e é um pouco mais leve. Na prática, os dois atendem às mesmas peças; a escolha costuma ser pela cor e pelo toque.'
 image: ../../assets/tecidos/duna-air-flow.jpg
 imageAlt: 'Tecido Duna Air Flow: foto ilustrativa da textura e do caimento'
 imageCredit:
@@ -66,7 +66,7 @@ imageCredit:
 
 ## O que é o tecido duna air flow
 
-O duna air flow é um crepe leve de poliéster com textura fina e aspecto fosco, criado para a moda feminina de uso diário. O nome vem do caimento arejado: o tecido cai solto, não gruda no corpo e deixa o ar circular. Na Rosolen Têxtil ele é vendido por metro na largura de 1,50 m, com gramatura média em torno de 150 g/m².
+O duna air flow é um crepe leve de poliéster com textura fina e aspecto fosco, criado para a moda feminina de uso diário. O nome vem do caimento arejado: o tecido cai solto, não gruda no corpo e deixa o ar circular. Na Rosolen Têxtil ele é vendido por metro na largura de 1,50 m, com gramatura média em torno de 165 g/m².
 
 É um dos tecidos mais práticos da loja. Não amassa, não encolhe, seca rápido e é fácil de costurar, por isso é a base de muitas peças básicas vendidas em lojas de Ribeirão Preto e região.
 
@@ -85,7 +85,7 @@ A cartela costuma trazer tons de moda e neutros, como preto, bege, vermelho, lil
 
 O duna é o tecido das **blusas básicas, regatas com acabamento em viés, camisas de manga ampla e vestidos retos** que as confecções produzem em grande volume. Em peças de baixo, rende **calças soltas, pantalonas, shorts com elástico e saias midi**.
 
-Em **uniformes femininos** de lojas, consultórios e recepções, ele garante aparência arrumada sem exigir passagem diária. Para quem quer mais leveza e um toque de elastano, o [crepe salina](/tecidos/crepe-salina/) é a alternativa; para um crepe com mais corpo, o [crepe georgette](/tecidos/crepe-georgette/). Em camisaria, a [oxfordine](/tecidos/oxfordine/) tem praticidade semelhante.
+Em **uniformes femininos** de lojas, consultórios e recepções, ele garante aparência arrumada sem exigir passagem diária. Para quem quer mais leveza e um toque de elastano, o [crepe salina](/tecidos/crepe-salina/) é a alternativa; para um crepe mais fino e leve, o [crepe georgette](/tecidos/crepe-georgette/). Em camisaria, a [oxfordine](/tecidos/oxfordine/) tem praticidade semelhante.
 
 ### Consumo médio de tecido por peça
 

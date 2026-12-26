@@ -46,10 +46,10 @@ related:
   - ribana
 featured: false
 order: 18
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre helanca escolar e helanquinha?'
-    answer: 'As duas são malhas de poliéster, mas em gramaturas diferentes. A helanca escolar é pesada, com 250 a 300 g/m², encorpada e opaca, feita para calças e agasalhos. A helanquinha é a versão leve, em torno de 200 g/m², usada em camisetas, regatas e abadás. Em um uniforme completo, a calça vai em helanca escolar e a camiseta em helanquinha ou dry fit.'
+    answer: 'As duas são malhas de poliéster, mas em gramaturas diferentes. A helanca escolar é pesada, com 250 a 300 g/m², encorpada e opaca, feita para calças e agasalhos. A helanquinha é a versão leve, em torno de 110 g/m², usada em camisetas, regatas e abadás. Em um uniforme completo, a calça vai em helanca escolar e a camiseta em helanquinha ou dry fit.'
   - question: 'Helanca escolar amassa ou desbota?'
     answer: 'Praticamente não amassa e resiste muito bem ao desbotamento, por isso virou o padrão das escolas. O poliéster sai da máquina pronto para usar e aguenta lavagens diárias sem perder a cor. Para manter o marinho e o preto intensos por mais tempo, lave em água fria e seque à sombra.'
   - question: 'Quantos metros de helanca escolar preciso para uma calça?'

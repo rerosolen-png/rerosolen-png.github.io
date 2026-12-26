@@ -7,7 +7,7 @@ category: tecidos-para-roupas
 secondaryCategories: [rendas-e-bordados]
 composition: '100% algodão; versão mista com 55% algodão e 45% poliéster'
 width: '1,25 m a 1,30 m'
-weight: '170 g/m² a 174 g/m²'
+weight: 'Em torno de 110 g/m² (versão 100% algodão)'
 elasticity: 'Sem elasticidade'
 transparency: 'Semitransparente nos vazados; pede forro em peças de corpo inteiro'
 touch: 'Macio, fresco e com bordado em relevo'
@@ -46,7 +46,7 @@ related:
   - viscose-lisa
 featured: false
 order: 52
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Laise e lese são o mesmo tecido?'
     answer: 'Sim. Laise e lese são duas grafias para o mesmo tecido: um algodão, ou misto de algodão com poliéster, que recebe bordado em relevo com pequenos furos vazados. O nome vem do francês e, no Brasil, as duas formas são usadas. Na Rosolen Têxtil você encontra laise 100% algodão e laise mista, lisas e estampadas.'
@@ -67,7 +67,7 @@ imageCredit:
 
 ## O que é o tecido laise
 
-A laise, também escrita lese, é um tecido de algodão que recebe bordado em relevo com pequenos vazados, formando desenhos de flores, folhas, círculos e arabescos. O resultado é leve, fresco e romântico, com aspecto artesanal. Na Rosolen Têxtil ela é vendida por metro em duas versões: 100% algodão, com largura de 1,30 m e gramatura em torno de 170 g/m², e mista, com 55% algodão e 45% poliéster, largura de 1,25 m e cerca de 174 g/m².
+A laise, também escrita lese, é um tecido de algodão que recebe bordado em relevo com pequenos vazados, formando desenhos de flores, folhas, círculos e arabescos. O resultado é leve, fresco e romântico, com aspecto artesanal. Na Rosolen Têxtil ela é vendida por metro em duas versões: 100% algodão, com largura de 1,30 m e gramatura em torno de 110 g/m², e mista, com 55% algodão e 45% poliéster e largura de 1,25 m.
 
 A base é parecida com a da [tricoline 100% algodão](/tecidos/tricoline-100-algodao/), o que torna a laise fácil de costurar. Há opções lisas, em branco e cores, e estampadas, em que o bordado se soma ao desenho.
 

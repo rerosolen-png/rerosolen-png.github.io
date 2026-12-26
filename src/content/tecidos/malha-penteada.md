@@ -7,7 +7,7 @@ category: malhas
 secondaryCategories: []
 composition: '100% algodão'
 width: '2,40 m (tubular, 1,20 m fechada)'
-weight: '190 g/m²'
+weight: 'Cerca de 160 g/m²'
 elasticity: 'Elasticidade natural da malha, sem elastano'
 transparency: 'Opaca'
 touch: 'Macio, liso e fresco'
@@ -45,7 +45,7 @@ related:
   - moletom
 featured: false
 order: 14
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O que significa 30/1 na malha penteada?'
     answer: 'O número indica o título do fio. O 30 refere-se à espessura: quanto maior o número, mais fino o fio. O 1 significa que o fio é singelo, de um cabo só. A malha 30/1 é o padrão das camisetas de boa qualidade, com peso médio e toque macio. Malhas 24/1 são mais grossas; malhas 40/1 são mais finas e leves.'
@@ -66,7 +66,7 @@ imageCredit:
 
 ## O que é a malha penteada 30/1
 
-A malha penteada 30/1 é a malha clássica de camiseta feita só com algodão. Antes da fiação, as fibras curtas são retiradas num processo chamado penteagem, que deixa o fio mais uniforme, liso e resistente. O número 30/1 indica um fio de espessura média, singelo, que resulta numa malha de cerca de 190 g/m²: nem fina demais, nem pesada.
+A malha penteada 30/1 é a malha clássica de camiseta feita só com algodão. Antes da fiação, as fibras curtas são retiradas num processo chamado penteagem, que deixa o fio mais uniforme, liso e resistente. O número 30/1 indica um fio de espessura média, singelo, que resulta numa malha de cerca de 160 g/m²: nem fina demais, nem pesada.
 
 Ela é vendida tubular, com 2,40 m de largura aberta, o que facilita o corte de camisetas sem costura lateral e melhora o aproveitamento. Na Rosolen Têxtil a malha penteada é a escolha para quem quer uma camiseta de toque superior, seja para marca própria, uniforme premium ou roupas de bebê.
 
@@ -91,10 +91,10 @@ Uniformes de empresas que valorizam conforto usam a malha penteada no lugar da [
 
 | Peça (tamanho adulto médio) | Metragem aproximada |
 | --------------------------- | ------------------- |
-| Camiseta manga curta        | 0,60 m a 0,70 m     |
+| Camiseta manga curta        | 0,70 m a 0,80 m     |
 | Camiseta manga longa        | 0,80 m a 0,90 m     |
-| Regata ou babylook          | 0,50 m              |
-| Body de bebê                | 0,30 m              |
+| Regata ou babylook          | 0,60 m              |
+| Body de bebê                | 0,40 m              |
 | Vestido de malha simples    | 1,20 m              |
 
 Os valores consideram a largura aberta de 2,40 m e podem variar conforme a modelagem e o tamanho.

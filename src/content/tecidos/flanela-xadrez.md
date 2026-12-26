@@ -7,7 +7,7 @@ category: tecidos-para-inverno
 secondaryCategories: [tecidos-para-roupas]
 composition: '51% poliéster, 33% algodão, 16% viscose'
 width: '1,50 m'
-weight: '250 a 260 g/m²'
+weight: '165 a 175 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco'
 touch: 'Felpudo, macio e aconchegante'
@@ -46,7 +46,7 @@ related:
   - oxford-xadrez
 featured: false
 order: 16
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Flanela xadrez serve para o calor de Ribeirão Preto?'
     answer: 'A flanela é um tecido de inverno, mas a versão mista, com poliéster, algodão e viscose, é mais leve do que uma flanela 100% algodão pesada. Ela funciona muito bem nas noites frias de junho a agosto, em sobrecamisas abertas e pijamas. No resto do ano, rende mais em decoração, festas juninas e peças de meia-estação.'
@@ -67,7 +67,7 @@ imageCredit:
 
 A flanela xadrez é um tecido plano com felpa levantada no direito, feito com fios tintos em padrão xadrez. A mistura de poliéster, algodão e viscose dá um tecido quente, macio e que amassa pouco, com o visual clássico das camisas estilo lenhador. A felpa, obtida por escovação, prende o ar e aquece sem peso.
 
-Com 1,50 m de largura e cerca de 260 g/m², a flanela xadrez tem corpo para camisas, sobrecamisas e pijamas de inverno. Na Rosolen Têxtil ela chega em várias combinações de cores a cada temporada e é procurada por confecções de camisaria, ateliês de pijama e por quem decora festas juninas em Ribeirão Preto.
+Com 1,50 m de largura e cerca de 170 g/m², a flanela xadrez tem corpo para camisas, sobrecamisas e pijamas de inverno. Na Rosolen Têxtil ela chega em várias combinações de cores a cada temporada e é procurada por confecções de camisaria, ateliês de pijama e por quem decora festas juninas em Ribeirão Preto.
 
 ## Características da flanela xadrez
 

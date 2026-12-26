@@ -45,10 +45,10 @@ related:
   - juta
 featured: false
 order: 26
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre etamine e tecido de ponto cruz tipo aida?'
-    answer: 'Os dois são tecidos contados, mas a etamine tem trama mais aberta e fios mais visíveis, com toque de tela. A aida tem blocos de fios compactados que formam quadrados bem definidos. A etamine costuma ser mais macia, serve para toalhas e panos de uso diário e aceita vagonite. Para iniciantes, as duas funcionam; a escolha depende do tamanho do ponto desejado.'
+    answer: 'No comércio, os dois nomes muitas vezes se misturam. Os dois são tecidos contados, mas a etamine tem trama mais aberta e fios mais visíveis, com toque de tela. A aida tem blocos de fios compactados que formam quadrados bem definidos. A etamine costuma ser mais macia, serve para toalhas e panos de uso diário e aceita vagonite. Para iniciantes, as duas funcionam; a escolha depende do tamanho do ponto desejado.'
   - question: 'Quantos metros de etamine preciso para uma toalha de mesa bordada?'
     answer: 'Uma toalha quadrada de 1,40 m usa 1,40 m de tecido, já que a largura é 1,40 m. Para toalhas retangulares de 1,40 x 2,00 m, compre 2,00 m. Panos de prato de 50 x 70 cm rendem 4 por metro. Compre uns 10 cm a mais para bainha e para a folga de encolhimento.'
   - question: 'A etamine encolhe depois de bordada?'
@@ -92,7 +92,7 @@ Professores de artes e grupos de bordado a usam em oficinas, porque o quadricula
 | Toalha de mesa quadrada 1,40 m       | 1,50 m                               |
 | Toalha de mesa 1,40 x 2,00 m         | 2,10 m                               |
 | Pano de prato 50 x 70 cm             | 0,25 m (4 por metro)                 |
-| Toalha de lavabo 30 x 45 cm          | 0,35 m (4 por metro)                 |
+| Toalha de lavabo 30 x 45 cm          | 0,35 m (rende 3 toalhas)             |
 | Quadro bordado 30 x 30 cm com margem | 0,40 m                               |
 
 ## Dicas de costura e confecção

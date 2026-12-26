@@ -45,7 +45,7 @@ related:
   - tricoline-100-algodao
 featured: false
 order: 18
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre manta acrílica e manta termocolante?'
     answer: 'A manta acrílica é um enchimento solto, sem cola, usado para dar volume e maciez a colchas, almofadas e bonecos; ela é fixada ao tecido por costura ou quilting. A manta termocolante tem resina de um lado e é colada com ferro, servindo para dar estrutura a bolsas e golas. Uma dá volume; a outra dá firmeza.'
@@ -93,7 +93,7 @@ No artesanato, é o recheio de **bichinhos, bonecos, bolas de Natal e laços vol
 | Colcha de casal 2,20 x 2,40 m         | 5,00 m (dois panos emendados)        |
 | Manta de bebê 0,90 x 1,10 m           | 1,20 m                               |
 | Almofada 45 x 45 cm (capa acolchoada) | 0,50 m                               |
-| Jogo americano 30 x 45 cm             | 0,35 m (quatro por metro)            |
+| Jogo americano 30 x 45 cm             | 0,35 m (três peças na largura)       |
 | Bichinho de 30 cm (enchimento)        | 0,30 m, desfiado                     |
 
 ## Dicas de costura e confecção

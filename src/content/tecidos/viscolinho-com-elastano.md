@@ -7,9 +7,9 @@ category: tecidos-para-roupas
 secondaryCategories: []
 composition: '97% viscose, 3% elastano'
 width: '1,50 m'
-weight: '230 g/m²'
+weight: '155 g/m²'
 elasticity: 'Leve, no sentido da largura'
-transparency: 'Opaco'
+transparency: 'Opaco na maioria das cores; o branco pode transparecer em peças justas'
 touch: 'Macio, encorpado e levemente texturizado'
 uses:
   - 'Calças e pantacourts'
@@ -22,7 +22,7 @@ characteristics:
   - 'Textura de linho com leve elasticidade transversal'
   - 'Gramatura maior, com mais corpo e durabilidade'
   - 'Fibra de viscose que respira e absorve a umidade'
-  - 'Opaco, sem necessidade de forro'
+  - 'Opaco na maioria das cores, em geral sem necessidade de forro'
   - 'Caimento com estrutura, sem marcar o corpo'
 care:
   - 'Pré-lavar em água fria e secar à sombra antes de cortar'
@@ -44,10 +44,10 @@ related:
   - bengaline
 featured: false
 order: 28
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O viscolinho com elastano serve para calça?'
-    answer: 'Sim, é um dos melhores usos. A gramatura perto de 230 g/m² dá corpo suficiente para calças retas, pantacourts e shorts de cintura alta, e o elastano deixa a peça confortável para sentar e caminhar. Para calças de uso diário, prefira modelagens com cós anatômico e costuras laterais reforçadas com overloque.'
+    answer: 'Sim, é um dos melhores usos. A gramatura perto de 155 g/m² dá corpo suficiente para calças retas, pantacourts e shorts de cintura alta, e o elastano deixa a peça confortável para sentar e caminhar. Para calças de uso diário, prefira modelagens com cós anatômico e costuras laterais reforçadas com overloque.'
   - question: 'Quanto o viscolinho com elastano estica?'
     answer: 'A elasticidade é leve, em torno de 10% a 15% no sentido da largura, com boa recuperação. Não é uma malha: o tecido continua sendo plano e estável no comprimento. Esse stretch discreto permite reduzir um pouco a folga dos moldes e evita que calças e saias justas repuxem ou marquem.'
   - question: 'Posso misturar viscolinho com elastano e viscolinho liso na mesma peça?'
@@ -63,7 +63,7 @@ imageCredit:
 
 ## O que é o tecido viscolinho com elastano
 
-O viscolinho com elastano é a versão mais encorpada da família viscolinho. Leva 97% de viscose e 3% de elastano, tecido com fios irregulares que imitam a textura do linho. O fio elástico entra no sentido da largura e dá ao tecido uma flexibilidade discreta, enquanto a gramatura maior, em torno de 230 g/m², garante corpo e durabilidade.
+O viscolinho com elastano é a versão mais encorpada da família viscolinho. Leva 97% de viscose e 3% de elastano, tecido com fios irregulares que imitam a textura do linho. O fio elástico entra no sentido da largura e dá ao tecido uma flexibilidade discreta, enquanto a gramatura maior, em torno de 155 g/m², garante corpo e durabilidade.
 
 Com largura de 1,50 m, ele é o tecido escolhido quando o [viscolinho liso](/tecidos/viscolinho/) fica leve demais para a peça: calças, saias ajustadas, shorts estruturados e vestidos que precisam acompanhar o corpo com conforto.
 
@@ -71,7 +71,7 @@ Com largura de 1,50 m, ele é o tecido escolhido quando o [viscolinho liso](/tec
 
 - **Leve elasticidade na largura**, de 10% a 15%, com boa recuperação.
 - **Mais corpo e peso** que o viscolinho tradicional.
-- **Opaco** em todas as cores, inclusive o branco.
+- **Opaco** na maioria das cores; o branco pode pedir forro em peças justas.
 - **Toque macio e seco**, com a textura rústica característica.
 - **Respirável**, por ser feito majoritariamente de viscose.
 - **Caimento com estrutura**, que define a silhueta sem marcar.

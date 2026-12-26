@@ -7,7 +7,7 @@ category: rendas-e-bordados
 secondaryCategories: [tecidos-para-festa-e-noivas]
 composition: '100% poliéster, com pedrarias aplicadas'
 width: '1,33 m'
-weight: '310 g/m²'
+weight: '230 g/m²'
 elasticity: 'Leve flexibilidade na diagonal; sem elastano'
 transparency: 'Semitransparente'
 touch: 'Encorpado, com relevo das pedras e do bordado'
@@ -21,7 +21,7 @@ uses:
 characteristics:
   - 'Bordado em tule com pedrarias e miçangas aplicadas'
   - 'Brilho sutil e elegante, sem excesso'
-  - 'Gramatura alta, em torno de 310 g/m², pelo peso das pedras'
+  - 'Gramatura alta, em torno de 230 g/m², pelo peso das pedras'
   - 'Caimento firme, próprio para corpetes e saias estruturadas'
   - 'Motivos recortáveis para apliques em outros tecidos'
 care:
@@ -45,10 +45,10 @@ related:
   - tule
 featured: true
 order: 18
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'A renda com pedraria é pesada?'
-    answer: 'É a mais pesada entre as rendas de tule, com cerca de 310 g/m², por causa das pedras e miçangas. Por isso, funciona melhor em corpetes, decotes, mangas e na parte superior da saia, com estrutura por baixo. Em saias inteiras, exige forro firme e um bom cós para sustentar o peso sem deformar.'
+    answer: 'É a mais pesada entre as rendas de tule, com cerca de 230 g/m², por causa das pedras e miçangas. Por isso, funciona melhor em corpetes, decotes, mangas e na parte superior da saia, com estrutura por baixo. Em saias inteiras, exige forro firme e um bom cós para sustentar o peso sem deformar.'
   - question: 'Quantos metros de renda com pedraria preciso para um vestido de noiva?'
     answer: 'A maioria dos vestidos usa a renda com pedraria apenas no corpete, nas mangas e no alto da saia, consumindo de 1,50 m a 2,50 m na largura de 1,33 m. Um vestido inteiro em renda com pedraria, longo e reto, fica entre 3,00 m e 3,50 m. Some o forro e a estrutura, calculados à parte.'
   - question: 'Como costurar renda com pedraria sem quebrar a agulha?'
@@ -64,7 +64,7 @@ imageCredit:
 
 ## O que é o tecido renda com pedraria
 
-A renda com pedraria é uma renda de 100% poliéster bordada sobre tule e enriquecida com pedras, miçangas e cristais aplicados ao longo do desenho. O brilho é sutil e refinado, diferente do impacto do paetê: as pedras pontuam o bordado e refletem a luz em pequenos pontos. Com largura de 1,33 m e gramatura em torno de 310 g/m², é a renda mais encorpada da loja, feita para peças de alta costura.
+A renda com pedraria é uma renda de 100% poliéster bordada sobre tule e enriquecida com pedras, miçangas e cristais aplicados ao longo do desenho. O brilho é sutil e refinado, diferente do impacto do paetê: as pedras pontuam o bordado e refletem a luz em pequenos pontos. Com largura de 1,33 m e gramatura em torno de 230 g/m², é a renda mais encorpada da loja, feita para peças de alta costura.
 
 É a renda de noivas por excelência na Rosolen Têxtil, procurada por ateliês de Ribeirão Preto para vestidos de noiva, de formatura e de debutante.
 

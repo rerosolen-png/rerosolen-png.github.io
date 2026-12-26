@@ -7,9 +7,9 @@ category: tecidos-para-festa-e-noivas
 secondaryCategories: []
 composition: '97% poliéster, 3% elastano'
 width: '1,47 m'
-weight: '129 g/m²'
+weight: 'Cerca de 88 g/m²'
 elasticity: 'Leve elasticidade no sentido da largura'
-transparency: 'Opaco na maioria das cores'
+transparency: 'Opaco nas cores médias e escuras; tons claros pedem forro'
 touch: 'Liso, macio e acetinado'
 uses:
   - 'Vestidos de festa ajustados ao corpo'
@@ -21,7 +21,7 @@ uses:
 characteristics:
   - 'Brilho acetinado uniforme com toque macio'
   - 'Elastano que acompanha o movimento sem perder a forma'
-  - 'Mais encorpado que o charmousse, com melhor cobertura'
+  - 'Um pouco mais encorpado que o charmousse'
   - 'Modela o corpo sem repuxar nas costuras'
   - 'Amassa pouco e recupera bem após o uso'
 care:
@@ -45,7 +45,7 @@ related:
   - malha-lurex
 featured: false
 order: 12
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O cetim com elastano estica muito?'
     answer: 'A elasticidade é leve, de 10% a 15%, e acontece principalmente no sentido da largura. Não é uma malha: a peça precisa de zíper ou abertura para vestir. O elastano serve para dar conforto em modelagens justas e evitar que as costuras repuxem ao sentar ou dançar, mantendo o brilho e o caimento de um cetim plano.'
@@ -64,7 +64,7 @@ imageCredit:
 
 ## O que é o tecido cetim com elastano
 
-O cetim com elastano é um cetim plano de 97% poliéster e 3% elastano, com largura de 1,47 m e gramatura de cerca de 129 g/m². O pequeno percentual de fibra elástica muda a experiência de uso: o tecido continua com o brilho e a face lisa de um cetim tradicional, mas ganha flexibilidade para modelagens coladas ao corpo.
+O cetim com elastano é um cetim plano de 97% poliéster e 3% elastano, com largura de 1,47 m e gramatura de cerca de 88 g/m². O pequeno percentual de fibra elástica muda a experiência de uso: o tecido continua com o brilho e a face lisa de um cetim tradicional, mas ganha flexibilidade para modelagens coladas ao corpo.
 
 É o tecido que ateliês de festa de Ribeirão Preto escolhem quando a cliente quer um vestido justo com brilho, sem abrir mão de sentar, dançar e respirar com conforto.
 
@@ -72,7 +72,7 @@ O cetim com elastano é um cetim plano de 97% poliéster e 3% elastano, com larg
 
 - **Brilho acetinado contínuo**, um pouco mais discreto que o charmousse.
 - **Leve stretch** no sentido da largura, entre 10% e 15%.
-- **Mais encorpado** que os cetins leves, com boa cobertura nas cores claras.
+- **Um pouco mais encorpado** que o charmousse; nas cores claras, peças justas pedem forro.
 - **Caimento que acompanha o corpo**, sem ficar rígido nem marcar demais.
 - **Recuperação boa**: a peça volta à forma depois de esticada.
 - **Amassa pouco**, o que ajuda em festas longas e viagens.

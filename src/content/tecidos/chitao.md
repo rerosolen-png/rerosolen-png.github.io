@@ -7,7 +7,7 @@ category: artesanato-e-patchwork
 secondaryCategories: [tecidos-para-decoracao]
 composition: '100% poliéster'
 width: '1,50 m'
-weight: '96 g/m²'
+weight: 'Cerca de 65 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Leve transparência contra a luz'
 touch: 'Fino, leve e seco'
@@ -45,12 +45,12 @@ related:
   - tricoline-estampado
 featured: false
 order: 12
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O chitão é o mesmo tecido que a chita?'
     answer: 'Não. Os dois pertencem à mesma família de estampas florais populares, mas o chitão tem flores grandes, pensadas para decoração em áreas amplas, como mesas, paredes e barracas. A chita tem desenhos menores, melhores para peças pequenas. A composição e a largura costumam ser iguais, então eles se combinam bem no mesmo evento.'
   - question: 'Quantos metros de chitão preciso para uma mesa de festa?'
-    answer: 'Para uma mesa retangular de 2,00 m, uma toalha com caída de 30 cm pede cerca de 2,70 m na largura de 1,50 m. Mesas redondas de 1,20 m ficam bem com 1,80 m. Se preferir só um caminho central, 0,50 m já cobre uma mesa de 2 m. Consulte nossa equipe com as medidas da mesa.'
+    answer: 'Para uma mesa retangular de 2,00 m, uma toalha com caída de 30 cm pede cerca de 2,70 m na largura de 1,50 m. Em mesas redondas de 1,20 m, 1,50 m de tecido dá uma toalha quadrada com caída de 15 cm nas laterais. Se preferir só um caminho central, 2,30 m rendem três faixas de 45 cm para mesas de 2 m. Consulte nossa equipe com as medidas da mesa.'
   - question: 'Chitão desbota na lavagem?'
     answer: 'Por ser de poliéster estampado, o chitão segura bem a cor nas lavagens comuns. O que prejudica a estampa é o sol direto no varal e o alvejante. Lave em água fria, com sabão neutro, e seque à sombra. Assim a toalha da festa junina aguenta vários anos de uso.'
 image: ../../assets/tecidos/chitao.jpg
@@ -64,14 +64,14 @@ imageCredit:
 
 ## O que é o chitão
 
-O chitão é a chita em versão grande. As flores que na chita cabem na palma da mão aqui ocupam quase um prato. O resultado é um tecido feito para ser visto de longe: na mesa da festa junina, na parede do salão, na cortina da barraca de quentão. A Rosolen Têxtil vende chitão em 100% poliéster, com 1,50 m de largura e cerca de 96 g/m².
+O chitão é a chita em versão grande. As flores que na chita cabem na palma da mão aqui ocupam quase um prato. O resultado é um tecido feito para ser visto de longe: na mesa da festa junina, na parede do salão, na cortina da barraca de quentão. A Rosolen Têxtil vende chitão em 100% poliéster, com 1,50 m de largura e cerca de 65 g/m².
 
 É um tecido leve, de preço acessível e estampa forte. Por isso virou o padrão de decoração de festas populares, de casamentos caipiras, de eventos de escola e de qualquer projeto que precise de muita cor por pouco dinheiro.
 
 ## Características do chitão
 
 - **Flores grandes e abertas**, com fundos vermelhos, azuis, amarelos, verdes ou pretos.
-- **Gramatura baixa**, em torno de 96 g/m², o que facilita pendurar em painéis e varais.
+- **Gramatura baixa**, em torno de 65 g/m², o que facilita pendurar em painéis e varais.
 - **Poliéster estampado**, que não encolhe, seca rápido e amassa pouco.
 - **Boa resposta à cola quente, grampeador e fita dupla-face**, para decoração rápida.
 - **Leve transparência** quando colocado contra a luz, útil em cortinas e fundos iluminados.
@@ -90,7 +90,7 @@ No ateliê, ele vira **saias de quadrilha, vestidos de festa junina, capas de al
 | Projeto                               | Metragem aproximada           |
 | ------------------------------------- | ----------------------------- |
 | Toalha para mesa retangular de 2,00 m | 2,70 m                        |
-| Toalha para mesa redonda de 1,20 m    | 1,80 m                        |
+| Toalha para mesa redonda de 1,20 m    | 1,50 m (toalha quadrada)      |
 | Painel de parede 3,00 x 2,20 m        | 4,50 m (dois panos emendados) |
 | Cortina de barraca 2,00 m de altura   | 2,20 m por pano               |
 | Saia de quadrilha adulta, com babado  | 3,50 m                        |

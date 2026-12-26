@@ -7,7 +7,7 @@ category: tecidos-para-roupas
 secondaryCategories: []
 composition: '100% viscose'
 width: '1,50 m'
-weight: '198 g/m²'
+weight: '130 g/m²'
 elasticity: 'Sem elasticidade'
 transparency: 'Opaco'
 touch: 'Macio, seco e levemente texturizado'
@@ -43,10 +43,10 @@ related:
   - tricoline-estampado
 featured: false
 order: 26
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre viscolinho estampado e viscose estampada?'
-    answer: 'Os dois são 100% viscose, mas o viscolinho tem fios irregulares que formam uma textura parecida com a do linho e gramatura maior, perto de 198 g/m². Isso deixa o tecido mais encorpado, opaco e fácil de cortar. A viscose estampada é mais lisa, leve e fluida, com caimento que acompanha mais o corpo.'
+    answer: 'Os dois são 100% viscose, mas o viscolinho tem fios irregulares que formam uma textura parecida com a do linho e gramatura maior, perto de 130 g/m². Isso deixa o tecido mais encorpado, opaco e fácil de cortar. A viscose estampada é mais lisa, leve e fluida, com caimento que acompanha mais o corpo.'
   - question: 'O viscolinho estampado precisa de forro?'
     answer: 'Na maioria das estampas, não. A textura e a gramatura do viscolinho garantem boa cobertura, mesmo em fundos claros. Só vale forrar peças muito justas em estampas de fundo branco ou em vestidos usados sob luz forte. Para o forro, a viscose lisa mantém o frescor e o caimento do tecido principal.'
   - question: 'Como combinar estampas de viscolinho em um conjunto?'
@@ -66,7 +66,7 @@ imageCredit:
 
 O viscolinho estampado é um tecido plano 100% viscose, tecido com fios de espessura irregular que reproduzem a textura do linho e, por cima dessa base, recebe estampas de cores vivas. É a união de duas coisas que o verão brasileiro adora: o visual rústico do linho e o colorido das estampas tropicais.
 
-Com largura de 1,50 m e gramatura em torno de 198 g/m², ele é mais encorpado que a [viscose estampada](/tecidos/viscose-estampada/) e mais fácil de cortar, por isso muitas costureiras o preferem para começar a trabalhar com viscose.
+Com largura de 1,50 m e gramatura em torno de 130 g/m², ele é mais encorpado que a [viscose estampada](/tecidos/viscose-estampada/) e mais fácil de cortar, por isso muitas costureiras o preferem para começar a trabalhar com viscose.
 
 ## Características do tecido viscolinho estampado
 

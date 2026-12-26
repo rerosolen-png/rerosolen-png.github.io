@@ -45,7 +45,7 @@ related:
   - jacquard
 featured: false
 order: 10
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Qual a diferença entre o oxford 3,00 m e o oxford de 1,50 m?'
     answer: 'A construção é parecida, mas o oxford de 1,50 m é pensado para roupas e uniformes, enquanto o de 3,00 m tem o dobro da largura e acabamento voltado para decoração. Na prática, a largura maior permite cortar cortinas e toalhas grandes em uma peça só, sem emenda, e aproveita melhor o tecido.'
@@ -92,11 +92,11 @@ Em cortinas, o oxford 3,00 m funciona sozinho, em painéis lisos, ou como camada
 | 3,00 m                   | 6,00 m              |
 | 4,00 m                   | 8,00 m              |
 
-Os valores consideram franzido duplo, ou seja, duas vezes a largura do vão. Para uma toalha retangular de oito lugares, em mesa de 2,20 m, calcule 3,00 m de comprimento, usando a largura do tecido como comprimento da toalha.
+Os valores consideram franzido duplo, ou seja, duas vezes a largura do vão. Para uma toalha retangular de oito lugares, em mesa de 2,20 m, compre cerca de 1,80 m: a largura de 3,00 m do tecido vira o comprimento da toalha.
 
 ## Dicas de costura e confecção
 
-Use agulha universal 90, linha de poliéster e ponto reto de 3 mm. Em cortinas, corte o tecido no sentido da largura: os 3,00 m viram a altura da peça, e a ourela fica nas laterais, o que elimina a bainha lateral em muitos projetos. Faça bainha dupla de 10 cm no pé para dar peso e caimento. Em toalhas, prefira bainha dupla estreita ou acabamento com viés. Como o poliéster derrete com calor alto, regule o ferro na posição de sintéticos ao vincar as dobras.
+Use agulha universal 90, linha de poliéster e ponto reto de 3 mm. Em cortinas, corte o tecido no sentido da largura: os 3,00 m viram a altura da peça, e as ourelas ficam no topo e na barra, escondidas no cabeçote e na bainha; as laterais levam bainha dupla de 2 cm. Faça bainha dupla de 10 cm no pé para dar peso e caimento. Em toalhas, prefira bainha dupla estreita ou acabamento com viés. Como o poliéster derrete com calor alto, regule o ferro na posição de sintéticos ao vincar as dobras.
 
 ## Cuidados e lavagem
 

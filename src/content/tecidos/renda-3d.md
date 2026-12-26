@@ -7,7 +7,7 @@ category: rendas-e-bordados
 secondaryCategories: [tecidos-para-festa-e-noivas]
 composition: '100% poliéster'
 width: '1,25 m'
-weight: '228 g/m²'
+weight: '180 g/m²'
 elasticity: 'Leve flexibilidade na diagonal; sem elastano'
 transparency: 'Semitransparente'
 touch: 'Macio, com relevo marcante das aplicações'
@@ -21,7 +21,7 @@ uses:
 characteristics:
   - 'Bordado tridimensional com flores e folhas aplicadas em relevo'
   - 'Base de tule com bordado acetinado e aplicações sobrepostas'
-  - 'Gramatura de 228 g/m², mais encorpada que as rendas lisas'
+  - 'Gramatura em torno de 180 g/m², mais encorpada que as rendas lisas'
   - 'Efeito de volume e sombra que valoriza a peça'
   - 'Motivos recortáveis para apliques'
 care:
@@ -45,7 +45,7 @@ related:
   - cetim-charmousse
 featured: false
 order: 14
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O que diferencia a renda 3D das outras rendas?'
     answer: 'A renda 3D tem flores e folhas bordadas à parte e aplicadas sobre a base, criando relevo e sombra. As rendas comuns têm o bordado plano, rente ao tule. Esse volume dá um visual sofisticado a vestidos de festa e permite recortar os motivos para apliques em decotes, mangas e saias.'
@@ -64,7 +64,7 @@ imageCredit:
 
 ## O que é o tecido renda 3D
 
-A renda 3D é uma renda de 100% poliéster com bordado acetinado sobre tule e, por cima, aplicações de flores e folhas bordadas em separado e fixadas em relevo. É esse volume que dá o nome 3D: os motivos se destacam da base e criam sombra, o que deixa qualquer vestido mais rico. A largura é de 1,25 m e a gramatura fica em torno de 228 g/m², a mais alta entre as rendas de tule, por conta das aplicações.
+A renda 3D é uma renda de 100% poliéster com bordado acetinado sobre tule e, por cima, aplicações de flores e folhas bordadas em separado e fixadas em relevo. É esse volume que dá o nome 3D: os motivos se destacam da base e criam sombra, o que deixa qualquer vestido mais rico. A largura é de 1,25 m e a gramatura fica em torno de 180 g/m², alta para uma renda de tule, por conta das aplicações.
 
 Na Rosolen Têxtil, a renda 3D é a escolha dos ateliês de festa e de formatura de Ribeirão Preto quando o vestido precisa de impacto.
 

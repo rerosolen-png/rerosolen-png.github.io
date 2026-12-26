@@ -7,7 +7,7 @@ category: alfaiataria-e-uniformes
 secondaryCategories: [tecidos-para-roupas]
 composition: '100% poliéster'
 width: '1,50 m'
-weight: '159 g/m²'
+weight: 'Cerca de 106 g/m²'
 elasticity: 'Sem elasticidade; apenas leve cedência da trama'
 transparency: 'Opaco nas cores médias e escuras; tons claros são semitransparentes'
 touch: 'Macio, liso e fluido'
@@ -19,7 +19,7 @@ uses:
   - 'Vestidos de uniforme'
   - 'Cangas e saídas de praia'
 characteristics:
-  - 'Versão fina e leve do oxford, com a mesma trama em pequenos quadrados'
+  - 'Versão fina e leve do oxford, com a mesma trama em tela de grão miúdo'
   - 'Caimento fluido, com toque macio sobre a pele'
   - 'Amassa pouco e seca muito rápido'
   - 'Cor firme, resistente a sol, cloro e lavagens repetidas'
@@ -45,12 +45,12 @@ related:
   - gabardine
 featured: false
 order: 14
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'A oxfordine tem elastano?'
     answer: 'Não. A oxfordine comum é 100% poliéster e não leva elastano. O nome stretch que alguns fornecedores usam se refere apenas à leve cedência da trama, que dá conforto ao vestir. Para camisas com elasticidade real, prefira uma tricoline com elastano ou uma malha de camisaria.'
   - question: 'Qual a diferença entre oxford e oxfordine?'
-    answer: 'Os dois são tecidos de poliéster com a mesma trama em pequenos quadrados. A diferença está no peso: o oxford fica em torno de 208 g/m² e tem corpo para calças, blazers e coletes, enquanto a oxfordine fica perto de 159 g/m², é mais fina e fluida e serve para camisas, jalecos leves e bermudas.'
+    answer: 'Os dois são tecidos de poliéster com a mesma trama em tela de grão miúdo. A diferença está no peso: o oxford fica em torno de 140 g/m² e tem corpo para calças, blazers e coletes, enquanto a oxfordine fica perto de 106 g/m², é mais fina e fluida e serve para camisas, jalecos leves e bermudas.'
   - question: 'Quantos metros de oxfordine preciso para uma camisa de uniforme?'
     answer: 'Para uma camisa adulta de manga curta, calcule de 1,50 m a 1,70 m na largura de 1,50 m. Manga longa pede de 1,80 m a 2,00 m. Em produções em série, o encaixe de vários tamanhos no mesmo risco reduz o consumo médio por peça; nossa equipe ajuda a estimar a metragem do lote.'
 image: ../../assets/tecidos/oxfordine.jpg
@@ -66,7 +66,7 @@ imageCredit:
 
 ## O que é o tecido oxfordine
 
-A oxfordine é a versão fina e leve do oxford. Tem a mesma base de poliéster e a mesma trama em pequenos quadrados, mas com fios mais finos e gramatura em torno de 159 g/m², o que a deixa fluida e com toque mais macio. Por isso ela é conhecida no mercado como tecido de camisaria.
+A oxfordine é a versão fina e leve do oxford. Tem a mesma base de poliéster e a mesma trama em tela de grão miúdo, mas com fios mais finos e gramatura em torno de 106 g/m², o que a deixa fluida e com toque mais macio. Por isso ela é conhecida no mercado como tecido de camisaria.
 
 Com largura de 1,50 m, é um dos tecidos mais pedidos por confecções que produzem camisas de uniforme em grande quantidade. Alguns fornecedores a chamam de oxfordine stretch, mas o nome se refere à leve cedência da trama, não à presença de elastano. Na Rosolen Têxtil ela é vendida por metro e em cortes maiores para atacado.
 

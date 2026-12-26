@@ -42,7 +42,7 @@ related:
   - blackout
 featured: false
 order: 12
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'O que significa slub no tecido?'
     answer: 'Slub é o nome dado ao fio com engrossamentos irregulares ao longo do comprimento. Quando esse fio é tecido, a superfície ganha pequenas listras e relevos, parecidos com os do linho natural. No oxford slub, o efeito aparece no sentido da largura, dando ao tecido um visual rústico e moderno sem perder a praticidade do poliéster.'
@@ -91,11 +91,11 @@ Para quem quer uma camada leve na frente, o [voil flamê](/tecidos/voil-flame/) 
 | 3,00 m         | 4,50 m                  | 6,00 m              |
 | 4,00 m         | 6,00 m                  | 8,00 m              |
 
-Os valores já incluem folga para bainhas laterais.
+As bainhas laterais consomem poucos centímetros e cabem na folga do franzido.
 
 ## Dicas de costura e confecção
 
-Corte o tecido no sentido da largura e aproveite a ourela nas laterais da cortina. Use agulha universal 90 ou 100, linha de poliéster e ponto reto entre 3 mm e 3,5 mm. A bainha inferior fica melhor com dobra dupla de 8 cm a 10 cm, que dá peso ao painel. Em cortinas com ilhós, aplique entretela firme na barra superior antes de colocar os ilhoses. Como o slub tem direção, mantenha todas as peças no mesmo sentido para que a textura fique uniforme de um painel ao outro.
+Corte o tecido no sentido da largura: os 3,00 m viram a altura da cortina, e as ourelas ficam no topo e na barra, dentro do cabeçote e da bainha. Use agulha universal 90 ou 100, linha de poliéster e ponto reto entre 3 mm e 3,5 mm. A bainha inferior fica melhor com dobra dupla de 8 cm a 10 cm, que dá peso ao painel. Em cortinas com ilhós, aplique entretela firme na barra superior antes de colocar os ilhoses. Como o slub tem direção, mantenha todas as peças no mesmo sentido para que a textura fique uniforme de um painel ao outro.
 
 ## Cuidados e lavagem
 

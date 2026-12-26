@@ -7,7 +7,7 @@ category: forros-e-entretelas
 secondaryCategories: [tecidos-para-decoracao]
 composition: '100% poliéster (malha de microfibra)'
 width: '3,00 m'
-weight: '190 g/m²'
+weight: 'Cerca de 63 g/m²'
 elasticity: 'Leve elasticidade'
 transparency: 'Opaco'
 touch: 'Macio, liso e levemente encorpado'
@@ -16,7 +16,7 @@ uses:
   - 'Forro de blazers, casacos e jaquetas'
   - 'Forro de cortinas de 3,00 m'
   - 'Forro de malhas e peças justas'
-  - 'Capas de almofada e decoração'
+  - 'Forro de capas de almofada e de painéis de decoração'
   - 'Bases de vestidos de festa e de noiva'
 characteristics:
   - 'Largura de 3,00 m, que forra cortinas e saias longas sem emenda'
@@ -45,7 +45,7 @@ related:
   - oxford-para-decoracao
 featured: false
 order: 12
-updatedDate: 2026-10-28
+updatedDate: 2026-12-26
 faq:
   - question: 'Por que o micro forro tem 3,00 m de largura?'
     answer: 'A largura de 3,00 m acompanha os tecidos de cortina, que também vêm nessa medida. Assim a cortina e o forro são cortados pela altura, sem emendas, e sobram poucos retalhos. Na moda, essa largura permite cortar saias longas e godês inteiras e rende mais do que um forro de 1,50 m quando se forra várias peças.'
@@ -64,7 +64,7 @@ imageCredit:
 
 ## O que é o micro forro
 
-O micro forro é uma malha de microfibra de poliéster, leve, opaca e com um toque macio, usada como forro de roupas e de cortinas. A diferença mais visível em relação aos forros comuns é a largura: 3,00 m, a mesma dos tecidos de cortina. Isso permite forrar uma cortina inteira pela altura, sem emendas, e render muito nas peças de moda. Na Rosolen Têxtil o micro forro é vendido por metro, com cerca de 190 g/m².
+O micro forro é uma malha de microfibra de poliéster, leve, opaca e com um toque macio, usada como forro de roupas e de cortinas. A diferença mais visível em relação aos forros comuns é a largura: 3,00 m, a mesma dos tecidos de cortina. Isso permite forrar uma cortina inteira pela altura, sem emendas, e render muito nas peças de moda. Na Rosolen Têxtil o micro forro é vendido por metro, com cerca de 63 g/m².
 
 Mesmo sendo leve, ele tem corpo. Por isso serve tanto para dar sustentação a uma saia quanto para dar peso e privacidade a um voil.
 
@@ -83,7 +83,7 @@ Consulte as cores disponíveis: as mais comuns são branco, off-white, preto e n
 
 Na moda, o micro forro forra **vestidos de malha, saias longas, calças de alfaiataria leve, blazers e casacos**. Em vestidos de festa e de noiva, serve como base opaca para camadas de tule e renda. Em peças justas, substitui o forro plano porque acompanha o corpo.
 
-Na decoração, é o forro de **cortinas de voil, linho e oxford**, dando peso, privacidade e melhor caimento às pregas. Também aparece em capas de almofada, painéis e fundos de festa. Para forrar tecidos planos de modo mais econômico, veja o [forro tafetá bember](/tecidos/tafeta-bember/). Para malhas muito elásticas, a [segunda pele](/tecidos/segunda-pele/) é a opção. Para cortinas, combine o micro forro com o [voil](/tecidos/voil/) ou use o [blackout](/tecidos/blackout/) quando a meta for bloquear a luz.
+Na decoração, é o forro de **cortinas de voil, linho e oxford**, dando peso, privacidade e melhor caimento às pregas. Também forra capas de almofada, painéis e fundos de festa. Para forrar tecidos planos de modo mais econômico, veja o [forro tafetá bember](/tecidos/tafeta-bember/). Para malhas muito elásticas, a [segunda pele](/tecidos/segunda-pele/) é a opção. Para cortinas, combine o micro forro com o [voil](/tecidos/voil/) ou use o [blackout](/tecidos/blackout/) quando a meta for bloquear a luz.
 
 ### Consumo médio de micro forro por projeto
 
@@ -94,7 +94,7 @@ Na decoração, é o forro de **cortinas de voil, linho e oxford**, dando peso, 
 | Vestido midi de malha                                | 1,20 m                               |
 | Saia longa godê                                      | 1,50 m                               |
 | Blazer                                               | 0,90 m                               |
-| Capa de almofada 50 x 50 cm                          | 0,55 m (cinco por largura)           |
+| Forro de capa de almofada 50 x 50 cm                 | 0,55 m (cinco faces na largura)      |
 
 Como a largura é de 3,00 m, muitas peças de moda cabem em metragens menores que as de um forro comum.
 
