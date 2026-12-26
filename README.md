@@ -37,6 +37,7 @@ npm run format     # formata todos os arquivos
 npm run content:check   # valida frontmatter, descrições, slugs e links internos do conteúdo
 npm run images:optimize # redimensiona/comprime as fotos de src/assets (máx. 1600 px, JPEG q80)
 npm run images:link     # vincula fotos de src/assets ao frontmatter (image, imageAlt, imageCredit)
+node scripts/stock-photos.mjs   # busca e baixa fotos do Unsplash (ver "Fotos")
 npm run og              # regenera public/og-default.jpg (foto do hero + logotipo)
 npm run logo            # regenera logo.svg, favicon e ícones a partir da fonte Brush Script MT (C:\Windows\Fonts)
 ```
@@ -45,7 +46,7 @@ npm run logo            # regenera logo.svg, favicon e ícones a partir da fonte
 
 ```
 ├── .github/              # CI, deploy, templates de PR e issue, Dependabot
-├── public/               # arquivos servidos como estão (robots.txt, favicon, CNAME, manifest)
+├── public/               # arquivos servidos como estão (favicon, CNAME, manifest)
 ├── src/
 │   ├── assets/           # imagens otimizadas pelo Astro (tecidos/, categorias/, guia/, hero.jpg)
 │   ├── components/       # header, footer, cards, breadcrumbs, FAQ, CTA, ícones
@@ -61,25 +62,29 @@ npm run logo            # regenera logo.svg, favicon e ícones a partir da fonte
 │   ├── lib/seo.ts        # geradores de schema.org e helpers de URL
 │   ├── lib/content.ts    # consultas às coleções (ordenação, categorias, relacionados)
 │   ├── pages/            # rotas: /, /tecidos/, /tecidos/[slug]/, /categorias/..., /guia/..., etc.
+│   ├── scripts/          # lista de orçamento no navegador (quote.ts, quote-ui.ts)
 │   └── styles/global.css # design tokens, reset e classes utilitárias
-└── astro.config.mjs      # site, trailingSlash, sitemap
+└── astro.config.mjs      # SITE_URL (endereço oficial), trailingSlash, sitemap
 ```
 
 ### Rotas geradas
 
-| Rota                        | Origem                                  |
-| --------------------------- | --------------------------------------- |
-| `/`                         | `src/pages/index.astro`                 |
-| `/tecidos/`                 | catálogo completo com busca             |
-| `/tecidos/<slug>/`          | `src/content/tecidos/<slug>.md`         |
-| `/categorias/`              | lista de categorias                     |
-| `/categorias/<id>/`         | `src/content/categorias/<id>.md`        |
-| `/guia/` e `/guia/<slug>/`  | `src/content/guia/<slug>.md`            |
-| `/sobre/`, `/contato/`      | páginas institucionais                  |
-| `/perguntas-frequentes/`    | FAQ geral (com schema FAQPage)          |
-| `/politica-de-privacidade/` | LGPD                                    |
-| `/creditos-de-imagens/`     | gerada a partir de `image-credits.json` |
-| `/sitemap-index.xml`        | gerado no build                         |
+| Rota                        | Origem                                                                |
+| --------------------------- | --------------------------------------------------------------------- |
+| `/`                         | `src/pages/index.astro`                                               |
+| `/tecidos/`                 | catálogo completo com busca                                           |
+| `/tecidos/<slug>/`          | `src/content/tecidos/<slug>.md`                                       |
+| `/categorias/`              | lista de categorias                                                   |
+| `/categorias/<id>/`         | `src/content/categorias/<id>.md`                                      |
+| `/guia/` e `/guia/<slug>/`  | `src/content/guia/<slug>.md`                                          |
+| `/sobre/`, `/contato/`      | páginas institucionais                                                |
+| `/perguntas-frequentes/`    | FAQ geral (com schema FAQPage)                                        |
+| `/politica-de-privacidade/` | LGPD                                                                  |
+| `/calculadora-de-tecido/`   | calculadora de metragem (cortina, toalha de mesa, roupas)             |
+| `/orcamento/`               | lista de orçamento enviada pelo WhatsApp (`noindex`, fora do sitemap) |
+| `/creditos-de-imagens/`     | gerada a partir de `image-credits.json`                               |
+| `/robots.txt`               | `src/pages/robots.txt.ts` (usa o endereço de `SITE_URL`)              |
+| `/sitemap-index.xml`        | gerado no build                                                       |
 
 ## Como editar o conteúdo
 
@@ -114,6 +119,33 @@ O site aceita fotos próprias da loja (recomendado) ou de bancos de imagens com 
 em uso estão listadas em `src/data/image-credits.json` e exibidas em `/creditos-de-imagens/`. Ao substituir por fotos
 próprias, remova a entrada correspondente do JSON e o campo `imageCredit` do frontmatter.
 
+As fotos ilustrativas vêm do [Unsplash](https://unsplash.com). O script `scripts/stock-photos.mjs` busca
+candidatos, baixa as escolhidas e grava o crédito. A chave da API (Access Key de um app criado em
+unsplash.com/developers) vai só na variável de ambiente `UNSPLASH_KEY`, nunca no repositório:
+
+```bash
+# alvos.json: { "tecidos/linho-puro": ["linen fabric", "linen texture"] }
+UNSPLASH_KEY=... node scripts/stock-photos.mjs cands alvos.json    # gera folhas de contato em .stock-cache/sheets/
+# escolhas.json: { "tecidos/linho-puro": 3 }  (número do candidato na folha)
+UNSPLASH_KEY=... node scripts/stock-photos.mjs fetch escolhas.json # baixa para src/assets e registra o crédito
+npm run images:link                                                # atualiza o frontmatter dos tecidos
+```
+
+O plano gratuito do Unsplash permite 50 requisições por hora; o script espera sozinho quando a cota acaba.
+
+### Gramatura (g/m²)
+
+A ficha técnica usa **gramas por metro quadrado**. Catálogos de atacado costumam informar "GR/ML", gramas por
+**metro linear**: para converter, divida pela largura do tecido em metros (ex.: 280 GR/ML em 1,60 m = 175 g/m²).
+
+### Lista de orçamento e calculadora
+
+- **Lista de orçamento** (`/orcamento/`): o botão "+" dos cards e o formulário da página do tecido guardam os
+  itens no `localStorage` do navegador (`src/scripts/quote.ts`); nada é enviado a servidor. A página monta a
+  mensagem e abre o WhatsApp da loja (`site.whatsapp`).
+- **Calculadora** (`/calculadora-de-tecido/`): as regras de cálculo e a tabela de consumo por peça ficam no
+  próprio arquivo `src/pages/calculadora-de-tecido.astro`.
+
 ## SEO: o que já está feito e o que falta
 
 **Implementado no código**
@@ -122,14 +154,15 @@ próprias, remova a entrada correspondente do JSON e o campo `imageCredit` do fr
 - `title` e `meta description` individuais; Open Graph e Twitter Cards
 - Dados estruturados JSON-LD: `Store`/`LocalBusiness` (NAP, horário, geo, redes sociais), `WebSite`, `BreadcrumbList`,
   `Product` (tecidos), `ItemList` (listagens), `FAQPage` (perguntas), `Article` (guia), `AboutPage`, `ContactPage`
-- `sitemap-index.xml` automático e `robots.txt`
+- `sitemap-index.xml` automático e `robots.txt`, ambos gerados a partir de `SITE_URL`
+- Canonical, sitemap e dados estruturados apontam para o endereço realmente no ar (`SITE_URL` em `astro.config.mjs`)
 - HTML semântico, hierarquia de títulos, `alt` em imagens, links internos entre tecidos, categorias e artigos
 - Imagens otimizadas (WebP, dimensões explícitas, lazy loading), CSS crítico inline, zero JavaScript pesado
 - Página 404 com `noindex`, acessibilidade (skip link, foco visível, contraste, menu acessível)
 
 **Depois de publicar (checklist para a loja)**
 
-1. Cadastrar o site no **Google Search Console** e enviar `https://www.rosolentextil.com.br/sitemap-index.xml`.
+1. Cadastrar o site no **Google Search Console** e enviar o sitemap (`<endereço do site>/sitemap-index.xml`).
 2. Adicionar o site no **Perfil da Empresa no Google** (hoje o perfil não tem website cadastrado) e manter nome,
    endereço e telefone idênticos aos de `src/data/site.ts`.
 3. Colocar o link do site na bio do Instagram e na página do Facebook.
@@ -166,7 +199,12 @@ na raiz `https://rerosolen-png.github.io/`. Com qualquer outro nome o GitHub ser
 
 Com deploy via GitHub Actions, o arquivo `public/CNAME` é só servido como arquivo estático; o domínio precisa ser
 definido nas configurações do Pages (passo 3). Feito isso, `https://rerosolen-png.github.io/` passa a redirecionar
-para o domínio próprio, e os `canonical` e o sitemap, que já usam `www.rosolentextil.com.br`, ficam corretos.
+para o domínio próprio.
+
+6. **Troque o endereço oficial no código:** em `astro.config.mjs`, mude `SITE_URL` para
+   `https://www.rosolentextil.com.br` e publique. Canonical, sitemap, `robots.txt`, Open Graph e dados estruturados
+   passam a usar o domínio próprio. Enquanto o DNS não estiver ativo, `SITE_URL` deve continuar no endereço do
+   GitHub Pages, senão o Google recebe links que não abrem.
 
 Para outro host estático (Netlify, Vercel, Cloudflare Pages): comando de build `npm run build`, pasta `dist`.
 

@@ -33,3 +33,6 @@ Thumbs.db
 
 # claude desktop
 .claude/
+
+# cache local da busca de fotos (scripts/stock-photos.mjs)
+.stock-cache/
