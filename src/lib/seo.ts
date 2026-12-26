@@ -146,13 +146,7 @@ export function productSchema(p: ProductSchemaInput) {
     ...(p.material ? { material: p.material } : {}),
     brand: { '@type': 'Brand', name: site.name },
     additionalProperty,
-    offers: {
-      '@type': 'Offer',
-      availability: 'https://schema.org/InStoreOnly',
-      priceCurrency: 'BRL',
-      areaServed: 'Ribeirão Preto, SP',
-      seller: { '@id': organizationId() },
-    },
+    // Sem `offers`: uma oferta sem preço é marcada como erro pelo Google.
   };
 }
 

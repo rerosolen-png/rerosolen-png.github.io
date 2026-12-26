@@ -5,8 +5,10 @@ import sitemap from '@astrojs/sitemap';
 /**
  * Configuração do Astro.
  *
- * - `site` é obrigatório para gerar URLs canônicas e o sitemap.
- *   Troque pelo domínio definitivo quando ele estiver no ar.
+ * - `site` (constante SITE_URL abaixo) gera as URLs canônicas, o sitemap, o
+ *   robots.txt e os dados estruturados. Ele precisa ser o endereço em que o
+ *   site REALMENTE abre: se apontar para um domínio fora do ar, o Google não
+ *   indexa as páginas.
  * - `trailingSlash: 'always'` + `build.format: 'directory'` geram URLs
  *   estáveis (ex.: /tecidos/tricoline/), evitando conteúdo duplicado.
  * - `compressHTML: true` mantém o espaçamento entre elementos inline
@@ -15,8 +17,18 @@ import sitemap from '@astrojs/sitemap';
  *   (sem requisições ao Google em produção), com fallbacks otimizados
  *   para evitar "pulo" de layout. Ver src/styles/global.css.
  */
+
+/**
+ * Endereço público do site. ÚNICO lugar a alterar na troca de domínio.
+ *
+ * Hoje o site abre em https://rerosolen-png.github.io. Quando o DNS de
+ * rosolentextil.com.br estiver apontado para o GitHub Pages (ver README,
+ * seção "Publicação"), troque para 'https://www.rosolentextil.com.br'.
+ */
+const SITE_URL = 'https://rerosolen-png.github.io';
+
 export default defineConfig({
-  site: 'https://www.rosolentextil.com.br',
+  site: SITE_URL,
   trailingSlash: 'always',
   compressHTML: true,
   build: {
@@ -47,7 +59,7 @@ export default defineConfig({
   ],
   integrations: [
     sitemap({
-      filter: (page) => !page.includes('/404'),
+      filter: (page) => !page.includes('/404') && !page.includes('/orcamento'),
       lastmod: new Date(),
     }),
   ],

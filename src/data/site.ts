@@ -23,8 +23,8 @@ export const site = {
   legalName: 'Rosolen - Comércio de Malhas e Tecidos Ltda',
   cnpj: '08.877.663/0001-09',
   tagline: 'Loja de tecidos em Ribeirão Preto desde 1995',
-  /** Domínio definitivo. Mantenha igual ao `site` do astro.config.mjs. */
-  url: 'https://www.rosolentextil.com.br',
+  /** Endereço público do site, sem barra final. Vem do `site` do astro.config.mjs. */
+  url: (import.meta.env.SITE ?? 'https://rerosolen-png.github.io').replace(/\/$/, ''),
   locale: 'pt_BR',
   description:
     'A Rosolen Têxtil é uma das mais tradicionais lojas de tecidos de Ribeirão Preto. Desde 1995 na Avenida da Saudade, vende tecidos planos e malhas nacionais e importados por metro, no varejo e no atacado para confecções.',
