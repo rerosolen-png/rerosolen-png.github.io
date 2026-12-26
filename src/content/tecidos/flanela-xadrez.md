@@ -57,10 +57,12 @@ faq:
 image: ../../assets/tecidos/flanela-xadrez.jpg
 imageAlt: 'Tecido Flanela Xadrez: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Lisa Zins'
-  source: 'Wikimedia Commons'
-  license: 'CC BY 2.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Flannel_fabric_red.jpg'
+  author: 'Henrik Hjortshøj'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/red-blue-and-black-striped-textile-1VCTjIOnUQA?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@hfranke?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido flanela xadrez

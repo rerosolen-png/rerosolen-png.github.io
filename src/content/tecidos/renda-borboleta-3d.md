@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/renda-borboleta-3d.jpg
 imageAlt: 'Tecido Renda Borboleta 3D: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Joedkins'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 4.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Limerick_lace.jpg'
+  author: 'Emily Irene Photo Co.'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/white-lace-trim-on-wooden-surface-zjtEJ-hE3BA?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@emilyirenephotoco?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido renda borboleta 3D

@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/etamine.jpg
 imageAlt: 'Tecido Etamine para Ponto Cruz: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Changku88'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 4.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Counted_Cross_Stitch_with_Beadwork_on_Black_Aida_Cloth.jpg'
+  author: 'Lisette Harzing'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/a-close-up-of-a-needle-and-a-cross-stitch-pattern-HsV938kchb0?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@liszha?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é a etamine

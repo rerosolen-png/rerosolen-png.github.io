@@ -57,10 +57,12 @@ faq:
 image: ../../assets/tecidos/couro-ecologico.jpg
 imageAlt: 'Tecido Couro Ecológico (Sintético): foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Tuanvn291089'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 3.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Synthetic_Leather.jpg'
+  author: 'Kelly Sikkema'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/selective-focus-of-photography-of-assorted-color-of-leather-qATevUkntlo?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@kellysikkema?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido couro ecológico

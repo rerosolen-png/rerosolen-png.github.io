@@ -55,10 +55,12 @@ faq:
 image: ../../assets/tecidos/viscose-lisa.jpg
 imageAlt: 'Tecido Viscose Lisa (Popeline de Viscose): foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Arkirkland'
-  source: 'Wikimedia Commons'
-  license: 'CC0 1.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Rayon_sample.jpg'
+  author: 'Ekaterina Grosheva'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/green-and-blue-bath-towels-c6D1r0ail8o?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@kitkat93?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido viscose lisa

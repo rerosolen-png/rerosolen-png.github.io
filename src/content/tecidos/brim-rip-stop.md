@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/brim-rip-stop.jpg
 imageAlt: 'Tecido Brim Rip Stop: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'MAx 92'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 3.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Rip-stop_NYCO.jpg'
+  author: 'Thomas Lipke'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/red-textile-CXNLFnbhsS4?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@t_lipke?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido brim rip stop

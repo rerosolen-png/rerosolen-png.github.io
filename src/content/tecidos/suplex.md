@@ -57,10 +57,12 @@ faq:
 image: ../../assets/tecidos/suplex.jpg
 imageAlt: 'Tecido Suplex: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Svillarreal18'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 4.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Carvico-Matte-Nylon-Lycra-Fabric-Coccinella-Red-Italian-Stretch-Fabric-For-Swimwear-Solid-Stone-Fabrics-Inc..jpg'
+  author: 'Austin'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/mannequins-display-colorful-leggings-and-athletic-wear-Ydr3DI9U4o4?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@austin_7792?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é a malha suplex

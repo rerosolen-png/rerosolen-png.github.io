@@ -57,11 +57,11 @@ faq:
 image: ../../assets/tecidos/segunda-pele.jpg
 imageAlt: 'Tecido Crepe Segunda Pele (Forro de Malha): foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Divazus Fabric Store'
+  author: 'Pawel Czerwinski'
   source: 'Unsplash'
   license: 'Unsplash License'
-  url: 'https://unsplash.com/photos/white-braille-paper-on-black-textile-Ko3p-x7ulF0?utm_source=rosolen_textil&utm_medium=referral'
-  authorUrl: 'https://unsplash.com/@divazus?utm_source=rosolen_textil&utm_medium=referral'
+  url: 'https://unsplash.com/photos/a-close-up-of-a-wall-with-a-white-background-q1s75bvggOw?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@pawel_czerwinski?utm_source=rosolen_textil&utm_medium=referral'
   sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 

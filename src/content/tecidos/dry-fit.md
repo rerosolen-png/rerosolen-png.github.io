@@ -57,10 +57,12 @@ faq:
 image: ../../assets/tecidos/dry-fit.jpg
 imageAlt: 'Tecido Dry Fit: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Elkagye'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 3.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Spacer_fabric_2.JPG'
+  author: 'Bernd 📷 Dittrich'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/a-bunch-of-shirts-are-hanging-on-a-rack-94Tvp4AhlUU?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@hdbernd?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é a malha dry fit

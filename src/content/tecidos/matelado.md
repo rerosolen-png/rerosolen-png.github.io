@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/matelado.jpg
 imageAlt: 'Tecido Tecido Matelassê (Matelado): foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'YellowstoneNPS'
-  source: 'Wikimedia Commons'
-  license: 'Public Domain'
-  url: 'https://commons.wikimedia.org/wiki/File:YELL_66710-_quilted_wall_hanging_(2)_(51691469336).jpg'
+  author: 'Costa Live'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/close-up-of-a-white-quilted-mattress-pattern-l8GNbzFQCPo?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@vendedorescostalive?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido matelassê

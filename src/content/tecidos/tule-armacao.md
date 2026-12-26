@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/tule-armacao.jpg
 imageAlt: 'Tecido Tule de Armação 2,80 m: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Tranquil Garden'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 4.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Tulle_petticoat2.jpg'
+  author: 'Christina Miller'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/a-tiara-is-sitting-on-a-black-cloth-GZOeYYTsTXE?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@pinto45?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido tule de armação

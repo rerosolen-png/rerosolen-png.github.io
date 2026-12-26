@@ -57,10 +57,12 @@ faq:
 image: ../../assets/tecidos/veludo-cristal.jpg
 imageAlt: 'Tecido Veludo Cristal (Malha): foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Shiva Theerthagiri'
-  source: 'Wikimedia Commons'
-  license: 'CC BY 4.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Velvet_fabric.jpg'
+  author: 'Kássia Melo'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/red-textile-in-close-up-photography-MuUwn0geeec?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@kassiamelox?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é a malha veludo cristal

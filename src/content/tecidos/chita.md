@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/chita.jpg
 imageAlt: 'Tecido Chita Estampada: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Unknown artist Unknown artist'
-  source: 'Wikimedia Commons'
-  license: 'Public Domain'
-  url: 'https://commons.wikimedia.org/wiki/File:Chintz_(India),_1770s_(CH_18481799).jpg'
+  author: 'Smithsonian'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/vintage-floral-pattern-with-colorful-flowers-and-green-leaves-9etWBz7jk98?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@smithsonian?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido chita estampada

@@ -55,10 +55,12 @@ faq:
 image: ../../assets/tecidos/viscolinho-com-elastano.jpg
 imageAlt: 'Tecido Viscolinho com Elastano: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Museum Rotterdam'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 3.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Close_up_of_rayon_fabric_from_Blauwe_japon_zonder_mouw.JPG'
+  author: 'engin akyurt'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/a-close-up-of-a-gray-fabric-texture-SWy0WAO12P8?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@enginakyurt?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido viscolinho com elastano

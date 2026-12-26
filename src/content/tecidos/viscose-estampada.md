@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/viscose-estampada.jpg
 imageAlt: 'Tecido Viscose Estampada: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'TrudiJ'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 4.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Rayon_challis_fabric.jpg'
+  author: 'The New York Public Library'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/a-repeating-pattern-of-small-orange-flowers-and-green-leaves-dxnE2ucf3BI?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@nypl?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido viscose estampada

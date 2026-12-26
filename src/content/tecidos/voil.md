@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/voil.jpg
 imageAlt: 'Tecido Voil para Cortina (3,00 m): foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Gunilla G from Örnsköldsvik, Sweden'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 2.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Skir_(Explore_2015-10-25)_-_Flickr_-_nillamaria.jpg'
+  author: 'EZcurtain Life'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/a-bright-minimalistic-living-room-with-white-decor-eSX7cwR5Co0?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@ezcurtainlife?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido voil

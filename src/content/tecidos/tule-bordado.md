@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/tule-bordado.jpg
 imageAlt: 'Tecido Tule Bordado com Lantejoulas: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Rhododendrites'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 4.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Jun_Takahashi_dress_for_Undercover_(51493).jpg'
+  author: 'Karina Syrotiuk'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/a-close-up-of-a-window-with-white-lace-on-it-jkDLR86Pw28?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@karinasyrotiuk?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido tule bordado com lantejoulas

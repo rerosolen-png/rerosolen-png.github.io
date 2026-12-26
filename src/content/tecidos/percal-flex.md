@@ -55,10 +55,12 @@ faq:
 image: ../../assets/tecidos/percal-flex.jpg
 imageAlt: 'Tecido Percal Flex (Microfibra): foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Polyesterchen'
-  source: 'Wikimedia Commons'
-  license: 'Public Domain'
-  url: 'https://commons.wikimedia.org/wiki/File:Microfibre_cloth.jpg'
+  author: 'Susan Wilkinson'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/white-bed-linen-near-green-plant-gSOdp7YlgNQ?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@susan_wilkinson?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido percal flex

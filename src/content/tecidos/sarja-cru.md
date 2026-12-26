@@ -57,10 +57,12 @@ faq:
 image: ../../assets/tecidos/sarja-cru.jpg
 imageAlt: 'Tecido Sarja de Algodão Cru: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Olgierd Rudak'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 4.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Undyed_denim_cotton_broken_twill.jpg'
+  author: 'Ashes Sitoula'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/rough-tightly-woven-natural-fabric-texture-k9gLfaJq60Y?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@awesome?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido sarja de algodão cru

@@ -57,10 +57,12 @@ faq:
 image: ../../assets/tecidos/malha-canelada.jpg
 imageAlt: 'Tecido Malha Canelada (Cotelê): foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'RAJIVVASUDEV'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 4.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Ottoman_rib.jpg'
+  author: 'Divazus Fabric Store'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/a-close-up-view-of-a-purple-fabric-S5IMPA4CrGg?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@divazus?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é a malha canelada

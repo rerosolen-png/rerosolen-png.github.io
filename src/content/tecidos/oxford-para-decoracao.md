@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/oxford-para-decoracao.jpg
 imageAlt: 'Tecido Oxford 3,00 m para Decoração: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Thegreatmutata'
-  source: 'Wikimedia Commons'
-  license: 'CC0 1.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Fabric_swatches.jpg'
+  author: 'Katsia Jazwinska'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/round-white-plate-Xj-VeQinDcU?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@katsiajazwinska?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido oxford 3,00 m para decoração

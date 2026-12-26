@@ -54,10 +54,12 @@ faq:
 image: ../../assets/tecidos/boucle.jpg
 imageAlt: 'Tecido Bouclê para Estofado: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'PKM'
-  source: 'Wikimedia Commons'
-  license: 'Public Domain'
-  url: 'https://commons.wikimedia.org/wiki/File:Boucle_fabric.jpg'
+  author: 'FrontRowSociety_net Andreas Conrad'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/olive-green-armchair-with-round-pillow-W5KcfhkMuyY?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@frontrowsociety_net?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido bouclê para estofado

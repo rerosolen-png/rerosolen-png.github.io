@@ -57,10 +57,12 @@ faq:
 image: ../../assets/tecidos/tule.jpg
 imageAlt: 'Tecido Tule por Metro (1,20 m e 2,40 m): foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'The wub'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 4.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Tutu_worn_by_Darcey_Bussell_in_Sylvia,_2004.jpg'
+  author: 'K O'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/a-close-up-of-a-bed-with-a-blanket-on-top-of-it-5ZcFNxtPKOA?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@lkon31?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido tule

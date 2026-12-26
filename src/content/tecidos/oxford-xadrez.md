@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/oxford-xadrez.jpg
 imageAlt: 'Tecido Oxford Xadrez para Toalha de Mesa: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Kent Wang'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 2.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Greengingham.jpg'
+  author: 'Meg'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/red-and-white-checkered-fabric-pattern-Qk9P5enO8T4?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@megindoors?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido oxford xadrez

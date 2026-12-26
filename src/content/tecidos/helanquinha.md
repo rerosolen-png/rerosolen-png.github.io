@@ -57,10 +57,12 @@ faq:
 image: ../../assets/tecidos/helanquinha.jpg
 imageAlt: 'Tecido Helanquinha (Helanca Light): foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'BlueThunderTechnologies'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 4.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Detail_of_Polyester_Knit_Cleanroom_Wipe.jpg'
+  author: 'Mnz'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/piled-of-black-gray-and-brown-clothes-AIE1_Kp5Zp4?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@mnzoutfits?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é a malha helanquinha

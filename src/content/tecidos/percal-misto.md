@@ -54,10 +54,12 @@ faq:
 image: ../../assets/tecidos/percal-misto.jpg
 imageAlt: 'Tecido Percal Misto 150 Fios: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Liz Lawley'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 2.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Bed_in_Seattle_hotel.jpg'
+  author: 'Cassidy Dickens'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/white-textile-cOAlCJeI7PY?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@blueriverstudio?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido percal misto 150 fios

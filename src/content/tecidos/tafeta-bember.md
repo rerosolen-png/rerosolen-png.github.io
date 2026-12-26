@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/tafeta-bember.jpg
 imageAlt: 'Tecido Forro Tafetá (Bember): foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Smriti tripathi'
-  source: 'Wikimedia Commons'
-  license: 'CC BY 3.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Indian-dupioni-silk-fabrics.JPG'
+  author: 'Background Foto Pixell Design'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/pink-textile-in-close-up-photography-nWffdi6XP-0?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@pixelldesign?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o forro tafetá bember

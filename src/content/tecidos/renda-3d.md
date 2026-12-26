@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/renda-3d.jpg
 imageAlt: 'Tecido Renda 3D: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Cleveland Museum of Art'
-  source: 'Wikimedia Commons'
-  license: 'CC0 1.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Unknown_artist_-_Machine_Lace_(Embroidered_Net)_Fragment_-_1919.774_-_Cleveland_Museum_of_Art.jpg'
+  author: 'Anita Austvika'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/delicate-white-lace-fabric-on-a-pale-pink-background-jy4PCHflqzM?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@anitaaustvika?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido renda 3D

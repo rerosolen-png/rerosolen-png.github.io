@@ -57,10 +57,12 @@ faq:
 image: ../../assets/tecidos/poliviscose.jpg
 imageAlt: 'Tecido Poliviscose (Alfaiataria para Ternos): foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Very Quiet'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 2.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Tweed_(3510266081).jpg'
+  author: 'Yasamine June'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/a-close-up-of-a-metal-object-on-a-table-Vxuk3rhzVxc?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@yasamine?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido poliviscose

@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/linho-rustico-poliester.jpg
 imageAlt: 'Tecido Linho Rústico de Poliéster: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Budlee Fabrics'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 2.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Three_Linens_(3468431784).jpg'
+  author: 'Rita K'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/a-close-up-of-three-different-colored-shirts-wRs63UMh2_4?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@margarita30?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido linho rústico de poliéster

@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/cetim-com-elastano.jpg
 imageAlt: 'Tecido Cetim com Elastano: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Jwrusa & Kjoonlee'
-  source: 'Wikimedia Commons'
-  license: 'Public Domain'
-  url: 'https://commons.wikimedia.org/wiki/File:Satin_bedding.jpg'
+  author: 'Alexander X.'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/dark-blue-fabric-with-soft-light-reflections-RwCfqz27ets?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@23exe?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido cetim com elastano

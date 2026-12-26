@@ -57,10 +57,12 @@ faq:
 image: ../../assets/tecidos/sherpa.jpg
 imageAlt: 'Tecido Sherpa (Pelo de Carneiro Sintético): foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Rico Cilliers (Processing) colormass (Photography)'
-  source: 'Wikimedia Commons'
-  license: 'CC0 1.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Curly_teddy_natural_diff_10k_(Rico_Cilliers_and_colormass_via_Poly_Haven).jpg'
+  author: 'Elijah Pilchard'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/close-up-texture-of-fluffy-white-sheep-wool-bPyV1Z-FP_8?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@elijahp?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido sherpa

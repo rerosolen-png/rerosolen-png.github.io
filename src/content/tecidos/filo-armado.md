@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/filo-armado.jpg
 imageAlt: 'Tecido Filó Armado: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Shiva Theerthagiri'
-  source: 'Wikimedia Commons'
-  license: 'CC BY 4.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Net_fabric.jpg'
+  author: 'Haley Parson'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/a-pair-of-shoes-sitting-on-top-of-a-bed-Gca2XY1xqQM?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@haleyparson?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido filó armado

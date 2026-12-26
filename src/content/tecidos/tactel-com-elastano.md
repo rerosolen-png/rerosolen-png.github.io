@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/tactel-com-elastano.jpg
 imageAlt: 'Tecido Tactel com Elastano: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Bearas'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 4.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Stretching_Polyester.JPG'
+  author: 'Daniel Hooper 🌊'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/red-textile-on-white-plastic-chair-KcgtdQMLV0U?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@dantakesphotos?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido tactel com elastano

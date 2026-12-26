@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/pano-de-prato.jpg
 imageAlt: 'Tecido Pano de Prato por Metro: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Dorian Wallender from Lake Havasu City, Arizona, USA'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 2.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Dish_Towel_(5289516726).jpg'
+  author: 'Debby Hudson'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/a-bowl-of-blueberries-on-a-blue-and-white-towel-6zVJHII3838?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@hudsoncrafted?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o pano de prato por metro

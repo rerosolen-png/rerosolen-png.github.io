@@ -55,10 +55,12 @@ faq:
 image: ../../assets/tecidos/suede.jpg
 imageAlt: 'Tecido Suede para Estofado: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Isokivi'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 3.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Blue_velvet.jpg'
+  author: 'Vik Shen'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/brown-textile-in-close-up-photography-2EpzEKwKPpo?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@vxhen?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido suede para estofado

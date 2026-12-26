@@ -210,36 +210,44 @@
     "url": "https://unsplash.com/photos/red-and-white-checkered-textile-tTM1K94ZzhE?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/tricoline-estampado": {
-    "title": "Late 1960s cotton print fabric",
-    "author": "Downtowngal",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Late_1960s_cotton_print_fabric.jpg"
+    "title": "Fragment (Furnishing Fabric)Date: 1775/1800 Artist: France https://www.artic.edu/artworks/196517/fragment-furnishing-fabric",
+    "author": "Art Institute of Chicago",
+    "authorUrl": "https://unsplash.com/@artchicago?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-floral-pattern-on-a-white-background-H7txC9o3a_o?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/tricoline-com-elastano": {
-    "title": "Pink Woven Cotton Silk Fabric Texture Free Creative Commons (6962346249)",
-    "author": "Pink Sherbet Photography from Utah, USA",
-    "source": "Wikimedia Commons",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Pink_Woven_Cotton_Silk_Fabric_Texture_Free_Creative_Commons_(6962346249).jpg"
+    "title": "abstract fabric texture",
+    "author": "engin akyurt",
+    "authorUrl": "https://unsplash.com/@enginakyurt?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/white-textile-in-close-up-photography-SpIg9HoZjPE?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/viscose-estampada": {
-    "title": "Rayon challis fabric",
-    "author": "TrudiJ",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Rayon_challis_fabric.jpg"
+    "title": "The Miriam and Ira D. Wallach Division of Art, Prints and Photographs: Art & Architecture Collection, The New York Public Library. \"Geranium sauvage\" The New York Public Library Digital Collections. 1896. https://digitalcollections.nypl.org/items/510d47da-3bbf-a3d9-e040-e00a18064a99",
+    "author": "The New York Public Library",
+    "authorUrl": "https://unsplash.com/@nypl?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-repeating-pattern-of-small-orange-flowers-and-green-leaves-dxnE2ucf3BI?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/viscose-lisa": {
-    "title": "Rayon sample",
-    "author": "Arkirkland",
-    "source": "Wikimedia Commons",
-    "license": "CC0 1.0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "url": "https://commons.wikimedia.org/wiki/File:Rayon_sample.jpg"
+    "title": "green and blue bath towels",
+    "author": "Ekaterina Grosheva",
+    "authorUrl": "https://unsplash.com/@kitkat93?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/green-and-blue-bath-towels-c6D1r0ail8o?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/viscolinho": {
     "title": "Grid | Blender 3D",
@@ -262,12 +270,14 @@
     "url": "https://unsplash.com/photos/a-close-up-of-a-blue-and-purple-fabric-6EdxYTq8LTM?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/viscolinho-com-elastano": {
-    "title": "Close up of rayon fabric from Blauwe japon zonder mouw",
-    "author": "Museum Rotterdam",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Close_up_of_rayon_fabric_from_Blauwe_japon_zonder_mouw.JPG"
+    "title": "Green fabric texture",
+    "author": "engin akyurt",
+    "authorUrl": "https://unsplash.com/@enginakyurt?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-close-up-of-a-gray-fabric-texture-SWy0WAO12P8?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/viscose-sarjada": {
     "title": "Blue folds of knitted fabric",
@@ -290,12 +300,14 @@
     "url": "https://unsplash.com/photos/a-close-up-of-a-piece-of-cloth-kwepwyvPWmM?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/linho-misto": {
-    "title": "Chambray fabric",
-    "author": "Enby",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Chambray_fabric.jpg"
+    "title": "grey linen",
+    "author": "Luca Laurence",
+    "authorUrl": "https://unsplash.com/@luca_tism?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/grey-linen-FseXc3OsIic?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/linho-com-elastano": {
     "title": "Close-up of beige textured fabric folded into a swirl",
@@ -308,12 +320,14 @@
     "url": "https://unsplash.com/photos/close-up-of-beige-textured-fabric-folded-into-a-swirl-qUWPSUiw1rU?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/linho-rustico-poliester": {
-    "title": "Three Linens (3468431784)",
-    "author": "Budlee Fabrics",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Three_Linens_(3468431784).jpg"
+    "title": "Handmade in the Linen World",
+    "author": "Rita K",
+    "authorUrl": "https://unsplash.com/@margarita30?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-close-up-of-three-different-colored-shirts-wRs63UMh2_4?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/chiffon": {
     "title": "39115 OneYard Soft and Lightweight Chiffon Material for Making Dresses and Skirts.",
@@ -336,20 +350,24 @@
     "url": "https://unsplash.com/photos/elegant-black-sheer-fabric-flowing-in-abstract-waves-T-riN4H9Z4U?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/crepe-georgette": {
-    "title": "Crepe georgette (Rico Cilliers and colormass via Poly Haven)",
-    "author": "Rico Cilliers (Processing) colormass (Photography)",
-    "source": "Wikimedia Commons",
-    "license": "CC0 1.0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "url": "https://commons.wikimedia.org/wiki/File:Crepe_georgette_(Rico_Cilliers_and_colormass_via_Poly_Haven).webp"
+    "title": "Yellow Crepe fabric ( toasted yellow, mustard yellow), lightweight and thin. Ideal for making blouses, scarves, dresses and fabric skirts. - @divazus",
+    "author": "Divazus Fabric Store",
+    "authorUrl": "https://unsplash.com/@divazus?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/brown-textile-in-close-up-photography-Qe0txR7VKUU?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/crepe-salina": {
-    "title": "Clay - Crepe Georgette (Rico Cilliers and colormass via Poly Haven)",
-    "author": "Rico Cilliers (Processing) colormass (Photography)",
-    "source": "Wikimedia Commons",
-    "license": "CC0 1.0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "url": "https://commons.wikimedia.org/wiki/File:Clay_-_Crepe_Georgette_(Rico_Cilliers_and_colormass_via_Poly_Haven).webp"
+    "title": "fabric texture",
+    "author": "engin akyurt",
+    "authorUrl": "https://unsplash.com/@enginakyurt?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/brown-textile-in-close-up-image-BvWPWDv4Ob0?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/duna-air-flow": {
     "title": "divazus,fabric,fabrics",
@@ -362,12 +380,14 @@
     "url": "https://unsplash.com/photos/blue-textile-in-close-up-image-3_B71cMNLW8?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/tencel-denim": {
-    "title": "Blue Denim Fabric Texture Free Creative Commons (6816223272)",
-    "author": "Pink Sherbet Photography from Utah, USA",
-    "source": "Wikimedia Commons",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Blue_Denim_Fabric_Texture_Free_Creative_Commons_(6816223272).jpg"
+    "title": "blue textile on white textile",
+    "author": "CHUTTERSNAP",
+    "authorUrl": "https://unsplash.com/@chuttersnap?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/blue-textile-on-white-textile-reA-vD9KHwg?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/laise": {
     "title": "divazus,fabric,fabrics",
@@ -390,12 +410,14 @@
     "url": "https://unsplash.com/photos/a-red-cloth-textured-with-a-pattern-uZ82-B7fC8o?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/couro-ecologico": {
-    "title": "Synthetic Leather",
-    "author": "Tuanvn291089",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Synthetic_Leather.jpg"
+    "title": "sheets of leather fabric",
+    "author": "Kelly Sikkema",
+    "authorUrl": "https://unsplash.com/@kellysikkema?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/selective-focus-of-photography-of-assorted-color-of-leather-qATevUkntlo?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/oxford": {
     "title": "Macro photograph of a light-coloured woven fabric showing a dense, regular weave and clearly defined fibres. The neutral tones and repeating textile structure make this material texture useful for fashion, upholstery, product design, digital backgrounds, and textile research.",
@@ -408,12 +430,14 @@
     "url": "https://unsplash.com/photos/woven-off-white-canvas-fabric-texture-EQpm2Xrx6mA?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/oxford-melange": {
-    "title": "Jersey melange diff 8k (Rico Cilliers and colormass via Poly Haven)",
-    "author": "Rico Cilliers (Processing) colormass (Photography)",
-    "source": "Wikimedia Commons",
-    "license": "CC0 1.0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "url": "https://commons.wikimedia.org/wiki/File:Jersey_melange_diff_8k_(Rico_Cilliers_and_colormass_via_Poly_Haven).jpg"
+    "title": "fabric texture close up",
+    "author": "engin akyurt",
+    "authorUrl": "https://unsplash.com/@enginakyurt?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-close-up-of-a-gray-carpet-with-a-pattern-f7vnKLcKMO0?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/oxfordine": {
     "title": "fabric texture",
@@ -436,12 +460,14 @@
     "url": "https://unsplash.com/photos/white-and-purple-button-up-shirt-kY8hmUQV9Ek?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/crepe-acetinado": {
-    "title": "Crepe satin (Rico Cilliers and colormass via Poly Haven)",
-    "author": "Rico Cilliers (Processing) colormass (Photography)",
-    "source": "Wikimedia Commons",
-    "license": "CC0 1.0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "url": "https://commons.wikimedia.org/wiki/File:Crepe_satin_(Rico_Cilliers_and_colormass_via_Poly_Haven).webp"
+    "title": "Fabric #6",
+    "author": "Julissa Santana",
+    "authorUrl": "https://unsplash.com/@julissasantana?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/red-textile-on-white-textile-Im8ms9HJLd0?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/crepe-alfaiataria": {
     "title": "A tailor cutting luxury cloth for a suit. Cloth by Pepper Lee. Please credit https://pepperlee.co.uk/ when using this image.",
@@ -464,36 +490,44 @@
     "url": "https://unsplash.com/photos/colorful-linen-fabric-folds-B5mBJSvtgx8?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/prada": {
-    "title": "Polyester Shirt, close-up",
-    "author": "Damieng at en.wikipedia",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "url": "https://commons.wikimedia.org/wiki/File:Polyester_Shirt,_close-up.jpg"
+    "title": "A close-up of a red blazer pocket flap with visible fabric texture",
+    "author": "Connie de Vries",
+    "authorUrl": "https://unsplash.com/@conniedevries?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/red-blazer-pocket-flap-texture-VacwS3N1Sj4?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/gabardine": {
-    "title": "قماش جبردين(التويل)",
-    "author": "Elshimma",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:%D9%82%D9%85%D8%A7%D8%B4_%D8%AC%D8%A8%D8%B1%D8%AF%D9%8A%D9%86(%D8%A7%D9%84%D8%AA%D9%88%D9%8A%D9%84).jpg"
+    "title": "blue and white knit textile",
+    "author": "Marcus Urbenz",
+    "authorUrl": "https://unsplash.com/@marcusurbenz?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/blue-and-white-knit-textile-TswHJKSA5X8?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/poliviscose": {
-    "title": "Tweed (3510266081)",
-    "author": "Very Quiet",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Tweed_(3510266081).jpg"
+    "title": "a close up of a metal object on a table",
+    "author": "Yasamine June",
+    "authorUrl": "https://unsplash.com/@yasamine?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-close-up-of-a-metal-object-on-a-table-Vxuk3rhzVxc?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/zibeline": {
-    "title": "Zibeline 1",
-    "author": "starší než 70 let",
-    "source": "Wikimedia Commons",
-    "license": "CC0 1.0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "url": "https://commons.wikimedia.org/wiki/File:Zibeline_1.png"
+    "title": "Background Foto Kain Saten Krem",
+    "author": "Background Foto Pixell Design",
+    "authorUrl": "https://unsplash.com/@pixelldesign?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/white-textile-on-brown-wooden-table-Pote_eoJk4M?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/jeans": {
     "title": "a stack of jeans sitting on top of each other",
@@ -506,20 +540,24 @@
     "url": "https://unsplash.com/photos/a-stack-of-jeans-sitting-on-top-of-each-other-aWLTXw6kbDw?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/sarja-com-elastano": {
-    "title": "Clay - Denim Fabric 04 (Rico Cilliers and colormass via Poly Haven)",
-    "author": "Rico Cilliers (Processing) colormass (Photography)",
-    "source": "Wikimedia Commons",
-    "license": "CC0 1.0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "url": "https://commons.wikimedia.org/wiki/File:Clay_-_Denim_Fabric_04_(Rico_Cilliers_and_colormass_via_Poly_Haven).webp"
+    "title": "Divazus",
+    "author": "Divazus Fabric Store",
+    "authorUrl": "https://unsplash.com/@divazus?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-close-up-view-of-a-white-fabric-GmphHBlvz8Y?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/brim": {
-    "title": "Broken twill denim Wrangler 13MWZ jeans (2026-01-21)",
-    "author": "Olgierd Rudak",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Broken_twill_denim_Wrangler_13MWZ_jeans_(2026-01-21).jpg"
+    "title": "A close up view of a gray fabric",
+    "author": "Akshay Krishna",
+    "authorUrl": "https://unsplash.com/@qwertyxframes?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-close-up-view-of-a-gray-fabric-MV6Nh2bdDb0?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/brim-misto": {
     "title": "brown fabric texture close up",
@@ -532,36 +570,44 @@
     "url": "https://unsplash.com/photos/brown-textile-in-close-up-image-epgqiRNfNHw?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/brim-rip-stop": {
-    "title": "Rip-stop NYCO",
-    "author": "MAx 92",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Rip-stop_NYCO.jpg"
+    "title": "red textile",
+    "author": "Thomas Lipke",
+    "authorUrl": "https://unsplash.com/@t_lipke?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/red-textile-CXNLFnbhsS4?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/sarja-cru": {
-    "title": "Undyed denim cotton broken twill",
-    "author": "Olgierd Rudak",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Undyed_denim_cotton_broken_twill.jpg"
+    "title": "Rough, tightly woven natural fabric texture",
+    "author": "Ashes Sitoula",
+    "authorUrl": "https://unsplash.com/@awesome?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/rough-tightly-woven-natural-fabric-texture-k9gLfaJq60Y?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/cetim-charmousse": {
-    "title": "Clay - Crepe Satin (Rico Cilliers and colormass via Poly Haven)",
-    "author": "Rico Cilliers (Processing) colormass (Photography)",
-    "source": "Wikimedia Commons",
-    "license": "CC0 1.0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "url": "https://commons.wikimedia.org/wiki/File:Clay_-_Crepe_Satin_(Rico_Cilliers_and_colormass_via_Poly_Haven).webp"
+    "title": "Soft, flowing, light beige fabric with elegant folds",
+    "author": "Yogesh Rawat",
+    "authorUrl": "https://unsplash.com/@yogeshrawat?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/soft-flowing-light-beige-fabric-with-elegant-folds-rlgP8-W-PeM?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/cetim-com-elastano": {
-    "title": "Satin bedding",
-    "author": "Jwrusa & Kjoonlee",
-    "source": "Wikimedia Commons",
-    "license": "Public Domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "url": "https://commons.wikimedia.org/wiki/File:Satin_bedding.jpg"
+    "title": "Dark blue fabric with soft light reflections",
+    "author": "Alexander X.",
+    "authorUrl": "https://unsplash.com/@23exe?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/dark-blue-fabric-with-soft-light-reflections-RwCfqz27ets?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/cetim-bucol": {
     "title": "Blue silk fabric background",
@@ -574,68 +620,84 @@
     "url": "https://unsplash.com/photos/a-close-up-view-of-a-teal-colored-fabric-dQO-3ud96rQ?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/organza-cristal": {
-    "title": "Organza skirt 2",
-    "author": "Own work / rmkoske",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Organza_skirt_2.jpg"
+    "title": "Layers of translucent purple fabric draped in soft folds with light shining through",
+    "author": "YiChuan Li",
+    "authorUrl": "https://unsplash.com/@liyichuan?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/purple-fabric-draped-in-soft-folds-LsHxmhQsU1E?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/tule": {
-    "title": "Tutu worn by Darcey Bussell in Sylvia, 2004",
-    "author": "The wub",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Tutu_worn_by_Darcey_Bussell_in_Sylvia,_2004.jpg"
+    "title": "a close up of a bed with a blanket on top of it",
+    "author": "K O",
+    "authorUrl": "https://unsplash.com/@lkon31?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-close-up-of-a-bed-with-a-blanket-on-top-of-it-5ZcFNxtPKOA?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/tule-armacao": {
-    "title": "Tulle petticoat2",
-    "author": "Tranquil Garden",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Tulle_petticoat2.jpg"
+    "title": "a tiara is sitting on a black cloth",
+    "author": "Christina Miller",
+    "authorUrl": "https://unsplash.com/@pinto45?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-tiara-is-sitting-on-a-black-cloth-GZOeYYTsTXE?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/filo-armado": {
-    "title": "Net fabric",
-    "author": "Shiva Theerthagiri",
-    "source": "Wikimedia Commons",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Net_fabric.jpg"
+    "title": "a pair of shoes sitting on top of a bed",
+    "author": "Haley Parson",
+    "authorUrl": "https://unsplash.com/@haleyparson?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-pair-of-shoes-sitting-on-top-of-a-bed-Gca2XY1xqQM?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/tule-glitter": {
-    "title": "Silver Sequins on Lace-5204797042",
-    "author": "Sherrie Thai",
-    "source": "Wikimedia Commons",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Silver_Sequins_on_Lace-5204797042.jpg"
+    "title": "a close up of a spider",
+    "author": "MARIOLA GROBELSKA",
+    "authorUrl": "https://unsplash.com/@mariolagr?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-close-up-of-a-spider-cvaC596ALdM?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/tule-bordado": {
-    "title": "Jun Takahashi dress for Undercover (51493)",
-    "author": "Rhododendrites",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Jun_Takahashi_dress_for_Undercover_(51493).jpg"
+    "title": "A close up of a window with white lace on it",
+    "author": "Karina Syrotiuk",
+    "authorUrl": "https://unsplash.com/@karinasyrotiuk?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-close-up-of-a-window-with-white-lace-on-it-jkDLR86Pw28?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/night-glitter": {
-    "title": "Sequins macro",
-    "author": "liz west",
-    "source": "Wikimedia Commons",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Sequins_macro.jpg"
+    "title": "Floating Stars",
+    "author": "Tim Mossholder",
+    "authorUrl": "https://unsplash.com/@timmossholder?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-close-up-of-rain-drops-on-a-black-surface-9oJ0U0nh-lI?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/paete": {
-    "title": "Silver Sequins on Black Fabric-5302017268",
-    "author": "Sherrie Thai",
-    "source": "Wikimedia Commons",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Silver_Sequins_on_Black_Fabric-5302017268.jpg"
+    "title": "Divazus Fabrics",
+    "author": "Divazus Fabric Store",
+    "authorUrl": "https://unsplash.com/@divazus?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-close-up-of-a-piece-of-cloth-xLFIUdzgsm8?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/paete-spangle": {
     "title": "a close up of a mosaic tile wall",
@@ -668,20 +730,24 @@
     "url": "https://unsplash.com/photos/a-close-up-view-of-a-gold-cloth-TQKxlJ6Gl3o?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/palha-de-seda": {
-    "title": "Fukui Habutae Silk",
-    "author": "UFringo",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Fukui_Habutae_Silk.jpg"
+    "title": "Fabric #1",
+    "author": "Julissa Santana",
+    "authorUrl": "https://unsplash.com/@julissasantana?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/white-textile-in-close-up-photography-7q1bSMoGOms?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/renda-bordada-em-tule": {
-    "title": "Hand work net fabric",
-    "author": "Shiva Theerthagiri",
-    "source": "Wikimedia Commons",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Hand_work_net_fabric.jpg"
+    "title": "This piece of lace  was once a part of a tablecloth. You don't see too many of those these days.",
+    "author": "Nareeta Martin",
+    "authorUrl": "https://unsplash.com/@splashabout?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/white-floral-textile-B_af_yNTBhM?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/renda-acetinada": {
     "title": "Delicate white lace fabric on a soft pink background",
@@ -694,36 +760,44 @@
     "url": "https://unsplash.com/photos/delicate-white-lace-fabric-on-a-soft-pink-background-FKfcLoQfeoU?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/renda-3d": {
-    "title": "Machine Lace (Embroidered Net) Fragment title QS:P1476,en:\"Machine Lace (Embroidered Net) Fragment \" label QS:Len,\"Machine Lace (Embroidered Net) Fragment \"",
-    "author": "Cleveland Museum of Art",
-    "source": "Wikimedia Commons",
-    "license": "CC0 1.0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "url": "https://commons.wikimedia.org/wiki/File:Unknown_artist_-_Machine_Lace_(Embroidered_Net)_Fragment_-_1919.774_-_Cleveland_Museum_of_Art.jpg"
+    "title": "Delicate white lace fabric on a pale pink background",
+    "author": "Anita Austvika",
+    "authorUrl": "https://unsplash.com/@anitaaustvika?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/delicate-white-lace-fabric-on-a-pale-pink-background-jy4PCHflqzM?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/renda-borboleta-3d": {
-    "title": "Limerick lace",
-    "author": "Joedkins",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Limerick_lace.jpg"
+    "title": "White lace trim with intricate floral patterns on a dark wooden surface",
+    "author": "Emily Irene Photo Co.",
+    "authorUrl": "https://unsplash.com/@emilyirenephotoco?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/white-lace-trim-on-wooden-surface-zjtEJ-hE3BA?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/renda-pedraria": {
-    "title": "Fabric relics",
-    "author": "Unknown author Unknown author",
-    "source": "Wikimedia Commons",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Fabric_relics_(AM_446-3).jpg"
+    "title": "a close up of a white and silver sequin fabric",
+    "author": "Divazus Fabric Store",
+    "authorUrl": "https://unsplash.com/@divazus?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-close-up-of-a-white-and-silver-sequin-fabric-2yk2sRKCP9k?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/renda-guipir": {
-    "title": "Guipure",
-    "author": "Joedkins",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Guipure.jpg"
+    "title": "a blue background with white circles and lines",
+    "author": "Susan Wilkinson",
+    "authorUrl": "https://unsplash.com/@susan_wilkinson?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-blue-background-with-white-circles-and-lines-4zd2OfT06MU?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/renda-chantilly": {
     "title": "blue and white floral textile",
@@ -736,20 +810,24 @@
     "url": "https://unsplash.com/photos/blue-and-white-floral-textile-7Y4o5dmxzIQ?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/helanquinha": {
-    "title": "Detail of Polyester Knit Cleanroom Wipe",
-    "author": "BlueThunderTechnologies",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Detail_of_Polyester_Knit_Cleanroom_Wipe.jpg"
+    "title": "Fall essentials",
+    "author": "Mnz",
+    "authorUrl": "https://unsplash.com/@mnzoutfits?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/piled-of-black-gray-and-brown-clothes-AIE1_Kp5Zp4?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/malha-pv": {
-    "title": "Gfp-red-fabric-texture",
-    "author": "Yinan Chen",
-    "source": "Wikimedia Commons",
-    "license": "Public Domain",
-    "licenseUrl": "https://web.archive.org/web/20230926203737/https://creativecommons.org/licenses/publicdomain/",
-    "url": "https://commons.wikimedia.org/wiki/File:Gfp-red-fabric-texture.jpg"
+    "title": "Jersey knit, with cotton and polyester mix. Ideal for warm garments, from jackets to shirts.\n",
+    "author": "Divazus Fabric Store",
+    "authorUrl": "https://unsplash.com/@divazus?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/green-textile-in-close-up-image-zLex1iJO8bc?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/malha-penteada": {
     "title": "Eco-friendly fashion, organic cotton, slow fashion polo shirts VitoWilly http://vitowilly.com",
@@ -762,12 +840,14 @@
     "url": "https://unsplash.com/photos/green-crew-neck-shirt-and-gray-crew-neck-shirt-itUsEU7GgDU?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/malha-canelada": {
-    "title": "Ottoman rib",
-    "author": "RAJIVVASUDEV",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Ottoman_rib.jpg"
+    "title": "a close up view of a purple fabric",
+    "author": "Divazus Fabric Store",
+    "authorUrl": "https://unsplash.com/@divazus?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-close-up-view-of-a-purple-fabric-S5IMPA4CrGg?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/liganete": {
     "title": "pink textile",
@@ -780,20 +860,24 @@
     "url": "https://unsplash.com/photos/pink-textile-UvisJMJmqAU?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/viscolycra": {
-    "title": "Fuschia with White Knit Fabric",
-    "author": "ParentingPatch",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Fuschia_with_White_Knit_Fabric.jpg"
+    "title": "divazus,fabric,fabrics",
+    "author": "Divazus Fabric Store",
+    "authorUrl": "https://unsplash.com/@divazus?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/black-textile-on-white-textile-91C9ADgSjww?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/viscolycra-estampada": {
-    "title": "African Textile Design Pattern",
-    "author": "Shaire Productions",
-    "source": "Wikimedia Commons",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:African_Textile_Design_Pattern.jpg"
+    "title": "Sarong early 1900s Indonesia, Java, North Coast, Indramaju ?, early 20th century Batik; cotton Overall: 196.9 x 106.7 cm (77 1/2 x 42 in.) Gift of Mrs. James J. Tracy 1917.27 https://www.clevelandart.org/art/1917.27",
+    "author": "The Cleveland Museum of Art",
+    "authorUrl": "https://unsplash.com/@clevelandart?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-blue-and-white-wallpaper-with-birds-and-flowers-_1H4X5EDqRs?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/neoprene": {
     "title": "a close up shot of a blue fabric",
@@ -806,28 +890,34 @@
     "url": "https://unsplash.com/photos/a-close-up-shot-of-a-blue-fabric-igoVsyTcP98?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/veludo-cristal": {
-    "title": "Velvet fabric",
-    "author": "Shiva Theerthagiri",
-    "source": "Wikimedia Commons",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Velvet_fabric.jpg"
+    "title": "red textile in close up photography",
+    "author": "Kássia Melo",
+    "authorUrl": "https://unsplash.com/@kassiamelox?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/red-textile-in-close-up-photography-MuUwn0geeec?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/tule-de-malha": {
-    "title": "Mesh Fabric Texture DTXR-FB-1",
-    "author": "Shadowmeld Photography",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Mesh_Fabric_Texture_DTXR-FB-1.jpg"
+    "title": "Divazus",
+    "author": "Divazus Fabric Store",
+    "authorUrl": "https://unsplash.com/@divazus?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-close-up-of-a-black-and-white-mesh-_Umww1ZUid0?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/malha-lurex": {
-    "title": "Woven Fabric",
-    "author": "https://www.momu.be/collectie/studiecollectie.html / Photo by Stany Dederen",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Woven_Fabric_(ST225)_-_MoMu_Antwerp.jpg"
+    "title": "Delicate white snowflakes resting on the textured surface of a deep red fabric",
+    "author": "An Shved",
+    "authorUrl": "https://unsplash.com/@anshved?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/snowflakes-on-deep-red-fabric-sbMPTky7BV8?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/montaria": {
     "title": "Textured gray fabric with gentle folds",
@@ -840,28 +930,34 @@
     "url": "https://unsplash.com/photos/textured-gray-fabric-with-gentle-folds-f3W2UuF6PA8?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/ribana": {
-    "title": "Plissé",
-    "author": "http://commons.wikimedia.org/wiki/User:Ryj",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "url": "https://commons.wikimedia.org/wiki/File:Pliss%C3%A9.jpg"
+    "title": "a close up view of a brown fabric",
+    "author": "Divazus Fabric Store",
+    "authorUrl": "https://unsplash.com/@divazus?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-close-up-view-of-a-brown-fabric--iFKQRkrcxk?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/suplex": {
-    "title": "Carvico-Matte-Nylon-Lycra-Fabric-Coccinella-Red-Italian-Stretch-Fabric-For-Swimwear-Solid-Stone-Fabrics-Inc.",
-    "author": "Svillarreal18",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Carvico-Matte-Nylon-Lycra-Fabric-Coccinella-Red-Italian-Stretch-Fabric-For-Swimwear-Solid-Stone-Fabrics-Inc..jpg"
+    "title": "Mannequins display colorful leggings and athletic wear",
+    "author": "Austin",
+    "authorUrl": "https://unsplash.com/@austin_7792?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/mannequins-display-colorful-leggings-and-athletic-wear-Ydr3DI9U4o4?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/dry-fit": {
-    "title": "Spacer fabric 2",
-    "author": "Elkagye",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Spacer_fabric_2.JPG"
+    "title": "A close-up view of a rack of colorful clothing, featuring a variety of patterns and fabrics. The neatly arranged garments on white hangers display a mix of vibrant colors and designs, creating a visually striking retail display.",
+    "author": "Bernd 📷 Dittrich",
+    "authorUrl": "https://unsplash.com/@hdbernd?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-bunch-of-shirts-are-hanging-on-a-rack-94Tvp4AhlUU?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/tactel": {
     "title": "a close up of a blue fabric",
@@ -874,12 +970,14 @@
     "url": "https://unsplash.com/photos/a-close-up-of-a-blue-fabric-c7lMlWsAjIo?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/tactel-com-elastano": {
-    "title": "Stretching Polyester",
-    "author": "Bearas",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Stretching_Polyester.JPG"
+    "title": "Red swim shorts drying by the pool ",
+    "author": "Daniel Hooper 🌊",
+    "authorUrl": "https://unsplash.com/@dantakesphotos?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/red-textile-on-white-plastic-chair-KcgtdQMLV0U?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/helanca-escolar": {
     "title": "Vintage Prefect badge on old school uniform",
@@ -892,12 +990,14 @@
     "url": "https://unsplash.com/photos/yellow-prefect-pin-QaYcPAO6SIc?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/malha-cirre": {
-    "title": "Charmeuse",
-    "author": "Enby",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Charmeuse.jpg"
+    "title": "an abstract black background with wavy lines",
+    "author": "Pawel Czerwinski",
+    "authorUrl": "https://unsplash.com/@pawel_czerwinski?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/an-abstract-black-background-with-wavy-lines-5mhH4db_79I?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/soft": {
     "title": "Whimsical baby blue furry wallpaper.",
@@ -910,12 +1010,14 @@
     "url": "https://unsplash.com/photos/closeup-photography-of-blue-textile-XeEvy_ofGNk?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/sherpa": {
-    "title": "Curly teddy natural diff 10k (Rico Cilliers and colormass via Poly Haven)",
-    "author": "Rico Cilliers (Processing) colormass (Photography)",
-    "source": "Wikimedia Commons",
-    "license": "CC0 1.0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "url": "https://commons.wikimedia.org/wiki/File:Curly_teddy_natural_diff_10k_(Rico_Cilliers_and_colormass_via_Poly_Haven).jpg"
+    "title": "Close-up texture of fluffy white sheep wool",
+    "author": "Elijah Pilchard",
+    "authorUrl": "https://unsplash.com/@elijahp?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/close-up-texture-of-fluffy-white-sheep-wool-bPyV1Z-FP_8?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/fleece": {
     "title": "assorted-color textiles",
@@ -928,20 +1030,24 @@
     "url": "https://unsplash.com/photos/assorted-color-textiles-xrrL3AhYOps?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/flanela-xadrez": {
-    "title": "Flannel fabric red",
-    "author": "Lisa Zins",
-    "source": "Wikimedia Commons",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Flannel_fabric_red.jpg"
+    "title": "Tartan cloth for kils, Edinburgh",
+    "author": "Henrik Hjortshøj",
+    "authorUrl": "https://unsplash.com/@hfranke?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/red-blue-and-black-striped-textile-1VCTjIOnUQA?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/moletom": {
-    "title": "Jogging melange diff 8k (Rico Cilliers and colormass via Poly Haven)",
-    "author": "Rico Cilliers (Processing) colormass (Photography)",
-    "source": "Wikimedia Commons",
-    "license": "CC0 1.0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "url": "https://commons.wikimedia.org/wiki/File:Jogging_melange_diff_8k_(Rico_Cilliers_and_colormass_via_Poly_Haven).jpg"
+    "title": "a close up view of a grey fabric",
+    "author": "Divazus Fabric Store",
+    "authorUrl": "https://unsplash.com/@divazus?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-close-up-view-of-a-grey-fabric-_7bZY8RL_bQ?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/moletinho": {
     "title": "a close up of a light blue fabric",
@@ -954,46 +1060,54 @@
     "url": "https://unsplash.com/photos/a-close-up-of-a-light-blue-fabric-eHfd1hwAlg4?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/segunda-pele": {
-    "title": "Patterned double-sided perforated fake leather. @divazus",
-    "author": "Divazus Fabric Store",
-    "authorUrl": "https://unsplash.com/@divazus?utm_source=rosolen_textil&utm_medium=referral",
+    "title": "A close up of a wall with a white background",
+    "author": "Pawel Czerwinski",
+    "authorUrl": "https://unsplash.com/@pawel_czerwinski?utm_source=rosolen_textil&utm_medium=referral",
     "source": "Unsplash",
     "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "url": "https://unsplash.com/photos/white-braille-paper-on-black-textile-Ko3p-x7ulF0?utm_source=rosolen_textil&utm_medium=referral"
+    "url": "https://unsplash.com/photos/a-close-up-of-a-wall-with-a-white-background-q1s75bvggOw?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/oxford-para-decoracao": {
-    "title": "Fabric swatches",
-    "author": "Thegreatmutata",
-    "source": "Wikimedia Commons",
-    "license": "CC0 1.0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "url": "https://commons.wikimedia.org/wiki/File:Fabric_swatches.jpg"
+    "title": "round white plate",
+    "author": "Katsia Jazwinska",
+    "authorUrl": "https://unsplash.com/@katsiajazwinska?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/round-white-plate-Xj-VeQinDcU?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/oxford-slub": {
-    "title": "Slubby tsumugi fabric",
-    "author": "Madame",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Slubby_tsumugi_fabric.jpg"
+    "title": "Grid | Blender 3D",
+    "author": "Logan Voss",
+    "authorUrl": "https://unsplash.com/@loganvoss?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-light-blue-textured-fabric-background-Nip7gy7txoU?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/voil": {
-    "title": "Skir (Explore 2015-10-25) - Flickr - nillamaria",
-    "author": "Gunilla G from Örnsköldsvik, Sweden",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Skir_(Explore_2015-10-25)_-_Flickr_-_nillamaria.jpg"
+    "title": "A close-up shot of EZcurtain Willow Embossed Sheer Curtains, revealing the delicate, textured pattern that adds an artistic touch to any space. EZcurtain drapes are not just a window treatment; they are a foundational piece that softens the natural light, provides a touch of privacy, and creates a beautifully balanced, tranquil atmosphere in the home. Thanks for using our photos! If you include a link to our website wherever you use them, it would be a huge help to us: ezcurtain.com. For more photos, please contact collab@ezcurtain.com",
+    "author": "EZcurtain Life",
+    "authorUrl": "https://unsplash.com/@ezcurtainlife?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-bright-minimalistic-living-room-with-white-decor-eSX7cwR5Co0?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/voil-flame": {
-    "title": "Hanky Linen Sheer Curtains with pleats and rings",
-    "author": "Posh Living, LLC",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Hanky_Linen_Sheer_Curtains_with_pleats_and_rings.jpg"
+    "title": "Window with flower on the sill.",
+    "author": "eduard",
+    "authorUrl": "https://unsplash.com/@eduardmilitaru?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/potted-plant-on-window-with-curtain-Q4PvX80itZ0?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/blackout": {
     "title": "Blue theater (theatre) curtain at Disney World Florida. Shot at a wedding.",
@@ -1016,44 +1130,54 @@
     "url": "https://unsplash.com/photos/black-red-and-white-floral-textile-BLRfp2cHBRI?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/jacquard-natalino": {
-    "title": "Floral jacquard diff 8k (Rico Cilliers and colormass via Poly Haven)",
-    "author": "Rico Cilliers (Processing) colormass (Photography)",
-    "source": "Wikimedia Commons",
-    "license": "CC0 1.0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "url": "https://commons.wikimedia.org/wiki/File:Floral_jacquard_diff_8k_(Rico_Cilliers_and_colormass_via_Poly_Haven).jpg"
+    "title": "Christmas themed table setting with plates and cutlery",
+    "author": "R. G",
+    "authorUrl": "https://unsplash.com/@bored_mongoose?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/christmas-themed-table-setting-with-plates-and-cutlery-iawJWGoxHSQ?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/gorgurao": {
-    "title": "Grosgrain ribbons",
-    "author": "Loggie-log",
-    "source": "Wikimedia Commons",
-    "license": "Public Domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "url": "https://commons.wikimedia.org/wiki/File:Grosgrain_ribbons.JPG"
+    "title": "A rack filled with lots of different colored ties",
+    "author": "Chiara Guercio",
+    "authorUrl": "https://unsplash.com/@chiara_01?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-rack-filled-with-lots-of-different-colored-ties-_VKQTeL60mg?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/suede": {
-    "title": "Blue velvet",
-    "author": "Isokivi",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Blue_velvet.jpg"
+    "title": "brown textile in close up photography",
+    "author": "Vik Shen",
+    "authorUrl": "https://unsplash.com/@vxhen?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/brown-textile-in-close-up-photography-2EpzEKwKPpo?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/boucle": {
-    "title": "Boucle fabric",
-    "author": "PKM",
-    "source": "Wikimedia Commons",
-    "license": "Public Domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "url": "https://commons.wikimedia.org/wiki/File:Boucle_fabric.jpg"
+    "title": "A textured olive green armchair with a round beige pillow in a sunlit room",
+    "author": "FrontRowSociety_net Andreas Conrad",
+    "authorUrl": "https://unsplash.com/@frontrowsociety_net?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/olive-green-armchair-with-round-pillow-W5KcfhkMuyY?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/linho-rustico-para-decoracao": {
-    "title": "Hessian 230 diff 8k (Rico Cilliers and colormass via Poly Haven)",
-    "author": "Rico Cilliers (Processing) colormass (Photography)",
-    "source": "Wikimedia Commons",
-    "license": "CC0 1.0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "url": "https://commons.wikimedia.org/wiki/File:Hessian_230_diff_8k_(Rico_Cilliers_and_colormass_via_Poly_Haven).jpg"
+    "title": "a close up of a curtain on a window sill",
+    "author": "the blowup",
+    "authorUrl": "https://unsplash.com/@theblowup?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-close-up-of-a-curtain-on-a-window-sill-uY2VYKZRk2Y?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/tecido-impermeavel": {
     "title": "Rain on the tent in the jungle",
@@ -1066,12 +1190,14 @@
     "url": "https://unsplash.com/photos/water-dew-closeup-photography-zNyubxRIf4I?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/nylon-600": {
-    "title": "Blue cordura garment",
-    "author": "Apapadop",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Blue_cordura_garment.jpg"
+    "title": "Leather straps on a backpack",
+    "author": "Brandi Redd",
+    "authorUrl": "https://unsplash.com/@brandi1?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/shallow-focus-photography-of-black-rucksack-8E6cCGdJPWQ?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/corano": {
     "title": "a close up of an orange object on a white surface",
@@ -1084,14 +1210,14 @@
     "url": "https://unsplash.com/photos/a-close-up-of-an-orange-object-on-a-white-surface-u-QAcrZu8N8?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/oxford-pet": {
-    "title": "black and white checkered textile",
-    "author": "Michael Marais",
-    "authorUrl": "https://unsplash.com/@michael_marais?utm_source=rosolen_textil&utm_medium=referral",
+    "title": "A golden retriever mix dog resting in a grey dog bed with a blanket",
+    "author": "Jamie Street",
+    "authorUrl": "https://unsplash.com/@jamie452?utm_source=rosolen_textil&utm_medium=referral",
     "source": "Unsplash",
     "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "url": "https://unsplash.com/photos/black-and-white-checkered-textile-cK_B9anZlCg?utm_source=rosolen_textil&utm_medium=referral"
+    "url": "https://unsplash.com/photos/dog-resting-in-grey-dog-bed-s9Tf1eBDFqw?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/passadeira-antiderrapante": {
     "title": "person in blue denim jeans standing on white blue and red area rug",
@@ -1124,36 +1250,44 @@
     "url": "https://unsplash.com/photos/a-close-up-of-a-hand-qiqee4vYS0I?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/percal-misto": {
-    "title": "Bed in Seattle hotel",
-    "author": "Liz Lawley",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Bed_in_Seattle_hotel.jpg"
+    "title": "white textile",
+    "author": "Cassidy Dickens",
+    "authorUrl": "https://unsplash.com/@blueriverstudio?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/white-textile-cOAlCJeI7PY?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/percal-flex": {
-    "title": "Microfibre cloth",
-    "author": "Polyesterchen",
-    "source": "Wikimedia Commons",
-    "license": "Public Domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "url": "https://commons.wikimedia.org/wiki/File:Microfibre_cloth.jpg"
+    "title": "white bed linen near green plant",
+    "author": "Susan Wilkinson",
+    "authorUrl": "https://unsplash.com/@susan_wilkinson?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/white-bed-linen-near-green-plant-gSOdp7YlgNQ?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/matelado": {
-    "title": "YELL 66710- quilted wall hanging (2) (51691469336)",
-    "author": "YellowstoneNPS",
-    "source": "Wikimedia Commons",
-    "license": "Public Domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "url": "https://commons.wikimedia.org/wiki/File:YELL_66710-_quilted_wall_hanging_(2)_(51691469336).jpg"
+    "title": "Close-up of a white quilted mattress pattern",
+    "author": "Costa Live",
+    "authorUrl": "https://unsplash.com/@vendedorescostalive?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/close-up-of-a-white-quilted-mattress-pattern-l8GNbzFQCPo?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/atoalhado": {
-    "title": "Tessuto a spugna grande",
-    "author": "Luigi Chiesa",
-    "source": "Wikimedia Commons",
-    "license": "CC BY 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Tessuto_a_spugna_grande.jpg"
+    "title": "a close up of a pile of blue towels",
+    "author": "Steve A Johnson",
+    "authorUrl": "https://unsplash.com/@steve_j?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-close-up-of-a-pile-of-blue-towels-4oWOi6Hub2Y?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/atoalhado-100-algodao": {
     "title": "assorted-color towels",
@@ -1166,12 +1300,14 @@
     "url": "https://unsplash.com/photos/assorted-color-towels-dTNq6oYQQFY?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/flanela-cueiro": {
-    "title": "Flannel rainbow",
-    "author": "gina pina",
-    "source": "Wikimedia Commons",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Flannel_rainbow.jpg"
+    "title": "barefooted baby covering white blanket",
+    "author": "Fé Ngô",
+    "authorUrl": "https://unsplash.com/@fengo?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/barefooted-baby-covering-white-blanket-bvx3G7RkOts?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/oxford-estampado": {
     "title": "white, green, and teal floral textile",
@@ -1184,28 +1320,34 @@
     "url": "https://unsplash.com/photos/white-green-and-teal-floral-textile-0rUc4_00L-A?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/oxford-xadrez": {
-    "title": "Greengingham",
-    "author": "Kent Wang",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Greengingham.jpg"
+    "title": "Red and white checkered fabric pattern",
+    "author": "Meg",
+    "authorUrl": "https://unsplash.com/@megindoors?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/red-and-white-checkered-fabric-pattern-Qk9P5enO8T4?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/toalha-termica": {
-    "title": "A wrinkled table cloth - Flickr - odako1",
-    "author": "Koichi Oda",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:A_wrinkled_table_cloth_-_Flickr_-_odako1.jpg"
+    "title": "Place setting featuring white round plate and silverware fork, knife and spoon along with a water glass and decorative herb",
+    "author": "Karen Sewell",
+    "authorUrl": "https://unsplash.com/@sewellkare12?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/white-ceramic-plate-beside-stainless-steel-fork-and-bread-knife-on-white-table-yLfsEMVbOWA?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/pano-de-prato": {
-    "title": "Dish Towel (5289516726)",
-    "author": "Dorian Wallender from Lake Havasu City, Arizona, USA",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Dish_Towel_(5289516726).jpg"
+    "title": "Fresh blueberries spilling out of a strainer on a kitchen table.",
+    "author": "Debby Hudson",
+    "authorUrl": "https://unsplash.com/@hudsoncrafted?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-bowl-of-blueberries-on-a-blue-and-white-towel-6zVJHII3838?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/pano-de-chao": {
     "title": "cleaning time 🧼🤚 -- Thanks for visiting! Donations help & motivate me to keep uploading more 📸's. Even a buck or two helps. ➡️ https://www.buymeacoffee.com/uniqueton Found my photos useful? feel free to contact me about anything at email: uniquetonshots@gmail.com IG: @uniquetonshots",
@@ -1218,36 +1360,44 @@
     "url": "https://unsplash.com/photos/hands-cleaning-surface-with-spray-bottle-y-bjqTUUw2Q?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/chita": {
-    "title": "Chintz (India), 1770s",
-    "author": "Unknown artist Unknown artist",
-    "source": "Wikimedia Commons",
-    "license": "Public Domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "url": "https://commons.wikimedia.org/wiki/File:Chintz_(India),_1770s_(CH_18481799).jpg"
+    "title": "Floral design for printed textiles. Description Pink, purple, orange flowers intertwined with small white flowers with blue centers, trailing green vines on black and rust patterned ground. Designer Louis-Albert DuBois, Swiss, 1752–1818. Record ID chndm_1957-46-37",
+    "author": "Smithsonian",
+    "authorUrl": "https://unsplash.com/@smithsonian?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/vintage-floral-pattern-with-colorful-flowers-and-green-leaves-9etWBz7jk98?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/chitao": {
-    "title": "A chintz panel",
-    "author": "unknown",
-    "source": "Wikimedia Commons",
-    "license": "CC0 1.0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "url": "https://commons.wikimedia.org/wiki/File:A_chintz_panel.jpg"
+    "title": "Floral design for printed textiles. Description Pink, purple and yellow tulips, blue spikey flowers with white centers on black and rust patterned ground. Designer Louis-Albert DuBois, Swiss, 1752–1818. Date 1800–1818. Record ID chndm_1957-46-29",
+    "author": "Smithsonian",
+    "authorUrl": "https://unsplash.com/@smithsonian?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/colorful-tulips-and-blue-flowers-on-a-dark-patterned-background-vpuygJdL-w8?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/feltro": {
-    "title": "Wool Felt Sheets",
-    "author": "Andiec",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Wool_Felt_Sheets.jpg"
+    "title": "blue white and brown textile",
+    "author": "Adrien Olichon",
+    "authorUrl": "https://unsplash.com/@adrienolichon?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/blue-white-and-brown-textile-34TXR3l24Uk?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/tnt": {
-    "title": "Material Non-Woven Fabric",
-    "author": "Anh Nhi Đỗ Lê",
-    "source": "Wikimedia Commons",
-    "license": "CC0 1.0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "url": "https://commons.wikimedia.org/wiki/File:Material_Non-Woven_Fabric.jpg"
+    "title": "The range of disposable wipes offered by Weston Nonwovens provides convenience and efficiency for consumers and businesses alike. These wipes are designed for single use, making them a practical solution for quick cleanups and hygiene maintenance, particularly in settings where cross-contamination is a concern.",
+    "author": "breee luise",
+    "authorUrl": "https://unsplash.com/@joulishiwipes?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-roll-of-pink-paper-is-being-unfurled-hhJTwe8W_B0?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/juta": {
     "title": "Coarse, light-colored woven fabric texture",
@@ -1280,36 +1430,44 @@
     "url": "https://unsplash.com/photos/gray-textile-on-brown-wooden-table-sZ1w4T9cyb0?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/velboa": {
-    "title": "Faux fur geometric diff 9k (Rico Cilliers and colormass via Poly Haven)",
-    "author": "Rico Cilliers (Processing) colormass (Photography)",
-    "source": "Wikimedia Commons",
-    "license": "CC0 1.0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "url": "https://commons.wikimedia.org/wiki/File:Faux_fur_geometric_diff_9k_(Rico_Cilliers_and_colormass_via_Poly_Haven).jpg"
+    "title": "Brown fur coat",
+    "author": "Clem Onojeghuo",
+    "authorUrl": "https://unsplash.com/@clemono?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/brown-fur-coat-7wZGMet4bDQ?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/etamine": {
-    "title": "Counted Cross Stitch with Beadwork on Black Aida Cloth",
-    "author": "Changku88",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Counted_Cross_Stitch_with_Beadwork_on_Black_Aida_Cloth.jpg"
+    "title": "a close up of a needle and a cross stitch pattern",
+    "author": "Lisette Harzing",
+    "authorUrl": "https://unsplash.com/@liszha?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/a-close-up-of-a-needle-and-a-cross-stitch-pattern-HsV938kchb0?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/tafeta-bember": {
-    "title": "Indian-dupioni-silk-fabrics",
-    "author": "Smriti tripathi",
-    "source": "Wikimedia Commons",
-    "license": "CC BY 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Indian-dupioni-silk-fabrics.JPG"
+    "title": "Backgrouund Foto Kain Satin",
+    "author": "Background Foto Pixell Design",
+    "authorUrl": "https://unsplash.com/@pixelldesign?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/pink-textile-in-close-up-photography-nWffdi6XP-0?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/micro-forro": {
-    "title": "Brown cupra lining fabric",
-    "author": "Enby",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Brown_cupra_lining_fabric.jpg"
+    "title": "black and white striped textile",
+    "author": "Marcus Urbenz",
+    "authorUrl": "https://unsplash.com/@marcusurbenz?utm_source=rosolen_textil&utm_medium=referral",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "url": "https://unsplash.com/photos/black-and-white-striped-textile-TshMWHE35qA?utm_source=rosolen_textil&utm_medium=referral"
   },
   "tecidos/manta-termocolante": {
     "title": "A diagonal division between a smooth teal surface and a textured white fabric",

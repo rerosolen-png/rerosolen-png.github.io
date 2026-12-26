@@ -57,10 +57,12 @@ faq:
 image: ../../assets/tecidos/tule-de-malha.jpg
 imageAlt: 'Tecido Tule de Malha: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Shadowmeld Photography'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 4.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Mesh_Fabric_Texture_DTXR-FB-1.jpg'
+  author: 'Divazus Fabric Store'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/a-close-up-of-a-black-and-white-mesh-_Umww1ZUid0?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@divazus?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é a malha tule de malha

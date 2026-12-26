@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/palha-de-seda.jpg
 imageAlt: 'Tecido Palha de Seda: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'UFringo'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 4.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Fukui_Habutae_Silk.jpg'
+  author: 'Julissa Santana'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/white-textile-in-close-up-photography-7q1bSMoGOms?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@julissasantana?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido palha de seda

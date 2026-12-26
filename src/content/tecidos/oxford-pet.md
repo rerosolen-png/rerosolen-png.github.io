@@ -56,11 +56,11 @@ faq:
 image: ../../assets/tecidos/oxford-pet.jpg
 imageAlt: 'Tecido Oxford Pet (Estampas para Pets): foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Michael Marais'
+  author: 'Jamie Street'
   source: 'Unsplash'
   license: 'Unsplash License'
-  url: 'https://unsplash.com/photos/black-and-white-checkered-textile-cK_B9anZlCg?utm_source=rosolen_textil&utm_medium=referral'
-  authorUrl: 'https://unsplash.com/@michael_marais?utm_source=rosolen_textil&utm_medium=referral'
+  url: 'https://unsplash.com/photos/dog-resting-in-grey-dog-bed-s9Tf1eBDFqw?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@jamie452?utm_source=rosolen_textil&utm_medium=referral'
   sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 

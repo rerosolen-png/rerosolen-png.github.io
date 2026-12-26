@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/tricoline-com-elastano.jpg
 imageAlt: 'Tecido Tricoline com Elastano: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Pink Sherbet Photography from Utah, USA'
-  source: 'Wikimedia Commons'
-  license: 'CC BY 2.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Pink_Woven_Cotton_Silk_Fabric_Texture_Free_Creative_Commons_(6962346249).jpg'
+  author: 'engin akyurt'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/white-textile-in-close-up-photography-SpIg9HoZjPE?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@enginakyurt?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido tricoline com elastano

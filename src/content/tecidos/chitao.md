@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/chitao.jpg
 imageAlt: 'Tecido Chitão (Chita Grande para Festa Junina e Decoração): foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'unknown'
-  source: 'Wikimedia Commons'
-  license: 'CC0 1.0'
-  url: 'https://commons.wikimedia.org/wiki/File:A_chintz_panel.jpg'
+  author: 'Smithsonian'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/colorful-tulips-and-blue-flowers-on-a-dark-patterned-background-vpuygJdL-w8?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@smithsonian?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o chitão

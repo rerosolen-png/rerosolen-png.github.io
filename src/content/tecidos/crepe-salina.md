@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/crepe-salina.jpg
 imageAlt: 'Tecido Crepe Salina: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Rico Cilliers (Processing) colormass (Photography)'
-  source: 'Wikimedia Commons'
-  license: 'CC0 1.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Clay_-_Crepe_Georgette_(Rico_Cilliers_and_colormass_via_Poly_Haven).webp'
+  author: 'engin akyurt'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/brown-textile-in-close-up-image-BvWPWDv4Ob0?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@enginakyurt?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido crepe salina

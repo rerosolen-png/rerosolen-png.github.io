@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/renda-pedraria.jpg
 imageAlt: 'Tecido Renda com Pedraria: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Unknown author Unknown author'
-  source: 'Wikimedia Commons'
-  license: 'CC BY 4.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Fabric_relics_(AM_446-3).jpg'
+  author: 'Divazus Fabric Store'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/a-close-up-of-a-white-and-silver-sequin-fabric-2yk2sRKCP9k?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@divazus?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido renda com pedraria

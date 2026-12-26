@@ -57,10 +57,12 @@ faq:
 image: ../../assets/tecidos/brim.jpg
 imageAlt: 'Tecido Brim 100% Algodão: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Olgierd Rudak'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 4.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Broken_twill_denim_Wrangler_13MWZ_jeans_(2026-01-21).jpg'
+  author: 'Akshay Krishna'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/a-close-up-view-of-a-gray-fabric-MV6Nh2bdDb0?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@qwertyxframes?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido brim 100% algodão

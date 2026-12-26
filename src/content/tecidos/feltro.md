@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/feltro.jpg
 imageAlt: 'Tecido Feltro por Metro: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Andiec'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 3.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Wool_Felt_Sheets.jpg'
+  author: 'Adrien Olichon'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/blue-white-and-brown-textile-34TXR3l24Uk?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@adrienolichon?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o feltro

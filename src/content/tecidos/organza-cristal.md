@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/organza-cristal.jpg
 imageAlt: 'Tecido Organza Cristal: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Own work / rmkoske'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 3.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Organza_skirt_2.jpg'
+  author: 'YiChuan Li'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/purple-fabric-draped-in-soft-folds-LsHxmhQsU1E?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@liyichuan?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido organza cristal

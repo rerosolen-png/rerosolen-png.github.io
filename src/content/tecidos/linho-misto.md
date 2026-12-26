@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/linho-misto.jpg
 imageAlt: 'Tecido Linho Misto (Viscose e Linho): foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Enby'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 4.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Chambray_fabric.jpg'
+  author: 'Luca Laurence'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/grey-linen-FseXc3OsIic?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@luca_tism?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido linho misto

@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/malha-pv.jpg
 imageAlt: 'Tecido Malha PV (Poliéster e Viscose): foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Yinan Chen'
-  source: 'Wikimedia Commons'
-  license: 'Public Domain'
-  url: 'https://commons.wikimedia.org/wiki/File:Gfp-red-fabric-texture.jpg'
+  author: 'Divazus Fabric Store'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/green-textile-in-close-up-image-zLex1iJO8bc?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@divazus?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é a malha PV

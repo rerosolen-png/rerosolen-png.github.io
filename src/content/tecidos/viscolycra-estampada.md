@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/viscolycra-estampada.jpg
 imageAlt: 'Tecido Viscolycra Estampada: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Shaire Productions'
-  source: 'Wikimedia Commons'
-  license: 'CC BY 2.0'
-  url: 'https://commons.wikimedia.org/wiki/File:African_Textile_Design_Pattern.jpg'
+  author: 'The Cleveland Museum of Art'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/a-blue-and-white-wallpaper-with-birds-and-flowers-_1H4X5EDqRs?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@clevelandart?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é a malha viscolycra estampada

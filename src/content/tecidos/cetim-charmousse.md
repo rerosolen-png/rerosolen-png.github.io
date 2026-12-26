@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/cetim-charmousse.jpg
 imageAlt: 'Tecido Cetim Charmousse: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Rico Cilliers (Processing) colormass (Photography)'
-  source: 'Wikimedia Commons'
-  license: 'CC0 1.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Clay_-_Crepe_Satin_(Rico_Cilliers_and_colormass_via_Poly_Haven).webp'
+  author: 'Yogesh Rawat'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/soft-flowing-light-beige-fabric-with-elegant-folds-rlgP8-W-PeM?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@yogeshrawat?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido cetim charmousse

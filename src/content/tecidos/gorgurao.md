@@ -55,10 +55,12 @@ faq:
 image: ../../assets/tecidos/gorgurao.jpg
 imageAlt: 'Tecido Gorgurão e Gorgurinho: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Loggie-log'
-  source: 'Wikimedia Commons'
-  license: 'Public Domain'
-  url: 'https://commons.wikimedia.org/wiki/File:Grosgrain_ribbons.JPG'
+  author: 'Chiara Guercio'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/a-rack-filled-with-lots-of-different-colored-ties-_VKQTeL60mg?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@chiara_01?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido gorgurão

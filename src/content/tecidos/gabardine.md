@@ -57,10 +57,12 @@ faq:
 image: ../../assets/tecidos/gabardine.jpg
 imageAlt: 'Tecido Gabardine: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Elshimma'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 4.0'
-  url: 'https://commons.wikimedia.org/wiki/File:%D9%82%D9%85%D8%A7%D8%B4_%D8%AC%D8%A8%D8%B1%D8%AF%D9%8A%D9%86(%D8%A7%D9%84%D8%AA%D9%88%D9%8A%D9%84).jpg'
+  author: 'Marcus Urbenz'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/blue-and-white-knit-textile-TswHJKSA5X8?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@marcusurbenz?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido gabardine

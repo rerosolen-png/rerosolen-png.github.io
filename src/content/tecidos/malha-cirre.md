@@ -57,10 +57,12 @@ faq:
 image: ../../assets/tecidos/malha-cirre.jpg
 imageAlt: 'Tecido Malha Cirrê (Malha Acetinada com Elastano): foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Enby'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 4.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Charmeuse.jpg'
+  author: 'Pawel Czerwinski'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/an-abstract-black-background-with-wavy-lines-5mhH4db_79I?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@pawel_czerwinski?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é a malha cirrê

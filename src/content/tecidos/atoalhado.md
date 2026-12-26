@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/atoalhado.jpg
 imageAlt: 'Tecido Atoalhado (Felpa): foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Luigi Chiesa'
-  source: 'Wikimedia Commons'
-  license: 'CC BY 3.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Tessuto_a_spugna_grande.jpg'
+  author: 'Steve A Johnson'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/a-close-up-of-a-pile-of-blue-towels-4oWOi6Hub2Y?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@steve_j?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido atoalhado

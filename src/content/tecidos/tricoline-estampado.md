@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/tricoline-estampado.jpg
 imageAlt: 'Tecido Tricoline Estampado 100% Algodão: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Downtowngal'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 4.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Late_1960s_cotton_print_fabric.jpg'
+  author: 'Art Institute of Chicago'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/a-floral-pattern-on-a-white-background-H7txC9o3a_o?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@artchicago?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido tricoline estampado

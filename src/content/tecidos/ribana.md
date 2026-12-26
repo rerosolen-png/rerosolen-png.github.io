@@ -57,10 +57,12 @@ faq:
 image: ../../assets/tecidos/ribana.jpg
 imageAlt: 'Tecido Ribana (Punho e Gola): foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'http://commons.wikimedia.org/wiki/User:Ryj'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 3.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Pliss%C3%A9.jpg'
+  author: 'Divazus Fabric Store'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/a-close-up-view-of-a-brown-fabric--iFKQRkrcxk?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@divazus?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é a malha ribana

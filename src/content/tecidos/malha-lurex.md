@@ -57,10 +57,12 @@ faq:
 image: ../../assets/tecidos/malha-lurex.jpg
 imageAlt: 'Tecido Malha Lurex: foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'https://www.momu.be/collectie/studiecollectie.html / Photo by Stany Dederen'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 4.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Woven_Fabric_(ST225)_-_MoMu_Antwerp.jpg'
+  author: 'An Shved'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/snowflakes-on-deep-red-fabric-sbMPTky7BV8?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@anshved?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é a malha lurex

@@ -56,10 +56,12 @@ faq:
 image: ../../assets/tecidos/nylon-600.jpg
 imageAlt: 'Tecido Nylon 600 (Oxford com PVC): foto ilustrativa da textura e do caimento'
 imageCredit:
-  author: 'Apapadop'
-  source: 'Wikimedia Commons'
-  license: 'CC BY-SA 3.0'
-  url: 'https://commons.wikimedia.org/wiki/File:Blue_cordura_garment.jpg'
+  author: 'Brandi Redd'
+  source: 'Unsplash'
+  license: 'Unsplash License'
+  url: 'https://unsplash.com/photos/shallow-focus-photography-of-black-rucksack-8E6cCGdJPWQ?utm_source=rosolen_textil&utm_medium=referral'
+  authorUrl: 'https://unsplash.com/@brandi1?utm_source=rosolen_textil&utm_medium=referral'
+  sourceUrl: 'https://unsplash.com/?utm_source=rosolen_textil&utm_medium=referral'
 ---
 
 ## O que é o tecido nylon 600
